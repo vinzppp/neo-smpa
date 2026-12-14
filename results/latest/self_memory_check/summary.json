@@ -1,0 +1,153 @@
+{
+ "right_intent_says_done": {
+  "BinFill/pick_up": [
+   193,
+   193,
+   1.0
+  ],
+  "BinFill/press": [
+   70,
+   70,
+   1.0
+  ],
+  "BinFill/release": [
+   193,
+   193,
+   1.0
+  ],
+  "PickXtimes/pick_up": [
+   184,
+   184,
+   1.0
+  ],
+  "PickXtimes/press": [
+   70,
+   70,
+   1.0
+  ],
+  "PickXtimes/release": [
+   184,
+   184,
+   1.0
+  ],
+  "SwingXtimes/hold_above": [
+   291,
+   314,
+   0.927
+  ],
+  "SwingXtimes/pick_up": [
+   70,
+   70,
+   1.0
+  ],
+  "SwingXtimes/press": [
+   70,
+   70,
+   1.0
+  ],
+  "SwingXtimes/release": [
+   70,
+   70,
+   1.0
+  ]
+ },
+ "right_intent_says_done_all": 0.984,
+ "self_chars_median": 229,
+ "view_chars_median": 912,
+ "wrong_intent_says_done": {
+  "BinFill/pick_up": [
+   0,
+   193,
+   0.0
+  ],
+  "BinFill/press": [
+   0,
+   193,
+   0.0
+  ],
+  "BinFill/release": [
+   0,
+   70,
+   0.0
+  ],
+  "PickXtimes/pick_up": [
+   0,
+   184,
+   0.0
+  ],
+  "PickXtimes/press": [
+   0,
+   184,
+   0.0
+  ],
+  "PickXtimes/release": [
+   0,
+   70,
+   0.0
+  ],
+  "SwingXtimes/pick_up": [
+   0,
+   70,
+   0.0
+  ],
+  "SwingXtimes/press": [
+   0,
+   70,
+   0.0
+  ],
+  "SwingXtimes/release": [
+   0,
+   384,
+   0.0
+  ]
+ },
+ "wrong_intent_says_done_all": 0.0,
+ "premature_intent_says_done": {
+  "BinFill/pick_up": [
+   0,
+   123,
+   0.0
+  ],
+  "BinFill/press": [
+   0,
+   70,
+   0.0
+  ],
+  "BinFill/release": [
+   0,
+   193,
+   0.0
+  ],
+  "PickXtimes/pick_up": [
+   0,
+   114,
+   0.0
+  ],
+  "PickXtimes/press": [
+   0,
+   70,
+   0.0
+  ],
+  "PickXtimes/release": [
+   0,
+   184,
+   0.0
+  ],
+  "SwingXtimes/hold_above": [
+   23,
+   314,
+   0.073
+  ],
+  "SwingXtimes/press": [
+   0,
+   70,
+   0.0
+  ],
+  "SwingXtimes/release": [
+   0,
+   70,
+   0.0
+  ]
+ },
+ "premature_intent_says_done_all": 0.019
+}

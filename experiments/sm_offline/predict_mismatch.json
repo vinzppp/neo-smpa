@@ -1,0 +1,416 @@
+{
+ "SwingXtimes": {
+  "60": {
+   "won": false,
+   "first_error": 1,
+   "mismatch": [
+    1
+   ]
+  },
+  "61": {
+   "won": false,
+   "first_error": 3,
+   "mismatch": [
+    4,
+    12,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    28,
+    29,
+    30,
+    31,
+    32,
+    36,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  "62": {
+   "won": false,
+   "first_error": 1,
+   "mismatch": [
+    1
+   ]
+  },
+  "63": {
+   "won": false,
+   "first_error": 2,
+   "mismatch": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    19,
+    28,
+    29,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  "64": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "65": {
+   "won": true,
+   "first_error": null,
+   "mismatch": [
+    1
+   ]
+  },
+  "66": {
+   "won": true,
+   "first_error": null,
+   "mismatch": [
+    4
+   ]
+  },
+  "67": {
+   "won": true,
+   "first_error": null,
+   "mismatch": [
+    2
+   ]
+  },
+  "68": {
+   "won": false,
+   "first_error": 2,
+   "mismatch": [
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    35,
+    36,
+    38,
+    39
+   ]
+  },
+  "69": {
+   "won": false,
+   "first_error": 3,
+   "mismatch": []
+  },
+  "70": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "71": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "72": {
+   "won": false,
+   "first_error": 6,
+   "mismatch": [
+    1
+   ]
+  },
+  "73": {
+   "won": false,
+   "first_error": null,
+   "mismatch": []
+  },
+  "74": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "75": {
+   "won": false,
+   "first_error": 2,
+   "mismatch": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  "76": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "77": {
+   "won": false,
+   "first_error": 3,
+   "mismatch": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    16,
+    17
+   ]
+  },
+  "78": {
+   "won": false,
+   "first_error": 1,
+   "mismatch": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  "79": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  }
+ },
+ "VideoRepick": {
+  "60": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "61": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "62": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "63": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "64": {
+   "won": true,
+   "first_error": null,
+   "mismatch": [
+    0
+   ]
+  },
+  "65": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "66": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "67": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "68": {
+   "won": false,
+   "first_error": 4,
+   "mismatch": []
+  },
+  "69": {
+   "won": false,
+   "first_error": 4,
+   "mismatch": []
+  },
+  "70": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "71": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "72": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "73": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "74": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "75": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "76": {
+   "won": false,
+   "first_error": 0,
+   "mismatch": []
+  },
+  "77": {
+   "won": true,
+   "first_error": null,
+   "mismatch": [
+    0
+   ]
+  },
+  "78": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  },
+  "79": {
+   "won": true,
+   "first_error": null,
+   "mismatch": []
+  }
+ }
+}

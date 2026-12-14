@@ -1,0 +1,48 @@
+{
+ "schema_version": 4,
+ "name": "e5-val-blind-bc-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "arms": [
+  "blind_code_m_b",
+  "blind_code_m_c"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "val",
+   "episodes": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "E5 blind designs b and c (frozen) on validation 35-49, run once after this commit; paired with the rows of runs e2_val_heldout (dafc0e259e7dcb3b) and val_blind (design a)"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "E5 (paper/E2_PREREG.md section 10): three blind designs, each and pooled, vs mm_m and kb_m",
+  "api_cost_stop_usd": 0.4
+ }
+}

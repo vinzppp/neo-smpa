@@ -1,0 +1,87 @@
+{
+ "RouteStick": {
+  "fields": [
+   {
+    "name": "active_target",
+    "description": "The currently highlighted target [y,x], or unknown. Initially [99,205] from the demonstration. Update from each new observation to the visible highlighted target; if none is visible, retain the last value."
+   },
+   {
+    "name": "path_direction",
+    "description": "The direction to follow around each stick. Initially counterclockwise, matching the demonstrated gripper path. Keep this fixed unless new demonstration evidence clearly indicates otherwise."
+   },
+   {
+    "name": "last_command",
+    "description": "The last menu command issued, or none initially. After choosing a command, record its label; use this only to avoid repeating a completed move when observations show progress."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Follow the demonstrated path, advancing the highlighted target sequence from rightmost to leftmost (approximately [99,205], [91,168], [83,134], [76,102], [70,73]). On each decision, use the current highlighted target and nearby targets to determine which side is next: choose the nearest right target when advancing toward the right side of the remaining sequence, otherwise choose the nearest left target. Select the counterclockwise option: D for right, C for left. If the observation shows the current target has been reached or the highlight has moved on, act on the new highlight rather than repeating the prior command. When all targets in the sequence have been reached and no highlighted target remains, stop; if the menu requires a command and completion is not explicit, choose the option toward the next unreached target."
+ },
+ "SwingXtimes": {
+  "fields": [
+   {
+    "name": "phase",
+    "description": "Current task phase: 0 = pick up cube; 1 = place it on right target; 2 = place it on left target; 3 = place it on right target again; 4 = place it on left target again; 5 = press button. Start at 0. Advance only when observations confirm the current phase is complete: for phase 0, the cube is visibly held by the gripper; for phases 1–4, the cube is visibly resting on the required target. Do not advance merely because a command was chosen. Keep the phase unchanged while the cube is in transit or completion is uncertain."
+   },
+   {
+    "name": "last_command",
+    "description": "The menu command chosen at the previous decision, or none at the start. After choosing a command, store its letter. Use this only as context when interpreting new observations; it is not evidence that an action succeeded."
+   }
+  ],
+  "policy_prompt_for_subgoal": "At each decision, inspect the newest observations and update phase using the confirmation rules in memory. Identify the red cube, the left and right targets, and the button from their visible kinds and positions. Use each object's current observed [y, x] position as the command point. In phase 0, choose A at the red cube's position unless it is already visibly held; once held, update to phase 1. In phases 1 and 3, choose B at the right target's position. In phases 2 and 4, choose B at the left target's position. After each B, wait for observations to confirm the cube is resting on that target before advancing; do not count a command alone as a completed move. If it remains held or is in transit, keep the same phase and continue toward that phase's target with B. After phase 4 is confirmed complete, set phase to 5. In phase 5, choose D to press the button and finish. Never choose C unless necessary to recover a clearly dropped cube; if dropped, use A at its observed position and resume the appropriate destination phase once it is held. If an object's position is temporarily unavailable, use the latest visible position and do not guess."
+ },
+ "VideoUnmaskSwap": {
+  "fields": [
+   {
+    "name": "target",
+    "description": "The [y, x] location of the container hiding the green cube. Initially, use the demonstration: the green cube starts at [103, 138], and the container appearing over it is the middle container, approximately [100, 139]. On each new observation, update this to the observed position of that same container, matching its location to the green cube's demonstrated location; do not switch to the containers near [91, 78] or [104, 178]."
+   },
+   {
+    "name": "status",
+    "description": "Progress state: initially `unpicked`. After choosing command A, set to `checking`; from subsequent observations set to `complete` once the target container is visibly picked up, absent from its original position with the gripper holding it, or otherwise clearly removed. Otherwise keep `checking`."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Use the demonstration to identify the middle container, which covers the green cube (near [100, 139]); the other two containers are not the target. If status is `unpicked`, choose A (pick up the container) at the current observed position of that target, using [y, x] order. If the target is not visible, use its last known position and inspect the next observations. After issuing A, do not issue another pick-up while checking. When observations confirm the target container has been picked up, stop: the task is complete. Do not choose B; putting the container down is not requested."
+ },
+ "StopCube": {
+  "fields": [
+   {
+    "name": "arrivals",
+    "description": "Number of distinct times the cube has reached the target; starts at 0. Process every new observation in timestamp order. Identify the cube and target by their visible kinds and positions [y, x]. Count an arrival when the cube enters a small zone centered on the target (use the closest reliably distinguishable approach if exact overlap is not observed), but count only once until it leaves that zone. Do not count repeated observations while it remains there. Update from all observations received, not just the latest one."
+   },
+   {
+    "name": "in_target",
+    "description": "Whether the cube was in the target zone at the most recently processed observation; starts false. Set true when an observation puts the cube in the zone and false when it is clearly outside. Use this to detect a new entry and avoid recounting a cube that pauses or appears in multiple observations at the target."
+   },
+   {
+    "name": "button_ready",
+    "description": "Whether command A has been chosen to prepare the button; starts false. Set true immediately after choosing A. Do not choose A again unless the observations clearly show the preparation did not take effect."
+   },
+   {
+    "name": "stopped",
+    "description": "Whether command C has been chosen; starts false. Set true immediately after choosing C and keep it true. This prevents issuing another press after the stopping action."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Use the first observations to locate the cube, target, and button. Choose A once to prepare the button, using the observed button position [y, x] if A requires a point. Thereafter choose B while monitoring the observations and updating arrivals and in_target in timestamp order. Treat a new entry into the target zone as one arrival; do not count continued presence as another. On the fourth arrival, choose C immediately (use the button position if the command requires a point) to stop the cube. If arrivals is already 4, choose C rather than B. After choosing C, do not press again; choose B while awaiting confirmation or until the episode ends. Do not count an arrival from the cube merely passing elsewhere on its path."
+ },
+ "VideoRepick": {
+  "fields": [
+   {
+    "name": "target",
+    "description": "Identity and current position [y, x] of the demonstrated cube, initially the cube at [101, 179]. Update its position whenever observations show it moved; treat it as held when explicitly reported held, and otherwise track the cube nearest its last observed position, using the other two cubes as exclusions."
+   },
+   {
+    "name": "placements",
+    "description": "Number of completed put-downs of the target cube, initially 0. Increment by one only after a B command when a later observation shows the cube is no longer held and is resting on the table."
+   },
+   {
+    "name": "stage",
+    "description": "Current manipulation stage, initially ready_to_pick. Set to awaiting_pick after choosing A; when observations confirm the target is held, set to ready_to_put. Set to awaiting_put after choosing B; once observations confirm it is released, set to ready_to_pick if placements is below 2, otherwise set to ready_to_finish. Do not infer success solely from issuing a command."
+   },
+   {
+    "name": "finished",
+    "description": "Whether the finish button has been pressed, initially false. Set true after choosing C; then issue no further commands."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Use the demonstration to identify the target as the cube initially at [101, 179], not the cubes at [98, 121] or [106, 83]. Keep tracking that same cube even if it shifts slightly. If stage is ready_to_pick, choose A at the target cube's current [y, x] position. If stage is ready_to_put and the target is held, choose B to release it. Repeat this pickup and put-down cycle until placements reaches 2 and the target is confirmed released. Then choose C to press the button and finish. If a command is awaiting confirmation, use new observations to update the stage and target position, and do not repeat the command prematurely. Stop after C."
+ }
+}

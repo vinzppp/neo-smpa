@@ -1,0 +1,42 @@
+{
+ "schema_version": 4,
+ "name": "e3-gen-iter-r1-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "arms": [
+  "gi_r1"
+ ],
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "E3' train round 1: design experiments/e3_gen_iter/gi_r1.json on train eps 0-9 of each task"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "E3' train round 1: design experiments/e3_gen_iter/gi_r1.json on train eps 0-9 of each task",
+  "api_cost_stop_usd": 0.4
+ }
+}

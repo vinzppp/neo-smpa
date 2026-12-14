@@ -1,0 +1,12637 @@
+{
+ "report": {
+  "select": "ontable (exploratory)",
+  "rules_sha256": "1ea546a04d7948a4",
+  "reference_sanity_won_with_d1_disagreement": [
+   66,
+   67,
+   74
+  ],
+  "lost_rescued": [
+   61,
+   63,
+   68,
+   69,
+   72,
+   75
+  ],
+  "lost_not_rescued": [
+   60,
+   62,
+   77,
+   78
+  ],
+  "lost_no_decision_to_score": [
+   73
+  ],
+  "won_harmed": [
+   67
+  ],
+  "lost_harmed_before_first_error": [],
+  "committed_targets_ok": {
+   "60": null,
+   "61": true,
+   "62": null,
+   "63": true,
+   "64": true,
+   "65": true,
+   "66": true,
+   "67": true,
+   "68": true,
+   "69": true,
+   "70": true,
+   "71": true,
+   "72": true,
+   "73": null,
+   "74": true,
+   "75": true,
+   "76": true,
+   "77": false,
+   "78": null,
+   "79": true
+  },
+  "n_won": 9,
+  "n_lost": 11
+ },
+ "episodes": [
+  {
+   "task": "SwingXtimes",
+   "episode": 60,
+   "goal_n": 2,
+   "decisions": 50,
+   "first_d1_error": 1,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "committed_targets_ok": null,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     83,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     83,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 108,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 133,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 137,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 139,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 141,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 6,
+     "t": 143,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 144,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 145,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 147,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 149,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 150,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 151,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 153,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 155,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 156,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 157,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 159,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 161,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 162,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 163,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 165,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 167,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 168,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 169,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 171,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 173,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 174,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 175,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 177,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 179,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 180,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 181,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 183,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 185,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 186,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 187,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 189,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 191,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 192,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 193,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 195,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 197,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 198,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 199,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 201,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 203,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 204,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 205,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 207,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 61,
+   "goal_n": 3,
+   "decisions": 50,
+   "first_d1_error": 3,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     88,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     137,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     176,
+     "go_left",
+     "go_right",
+     1
+    ]
+   ],
+   "ref_log": [
+    [
+     88,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     137,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     176,
+     "go_left",
+     "go_right",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 119,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 144,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 183,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 192,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 196,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 198,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 200,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 202,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 203,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 204,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 206,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 208,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 210,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 211,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 212,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 214,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 216,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 218,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 219,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 220,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 222,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 224,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 226,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 227,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 228,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 230,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 232,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 234,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 235,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 236,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 238,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 240,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 242,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 243,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 244,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 246,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 248,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 250,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 251,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 252,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 254,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 256,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 258,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 259,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 260,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 262,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 264,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 266,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 267,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 62,
+   "goal_n": 2,
+   "decisions": 50,
+   "first_d1_error": 1,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "committed_targets_ok": null,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     84,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     84,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 115,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 137,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 141,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 144,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 146,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 6,
+     "t": 148,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 150,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 152,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 153,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 154,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 156,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 158,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 160,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 162,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 163,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 164,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 166,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 168,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 170,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 172,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 173,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 174,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 176,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 178,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 180,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 182,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 183,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 184,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 186,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 188,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 190,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 192,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 193,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 194,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 196,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 198,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 200,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 202,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 203,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 204,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 206,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 208,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 210,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 212,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 213,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 214,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 216,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 218,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 220,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 63,
+   "goal_n": 3,
+   "decisions": 50,
+   "first_d1_error": 1,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     84,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     132,
+     "go_right",
+     "go_left",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     84,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     132,
+     "go_right",
+     "go_left",
+     0
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 111,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 140,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 145,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 148,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 150,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 152,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 154,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 155,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 156,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 158,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 160,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 162,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 163,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 165,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 167,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 169,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 170,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 171,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 173,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 175,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 177,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 179,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 180,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 181,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 183,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 185,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 187,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 189,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 190,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 191,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 193,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 195,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 197,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 199,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 200,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 201,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 203,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 205,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 207,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 209,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 210,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 211,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 213,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 215,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 217,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 218,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 220,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 222,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 224,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 64,
+   "goal_n": 1,
+   "decisions": 5,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     111,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     184,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     230,
+     "go_left",
+     "put",
+     1
+    ],
+    [
+     260,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "ref_log": [
+    [
+     111,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     184,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     231,
+     "go_left",
+     "put",
+     1
+    ],
+    [
+     260,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 156,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 199,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 240,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 280,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 65,
+   "goal_n": 3,
+   "decisions": 9,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     81,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     133,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     172,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     203,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     236,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     267,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     300,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     322,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "ref_log": [
+    [
+     81,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     137,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     172,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     204,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     236,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     268,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     300,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     322,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 110,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 147,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 179,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 211,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 243,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 275,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 307,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 3,
+     "ref_swings": 3,
+     "anomaly": false
+    },
+    {
+     "j": 8,
+     "t": 342,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 3,
+     "ref_swings": 3,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 66,
+   "goal_n": 2,
+   "decisions": 7,
+   "first_d1_error": 3,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     100,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     155,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     194,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     230,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     266,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     289,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "ref_log": [
+    [
+     100,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     154,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     194,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     230,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     266,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     289,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 133,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 166,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 202,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 238,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 274,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 309,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 67,
+   "goal_n": 3,
+   "decisions": 9,
+   "first_d1_error": 2,
+   "sm_right_at_first_error": false,
+   "harm": [
+    1
+   ],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     122,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     122,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     211,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     260,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     307,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     350,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     395,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     438,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     468,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 178,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 227,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 273,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 316,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 361,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 6,
+     "t": 404,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 449,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "put",
+     "sm_swings": 0,
+     "ref_swings": 3,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 487,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "press",
+     "sm_swings": 0,
+     "ref_swings": 3,
+     "anomaly": true
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 68,
+   "goal_n": 3,
+   "decisions": 50,
+   "first_d1_error": 2,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     78,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     138,
+     "go_right",
+     "go_left",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     78,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     139,
+     "go_right",
+     "go_left",
+     0
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 106,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 146,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 155,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 158,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 160,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 162,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 164,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 165,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 167,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 169,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 170,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 171,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 173,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 175,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 177,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 178,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 179,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 181,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 183,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 185,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 186,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 187,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 189,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 191,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 193,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 194,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 195,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 197,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 199,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 201,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 202,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 203,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 205,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 207,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 209,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 210,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 211,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 213,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 215,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 217,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 218,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 219,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 221,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 223,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 225,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 226,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 227,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 229,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 231,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 69,
+   "goal_n": 1,
+   "decisions": 50,
+   "first_d1_error": 2,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     80,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     135,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     174,
+     "go_left",
+     "put",
+     1
+    ]
+   ],
+   "ref_log": [
+    [
+     80,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     135,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     174,
+     "go_left",
+     "put",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 107,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 145,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 185,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 193,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 196,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 198,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 200,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 202,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 204,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 205,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 206,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 208,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 210,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 212,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 213,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 214,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 216,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 218,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 220,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 221,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 222,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 224,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 226,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 228,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 229,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 230,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 232,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 234,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 236,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 237,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 238,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 240,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 242,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 244,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 245,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 246,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 248,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 250,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 252,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 253,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 254,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 256,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 258,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 260,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 261,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 262,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 264,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 266,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 268,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 70,
+   "goal_n": 1,
+   "decisions": 5,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     89,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     153,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     193,
+     "go_left",
+     "put",
+     1
+    ],
+    [
+     217,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "ref_log": [
+    [
+     89,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     153,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     193,
+     "go_left",
+     "put",
+     1
+    ],
+    [
+     217,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 118,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 160,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 202,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 238,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 71,
+   "goal_n": 3,
+   "decisions": 9,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     78,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     136,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     177,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     215,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     258,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     300,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     342,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     373,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "ref_log": [
+    [
+     78,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     136,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     176,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     215,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     258,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     300,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     342,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     373,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 105,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 146,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 184,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 227,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 269,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 311,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 353,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 3,
+     "ref_swings": 3,
+     "anomaly": false
+    },
+    {
+     "j": 8,
+     "t": 392,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 3,
+     "ref_swings": 3,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 72,
+   "goal_n": 2,
+   "decisions": 50,
+   "first_d1_error": 6,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     83,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     138,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     183,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     219,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     255,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     277,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "ref_log": [
+    [
+     83,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     139,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     183,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     219,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     255,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     277,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 112,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 154,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 190,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 226,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 262,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 298,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 368,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 8,
+     "t": 437,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 9,
+     "t": 506,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 10,
+     "t": 575,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 644,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 713,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 782,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 851,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 920,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 989,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 1058,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 1126,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 1194,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 1263,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 1332,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 1401,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 1472,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 1542,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 1612,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 1682,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 1752,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 1822,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 1892,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 1962,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 2032,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 2102,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 2172,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 2242,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 2312,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 2382,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 2452,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 2522,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 2594,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 2666,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 2736,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 2806,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 2876,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 2946,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 3016,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 3086,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 3156,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 3226,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 3296,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 73,
+   "goal_n": 2,
+   "decisions": 1,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": null,
+   "anomaly_before_first_error": false,
+   "sm_log": [],
+   "ref_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 74,
+   "goal_n": 2,
+   "decisions": 7,
+   "first_d1_error": 3,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     90,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     140,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     190,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     231,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     272,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     294,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "ref_log": [
+    [
+     90,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     140,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     190,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     231,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     272,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     294,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 119,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 156,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 197,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 238,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 279,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 316,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 75,
+   "goal_n": 3,
+   "decisions": 50,
+   "first_d1_error": 2,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     86,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     150,
+     "go_right",
+     "go_left",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     86,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     150,
+     "go_right",
+     "go_left",
+     0
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 114,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 157,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 167,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 171,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 173,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 175,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 177,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 179,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 180,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 182,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 184,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 186,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 187,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 189,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 191,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 193,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 194,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 196,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 198,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 200,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 201,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 202,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 204,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 206,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 208,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 210,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 211,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 213,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 215,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 217,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 218,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 219,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 221,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 223,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 225,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 227,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 228,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 229,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 231,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 233,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 235,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 237,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 238,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 239,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 241,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 243,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 245,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 247,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 248,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 76,
+   "goal_n": 2,
+   "decisions": 7,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     94,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     151,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     192,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     229,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     268,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     290,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "ref_log": [
+    [
+     94,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     151,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     192,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     229,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     268,
+     "go_left",
+     "put",
+     2
+    ],
+    [
+     290,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 126,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 161,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 199,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 237,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 275,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 311,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 77,
+   "goal_n": 2,
+   "decisions": 19,
+   "first_d1_error": 1,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "committed_targets_ok": false,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     99,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     138,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     200,
+     "go_left",
+     "go_right",
+     1
+    ]
+   ],
+   "ref_log": [
+    [
+     99,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     155,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     200,
+     "go_left",
+     "go_right",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 135,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 171,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 212,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 220,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 224,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 226,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 228,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 230,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 231,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 232,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 234,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 236,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 238,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 239,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 240,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 242,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 244,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 246,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 78,
+   "goal_n": 1,
+   "decisions": 50,
+   "first_d1_error": 1,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "committed_targets_ok": null,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     76,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "ref_log": [
+    [
+     76,
+     "pick",
+     "go_right",
+     0
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 102,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 130,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 133,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 135,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 137,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 6,
+     "t": 139,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 7,
+     "t": 140,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 8,
+     "t": 141,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 9,
+     "t": 143,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 10,
+     "t": 145,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 11,
+     "t": 146,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 12,
+     "t": 147,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 13,
+     "t": 149,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 14,
+     "t": 151,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 15,
+     "t": 152,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 16,
+     "t": 153,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 17,
+     "t": 155,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 18,
+     "t": 157,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 19,
+     "t": 159,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 20,
+     "t": 160,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 21,
+     "t": 161,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 22,
+     "t": 163,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 23,
+     "t": 165,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 24,
+     "t": 166,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 25,
+     "t": 167,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 26,
+     "t": 169,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 27,
+     "t": 171,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 28,
+     "t": 173,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 29,
+     "t": 174,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 30,
+     "t": 175,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 31,
+     "t": 177,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 32,
+     "t": 179,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 33,
+     "t": 180,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 34,
+     "t": 181,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 35,
+     "t": 183,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 36,
+     "t": 185,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 37,
+     "t": 187,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 38,
+     "t": 188,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 39,
+     "t": 189,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 40,
+     "t": 191,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 41,
+     "t": 193,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 42,
+     "t": 194,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 43,
+     "t": 195,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 44,
+     "t": 197,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 45,
+     "t": 199,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 46,
+     "t": 200,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 47,
+     "t": 201,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 48,
+     "t": 203,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    },
+    {
+     "j": 49,
+     "t": 205,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      null,
+      null
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": true
+    }
+   ],
+   "won": false
+  },
+  {
+   "task": "SwingXtimes",
+   "episode": 79,
+   "goal_n": 3,
+   "decisions": 9,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "committed_targets_ok": true,
+   "anomaly_before_first_error": false,
+   "sm_log": [
+    [
+     82,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     123,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     158,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     200,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     237,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     276,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     313,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     342,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "ref_log": [
+    [
+     82,
+     "pick",
+     "go_right",
+     0
+    ],
+    [
+     123,
+     "go_right",
+     "go_left",
+     0
+    ],
+    [
+     158,
+     "go_left",
+     "go_right",
+     1
+    ],
+    [
+     200,
+     "go_right",
+     "go_left",
+     1
+    ],
+    [
+     237,
+     "go_left",
+     "go_right",
+     2
+    ],
+    [
+     276,
+     "go_right",
+     "go_left",
+     2
+    ],
+    [
+     313,
+     "go_left",
+     "put",
+     3
+    ],
+    [
+     342,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 0,
+     "ref": [
+      "a",
+      null
+     ],
+     "d1": [
+      "a",
+      null
+     ],
+     "sm": [
+      "a",
+      null
+     ],
+     "sm_state": "pick",
+     "ref_state": "pick",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 1,
+     "t": 107,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 2,
+     "t": 130,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 0,
+     "ref_swings": 0,
+     "anomaly": false
+    },
+    {
+     "j": 3,
+     "t": 170,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 4,
+     "t": 208,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 1,
+     "ref_swings": 1,
+     "anomaly": false
+    },
+    {
+     "j": 5,
+     "t": 246,
+     "ref": [
+      "b",
+      "right"
+     ],
+     "d1": [
+      "b",
+      "right"
+     ],
+     "sm": [
+      "b",
+      "right"
+     ],
+     "sm_state": "go_right",
+     "ref_state": "go_right",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 6,
+     "t": 284,
+     "ref": [
+      "b",
+      "left"
+     ],
+     "d1": [
+      "b",
+      "left"
+     ],
+     "sm": [
+      "b",
+      "left"
+     ],
+     "sm_state": "go_left",
+     "ref_state": "go_left",
+     "sm_swings": 2,
+     "ref_swings": 2,
+     "anomaly": false
+    },
+    {
+     "j": 7,
+     "t": 322,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_state": "put",
+     "ref_state": "put",
+     "sm_swings": 3,
+     "ref_swings": 3,
+     "anomaly": false
+    },
+    {
+     "j": 8,
+     "t": 362,
+     "ref": [
+      "d",
+      null
+     ],
+     "d1": [
+      "d",
+      null
+     ],
+     "sm": [
+      "d",
+      null
+     ],
+     "sm_state": "press",
+     "ref_state": "press",
+     "sm_swings": 3,
+     "ref_swings": 3,
+     "anomaly": false
+    }
+   ],
+   "won": true
+  }
+ ]
+}

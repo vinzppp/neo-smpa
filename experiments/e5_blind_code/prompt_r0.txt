@@ -1,0 +1,268 @@
+Write a Python memory module. Before each decision of a robot controller it produces a text that helps the controller choose its next command in the five tasks below.
+
+HOW THE CONTROLLER WORKS
+A language model controls a robot arm through a menu of high-level commands. At each decision it sees: the task goal;
+the observation text since its previous decision (each visible object by kind with its pixel position [y, x] in a
+256 x 256 front image, the gripper's pixel position, height and finger opening, each with a timestep t); the menu;
+and, at the first decision only, the demonstration video's observation text if the task has one. It never sees
+earlier steps again. It also sees a MEMORY text, which your module writes. The controller answers with
+{"choice": "<label>", "point": [y, x] or null}; a point is a pixel in the front image (row y, column x), needed by
+commands that act on an object. An episode allows at most 50 decisions.
+
+THE TASKS (example goals as the controller receives them, and the menu)
+RouteStick
+  example goals (train episodes): watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path
+  menu: a. move to the nearest left target by circling around the stick clockwise; b. move to the nearest right target by circling around the stick clockwise; c. move to the nearest left target by circling around the stick counterclockwise; d. move to the nearest right target by circling around the stick counterclockwise
+SwingXtimes
+  example goals (train episodes): pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+                                  pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion two times, finally press the button to stop
+                                  pick up the green cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+  menu: a. pick up the cube [needs a point]; b. move to the top of the target [needs a point]; c. put the cube on the table; d. press the button
+VideoUnmaskSwap
+  example goals (train episodes): watch the video carefully, then pick up the container hiding the blue cube
+                                  watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the green cube
+                                  watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the red cube
+  menu: a. pick up the container [needs a point]; b. put down the container
+StopCube
+  example goals (train episodes): press the button to stop the cube just as it reaches the target for the fifth time
+                                  press the button to stop the cube just as it reaches the target for the fourth time
+                                  press the button to stop the cube just as it reaches the target for the second time
+  menu: a. move to the top of the button to prepare; b. remain static; c. press button to stop the cube
+VideoRepick
+  example goals (train episodes): watch the video carefully, then pick up the same block that was previously picked up again, finally put it down and press the button to stop
+                                  watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for three times, finally put it down and press the button to stop
+                                  watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for two times, finally put it down and press the button to stop
+  menu: a. pick up the cube [needs a point]; b. put it down; c. press the button to finish
+
+HOW ROBOMME WRITES THE GOALS (its source code, src/robomme/robomme_env/utils/task_goal.py)
+```python
+    elif env == "RouteStick":
+        language_goals.append(f"watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path") 
+        language_goals.append(f"watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path shown in the video")
+
+    elif env == "SwingXtimes":
+        repeats = getattr(self.env.unwrapped, "num_repeats", 1)
+        target_color = getattr(self.env.unwrapped, "target_color_name", "unknown")
+        if repeats > 1:
+            word = num2words.get(repeats, str(repeats))
+            language_goals.append(f"pick up the {target_color} cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion {word} times, finally press the button to stop")
+            language_goals.append(f"pick up the {target_color} cube, move it to the right-side target and then to the left-side target, repeating this right-to-left swing motion {word} times, then put down the cube and press the button to stop")
+        else:
+            language_goals.append(f"pick up the {target_color} cube, move it to the top of the right-side target, then put it down on the left-side target, finally press the button to stop")
+            language_goals.append(f"pick up the {target_color} cube, move it to the right-side target and then put it down on the left-side target, then press the button to stop")
+
+    elif env == "VideoUnmaskSwap":
+        color_names = getattr(self.env.unwrapped, "color_names", ["unknown", "unknown", "unknown"])
+        cube_0_color = color_names[0]
+        cube_1_color = color_names[1]
+        if self.pick_times == 2:
+            language_goals.append(f"watch the video carefully, then pick up the container hiding the {cube_0_color} cube, finally pick up another container hiding the {cube_1_color} cube")
+        else:
+            language_goals.append(f"watch the video carefully, then pick up the container hiding the {cube_0_color} cube")
+
+    elif env == "StopCube":
+        repeats = getattr(self.env.unwrapped, "stop_time", 1)
+        word = num2words_2.get(repeats, str(repeats))
+        language_goals.append(f"press the button to stop the cube just as it reaches the target for the {word} time")
+        language_goals.append(f"press the button to stop the cube exactly at the target on its {word} visit")
+
+    elif env == "VideoRepick":
+        num_repeats = self.num_repeats
+        if num_repeats > 1:
+            word = num2words.get(num_repeats, str(num_repeats))
+            
+            language_goals.append(f'watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for {word} times, finally put it down and press the button to stop')
+            if word == "two":
+                language_goals.append(f"watch the video carefully, then pick up the same cube that was previously picked up twice, and finally press the button to stop")
+                language_goals.append(f"watch the video carefully, identify the cube that was picked up, then pick up and place down the same cube twice, finally press the button to stop")
+            else:
+                language_goals.append(f"watch the video carefully, then pick up the same cube that was previously picked up {word} times, and finally press the button to stop")
+                language_goals.append(f"watch the video carefully, identify the cube that was picked up, then pick up and place down the same cube {word} times, finally press the button to stop")
+            
+        else:
+            language_goals.append(f'watch the video carefully, then pick up the same block that was previously picked up again, finally put it down and press the button to stop')
+            language_goals.append(f"watch the video carefully, then pick up the same cube that was previously picked up again, finally press the button to stop")
+```
+
+THE PACKAGE arbiter_kb (installed; units: metres, world frame; signatures and documentation only)
+```python
+# arbiter_kb.types: Data contracts shared by sources, systems and evaluation (DEVELOPMENT.md §4). Fixed since M0. Units: metres, frames, world frame (+x forward, +y left, +z up, table at z = 0).
+
+@dataclass
+class ObjObs:
+    id: str  # e.g. "bin_0", "cube_green"
+    cls: str  # "container" | "cube" | "target" (a flat place a cube goes onto; it hides nothing)
+    visible: bool
+    xyz: np.ndarray | None  # world metres; None if not visible
+    uv: np.ndarray | None  # front-image pixel (u = column, v = row); None if not visible / no camera
+    track_q: float  # 0..1 tracker quality (oracle and synthetic: 1.0)
+
+@dataclass
+class FrameObs:
+    t: int
+    objects: dict[str, ObjObs]
+    ee_xyz: np.ndarray  # [3] end-effector position
+    gripper_width: float  # metres, sum of finger widths
+    is_video: bool
+    rgb: np.ndarray | None = None  # front image, only when a later phase needs it
+
+@dataclass
+class EpisodeMeta:
+    source: str
+    episode: int
+    split: str  # "train" | "test"
+    task_goal: str
+    objects: list[tuple[str, str, dict]]  # (id, cls, attributes e.g. {"color": "green"})
+    K: np.ndarray | None  # [3, 3] front intrinsics
+    E: np.ndarray | None  # [T, 3, 4] world -> camera (OpenCV)
+
+# arbiter_kb.params
+@dataclass
+class Params:
+    rule: RuleParams
+    detect: DetectParams
+    monitor: MonitorParams
+    arbiter: ArbiterParams
+    baseline: BaselineParams
+    frozen: bool
+    note: str
+    origin: str
+    def load(path: 'Path') -> "'Params'": ...
+
+# arbiter_kb.common_observation
+CORE_CLASSES = ['container', 'cube', 'target']
+
+# arbiter_kb.systems.arbiter_kb: ArbiterKB system: the fast loop of DEVELOPMENT.md §3.1 around the KB.
+
+Per frame, in fixed order: observe -> detect (evidence) -> rules R3, R1, R6, R5, R2 -> [monitor: M3]
+-> trigger -> arbiter backend (M0: RuleOnly, never changes anything). Every change is logged.
+class ArbiterKBSystem:
+    def __init__(self, params: 'Params | None' = None, backend=None, name: 'str' = 'arbiterkb', skip: 'tuple' = ()): ...
+    def believe_inside(self, cube: 'str') -> 'Distribution': ...
+    def plan(self, cube: 'str') -> 'PlanStep': ...
+    def pose(self, oid: 'str'): ...
+    def reset(self, meta: 'EpisodeMeta', counter: 'dict | None' = None) -> 'None': ...  # counter: the goal parsed once by the harness (goal_counter.parse_goal), or None; the view's progress line.
+    def step(self, frame: 'FrameObs') -> 'None': ...
+    def trace_rows(self) -> 'list[dict]': ...
+    kb: KB
+
+# arbiter_kb.kb: The knowledge base: L0/L1 object table, L2 relation distributions, evidence log, L3 events, L4 task.
+
+Only `KB.apply(ops)` mutates state, and it logs every change (DEVELOPMENT.md §1, §3.2).
+Invariants are checked by `check()` after every apply when ARBITER_DEBUG=1 (the default in tests).
+class KB:
+    # attributes: debug, events, evidence, facts, log, objects, relations, task
+    def __init__(self, objects: 'list[tuple[str, str, dict]]'): ...
+    def apply(self, ops: 'list', rule: 'str' = '') -> 'list[str]': ...  # Apply ops in order; return the ids of created evidence / events.
+    def check(self) -> 'None': ...  # Invariants I1, I2, I4, I5 (DEVELOPMENT.md §3.2). Raises AssertionError.
+    def count(self, event_type: 'str', obj: 'str') -> 'int': ...  # Derived from the event log, never stored (invariant I3).
+    def inside(self, cube: 'str') -> 'Distribution | None': ...
+    def known_ids(self) -> 'set[str]': ...
+    def pop_log(self) -> 'list[dict]': ...
+    def retract(self, ident: 'str', _seen: 'set | None' = None) -> 'None': ...  # Downgrade everything whose support contains `ident`, transitively through events.
+    def snapshot(self) -> 'dict': ...
+
+@dataclass
+class ObjectFrame:
+    id: str
+    cls: str
+    description: str
+    attributes: dict
+    pose: Belief
+    visibility: Belief
+    track_quality: float
+    t_last_seen: int
+    extent: np.ndarray | None
+    stationary: list
+    def __init__(self, id: 'str', cls: 'str', description: 'str', attributes: 'dict', pose: 'Belief', visibility: 'Belief', track_quality: 'float' = 1.0, t_last_seen: 'int' = -1, extent: 'np.ndarray | None' = None, stationary: 'list' = <factory>) -> None: ...
+
+@dataclass
+class Belief:
+    value: Any
+    conf: float
+    t: int
+    source: str
+    support: list[str]
+    def __init__(self, value: 'Any', conf: 'float', t: 'int', source: 'str', support: 'list[str]' = <factory>) -> None: ...
+
+@dataclass
+class Distribution:
+    """Mutually exclusive hypotheses over container ids; None means 'unknown / elsewhere'.
+
+hyp_support[k] lists the ids that put mass on hypothesis k (used by retract);
+support lists ids that changed the whole distribution (e.g. a near-pass that mixed it)."""
+    probs: dict[str | None, float]
+    t: int
+    support: list[str]
+    hyp_support: dict[str | None, list[str]]
+    def __init__(self, probs: 'dict[str | None, float]', t: 'int', support: 'list[str]' = <factory>, hyp_support: 'dict[str | None, list[str]]' = <factory>) -> None: ...
+    def argmax(self) -> 'tuple[str | None, float]': ...
+    def as_dict(self) -> 'dict[str, float]': ...
+    def drop(self, ident: 'str', t: 'int') -> "'Distribution'": ...  # Retract `ident`: remove the mass it supports; if it only supported the whole distribution, move half of the mass to 'unknown' (None).
+    def entropy(self) -> 'float': ...
+    def flatten(self, f: 'float', plausible: 'list[str | None]', t: 'int') -> "'Distribution'": ...  # p <- f·p + (1-f)·uniform(plausible). f = 1 - w_risk for R8 (R7 decay was removed in v1.6).
+    def from_distances(d: 'dict[str, float]', sigma: 'float', t: 'int', support: 'dict[str, list[str]]', eps_none: 'float' = 0.0, none_support: 'list[str] | None' = None) -> "'Distribution'": ...  # p(k) ∝ exp(-d_k² / 2σ²); no candidate -> {None: 1} backed by none_support. The exponent is shifted by the smallest d² so no valid candidate underflows to 0.
+    def max_prob(self) -> 'float': ...
+    def point(key: 'str | None', t: 'int', support: 'list[str]') -> "'Distribution'": ...
+    def swap_mix(self, a: 'str', b: 'str', w: 'float', t: 'int', ev_id: 'str') -> "'Distribution'": ...  # With probability w the tracks a and b exchanged identity: move mass w between them. Each hypothesis keeps its own evidence (a key that had none inherits the other's), so a later retract removes the CURRENT mass on the hypotheses that evidence backs. This is an approximation after mixing; exact per-origin mass tracking is deferred to M5 (R4 reveal).
+    def without(self, key: 'str', t: 'int', ev_id: 'str') -> "'Distribution'": ...  # Evidence that `key` is not the answer (R4: that container was seen to hide another cube): its mass goes, the rest is renormalised; nothing left -> {None: 1}.
+
+@dataclass
+class Evidence:
+    id: str
+    t: int
+    kind: str
+    args: tuple
+    data: dict
+    def __init__(self, id: 'str', t: 'int', kind: 'str', args: 'tuple', data: 'dict') -> None: ...
+
+@dataclass
+class Event:
+    id: str
+    t: int
+    type: str
+    args: tuple
+    conf: float
+    support: list[str]
+    source: str
+    def __init__(self, id: 'str', t: 'int', type: 'str', args: 'tuple', conf: 'float', support: 'list[str]', source: 'str') -> None: ...
+
+# arbiter_kb.detectors: Change detectors: observations -> numbered evidence (appear, disappear, move_start, move_stop,
+near_pass, grip_close, grip_open). Task-agnostic and causal: they only use frames up to t.
+move_start / move_stop carry the object's xyz, so the event log can say from where to where (M3);
+grip_close / grip_open carry the end-effector xyz and the gripper width (hysteresis g_close < g_open).
+
+near_pass(a, b): two containers both moving come closer than d_px in the image (d_3d metres without a
+camera); it is emitted when the pass ends, with closeness = min distance / threshold in [0, 1) and
+min_3d = the smallest 3D centre distance seen while the pass was open; min_q = the lowest track_q of the two while it
+was open (with re-linked perception, track_q carries the re-linking's assignment margin: claim 3, NOTES).
+class Detectors:
+    def __init__(self, p: 'DetectParams'): ...
+    def step(self, frame: 'FrameObs') -> 'list[AddEvidence]': ...
+```
+
+THE INTERFACE (the harness calls these methods in this order)
+```python
+class MemoryModule:
+    def __init__(self, params: Params, task: str): ...  # task is one of the five names above
+    def reset(self, meta: EpisodeMeta) -> None: ...   # once per episode, before any frame
+    def feed(self, frames: list[FrameObs]) -> None: ...  # all new frames: first the demonstration frames and the
+                                                     # first execution frame, then after each command the frames
+                                                     # recorded while it executed
+    def set_menu(self, menu: list[dict]) -> None: ...  # before each decision; items {"label", "action", "need_parameter"}
+    def note_segment(self, segment: str) -> None: ...  # before each decision: the observation text the controller sees
+    def text(self) -> str: ...                     # before each decision: the MEMORY text shown to the controller
+    def chose(self, command: dict | None, menu: list[dict]) -> None: ...  # the controller's command, e.g.
+                                                     # {"choice": "a", "point": [94, 152]}, or None if unparseable
+    def executed(self, result: str, status: str) -> None: ...  # after execution, e.g. result "executed",
+                                                     # status "ongoing" (or an error text)
+```
+
+REQUIREMENTS
+- One module: Python 3.11 standard library, numpy and the arbiter_kb package above. Define the class MemoryModule
+  exactly as above.
+- Deterministic; fast (thousands of frames per episode). An exception inside a method is caught by the harness, and
+  text() then shows an error line instead of your text.
+- text() longer than 8000 characters is cut.
+
+Answer with the complete module in one ```python block.

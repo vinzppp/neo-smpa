@@ -1,0 +1,475 @@
+RouteStick: decisions 78, prim differs from d1 0, d1 replay differs from the recorded command 0
+StopCube: decisions 125, prim differs from d1 0, d1 replay differs from the recorded command 0
+SwingXtimes: decisions 505, prim differs from d1 439, d1 replay differs from the recorded command 301
+VideoRepick: decisions 58, prim differs from d1 30, d1 replay differs from the recorded command 20
+VideoUnmaskSwap: decisions 38, prim differs from d1 0, d1 replay differs from the recorded command 7
+TOTAL decisions 804, differ 469
+dump_luna_v2/SwingXtimes_ep60.pkl decision 0: d1 None prim ('a', [91, 181])
+dump_luna_v2/SwingXtimes_ep60.pkl decision 1: d1 ('b', [2, 186]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 2: d1 ('b', [23, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 3: d1 ('b', [22, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 4: d1 ('b', [22, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 5: d1 ('b', [22, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 6: d1 ('b', [22, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 7: d1 ('b', [23, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 8: d1 ('b', [23, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 9: d1 ('b', [23, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 10: d1 ('b', [23, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 11: d1 ('b', [25, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 12: d1 ('b', [25, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 13: d1 ('b', [25, 202]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 14: d1 ('b', [25, 202]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 15: d1 ('b', [25, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 16: d1 ('b', [25, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 17: d1 ('b', [24, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 18: d1 ('b', [28, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 19: d1 ('b', [28, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 20: d1 ('b', [27, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 21: d1 ('b', [31, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 22: d1 ('b', [32, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 23: d1 ('b', [32, 201]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 24: d1 ('b', [32, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 25: d1 ('b', [33, 200]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 26: d1 ('b', [31, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 27: d1 ('b', [32, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 28: d1 ('b', [33, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 29: d1 ('b', [32, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 30: d1 ('b', [33, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 31: d1 ('b', [34, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 32: d1 ('b', [33, 199]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 33: d1 ('b', [34, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 34: d1 ('b', [34, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 35: d1 ('b', [34, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 36: d1 ('b', [35, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 37: d1 ('b', [35, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 38: d1 ('b', [35, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 39: d1 ('b', [35, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 40: d1 ('b', [36, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 41: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 42: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 43: d1 ('b', [36, 198]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 44: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 45: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 46: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 47: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 48: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep60.pkl decision 49: d1 ('b', [36, 197]) prim None
+dump_luna_v2/SwingXtimes_ep61.pkl decision 3: d1 ('b', [20, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 4: d1 ('b', [15, 244]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 5: d1 ('b', [26, 244]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 6: d1 ('b', [26, 244]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 7: d1 ('b', [23, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 8: d1 ('b', [23, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 9: d1 ('b', [23, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 10: d1 ('b', [23, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 11: d1 ('b', [23, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 12: d1 ('b', [26, 245]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 13: d1 ('b', [26, 245]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 14: d1 ('b', [26, 245]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 15: d1 ('b', [22, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 16: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 17: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 18: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 19: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 20: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 21: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 22: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 23: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 24: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 25: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 26: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 27: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 28: d1 ('b', [21, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 29: d1 ('b', [21, 241]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 30: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 31: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 32: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 33: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 34: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 35: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 36: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 37: d1 ('b', [25, 246]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 38: d1 ('b', [23, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 39: d1 ('b', [23, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 40: d1 ('b', [23, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 41: d1 ('b', [27, 245]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 42: d1 ('b', [24, 247]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 43: d1 ('b', [16, 253]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 44: d1 ('b', [23, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 45: d1 ('b', [20, 250]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 46: d1 ('b', [23, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 47: d1 ('b', [23, 248]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 48: d1 ('b', [22, 249]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep61.pkl decision 49: d1 ('b', [22, 249]) prim ('b', [82, 83])
+dump_luna_v2/SwingXtimes_ep62.pkl decision 0: d1 None prim ('a', [87, 168])
+dump_luna_v2/SwingXtimes_ep62.pkl decision 1: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 2: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 3: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 4: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 5: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 6: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 7: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 8: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 9: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 10: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 11: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 12: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 13: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 14: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 15: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 16: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 17: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 18: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 19: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 20: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 21: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 22: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 23: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 24: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 25: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 26: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 27: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 28: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 29: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 30: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 31: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 32: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 33: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 34: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 35: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 36: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 37: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 38: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 39: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 40: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 41: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 42: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 43: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 44: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 45: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 46: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 47: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 48: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep62.pkl decision 49: d1 ('b', [3, 170]) prim None
+dump_luna_v2/SwingXtimes_ep63.pkl decision 1: d1 ('b', [3, 43]) prim ('b', [85, 65])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 2: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 3: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 4: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 5: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 6: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 7: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 8: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 9: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 10: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 11: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 12: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 13: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 14: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 15: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 16: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 17: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 18: d1 ('b', [3, 43]) prim ('b', [85, 65])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 19: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 20: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 21: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 22: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 23: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 24: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 25: d1 ('b', [3, 43]) prim ('b', [85, 65])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 26: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 27: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 28: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 29: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 30: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 31: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 32: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 33: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 34: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 35: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 36: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 37: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 38: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 39: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 40: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 41: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 42: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 43: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 44: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 45: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 46: d1 ('b', [3, 43]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 47: d1 ('b', [29, 42]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 48: d1 ('b', [32, 44]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep63.pkl decision 49: d1 ('b', [30, 44]) prim ('b', [87, 183])
+dump_luna_v2/SwingXtimes_ep65.pkl decision 1: d1 ('b', [103, 99]) prim ('b', [89, 91])
+dump_luna_v2/SwingXtimes_ep65.pkl decision 3: d1 ('b', [88, 89]) prim ('b', [89, 91])
+dump_luna_v2/SwingXtimes_ep65.pkl decision 5: d1 ('b', [88, 89]) prim ('b', [89, 91])
+dump_luna_v2/SwingXtimes_ep66.pkl decision 3: d1 ('b', [53, 43]) prim ('b', [88, 74])
+dump_luna_v2/SwingXtimes_ep66.pkl decision 4: d1 ('b', [57, 197]) prim ('b', [92, 163])
+dump_luna_v2/SwingXtimes_ep67.pkl decision 0: d1 None prim ('a', [47, 99])
+dump_luna_v2/SwingXtimes_ep67.pkl decision 1: d1 ('b', [92, 71]) prim None
+dump_luna_v2/SwingXtimes_ep67.pkl decision 2: d1 ('b', [16, 126]) prim None
+dump_luna_v2/SwingXtimes_ep67.pkl decision 3: d1 ('b', [92, 71]) prim None
+dump_luna_v2/SwingXtimes_ep67.pkl decision 4: d1 ('b', [79, 171]) prim None
+dump_luna_v2/SwingXtimes_ep67.pkl decision 5: d1 ('b', [92, 71]) prim None
+dump_luna_v2/SwingXtimes_ep67.pkl decision 6: d1 ('b', [81, 174]) prim None
+dump_luna_v2/SwingXtimes_ep68.pkl decision 2: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 3: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 4: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 5: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 6: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 7: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 8: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 9: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 10: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 11: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 12: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 13: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 14: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 15: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 16: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 17: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 18: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 19: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 20: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 21: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 22: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 23: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 24: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 25: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 26: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 27: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 28: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 29: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 30: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 31: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 32: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 33: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 34: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 35: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 36: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 37: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 38: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 39: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 40: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 41: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 42: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 43: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 44: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 45: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 46: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 47: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 48: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep68.pkl decision 49: d1 ('b', [12, 69]) prim ('b', [94, 188])
+dump_luna_v2/SwingXtimes_ep69.pkl decision 2: d1 ('b', [11, 188]) prim ('b', [95, 176])
+dump_luna_v2/SwingXtimes_ep69.pkl decision 3: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 4: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 5: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 6: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 7: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 8: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 9: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 10: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 11: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 12: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 13: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 14: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 15: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 16: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 17: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 18: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 19: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 20: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 21: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 22: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 23: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 24: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 25: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 26: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 27: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 28: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 29: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 30: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 31: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 32: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 33: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 34: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 35: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 36: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 37: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 38: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 39: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 40: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 41: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 42: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 43: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 44: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 45: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 46: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 47: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 48: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep69.pkl decision 49: d1 ('b', [11, 188]) prim ('c', None)
+dump_luna_v2/SwingXtimes_ep71.pkl decision 2: d1 ('b', [85, 166]) prim ('b', [86, 167])
+dump_luna_v2/SwingXtimes_ep71.pkl decision 4: d1 ('b', [85, 166]) prim ('b', [86, 167])
+dump_luna_v2/SwingXtimes_ep71.pkl decision 6: d1 ('b', [85, 166]) prim ('b', [86, 167])
+dump_luna_v2/SwingXtimes_ep72.pkl decision 1: d1 ('b', [96, 89]) prim ('b', [91, 87])
+dump_luna_v2/SwingXtimes_ep72.pkl decision 6: d1 ('a', [89, 183]) prim ('d', None)
+dump_luna_v2/SwingXtimes_ep72.pkl decision 7: d1 ('a', [62, 201]) prim ('d', None)
+dump_luna_v2/SwingXtimes_ep72.pkl decision 8: d1 ('a', [78, 195]) prim ('d', None)
+dump_luna_v2/SwingXtimes_ep72.pkl decision 9: d1 ('a', [79, 195]) prim ('d', None)
+dump_luna_v2/SwingXtimes_ep72.pkl decision 10: d1 ('a', [79, 195]) prim ('d', None)
+dump_luna_v2/SwingXtimes_ep72.pkl decision 11: d1 ('a', [79, 195]) prim ('d', None)
+dump_luna_v2/SwingXtimes_ep73.pkl decision 1: d1 ('b', [41, 59]) prim ('b', [70, 74])
+dump_luna_v2/SwingXtimes_ep73.pkl decision 3: d1 ('b', [91, 77]) prim ('b', [70, 74])
+dump_luna_v2/SwingXtimes_ep73.pkl decision 4: d1 ('b', [85, 183]) prim ('b', [86, 183])
+dump_luna_v2/SwingXtimes_ep74.pkl decision 3: d1 ('b', [53, 36]) prim ('b', [91, 68])
+dump_luna_v2/SwingXtimes_ep74.pkl decision 4: d1 ('b', [65, 232]) prim ('b', [95, 190])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 2: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 3: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 4: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 5: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 6: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 7: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 8: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 9: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 10: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 11: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 12: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 13: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 14: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 15: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 16: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 17: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 18: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 19: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 20: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 21: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 22: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 23: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 24: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 25: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 26: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 27: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 28: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 29: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 30: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 31: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 32: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 33: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 34: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 35: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 36: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 37: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 38: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 39: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 40: d1 ('b', [23, 63]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 41: d1 ('b', [41, 55]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 42: d1 ('b', [35, 52]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 43: d1 ('b', [35, 52]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 44: d1 ('b', [38, 55]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 45: d1 ('b', [35, 55]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 46: d1 ('b', [34, 55]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 47: d1 ('b', [38, 55]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 48: d1 ('b', [35, 52]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep75.pkl decision 49: d1 ('b', [33, 52]) prim ('b', [92, 189])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 0: d1 None prim ('a', [59, 97])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 1: d1 ('b', [61, 81]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 2: d1 ('b', [87, 183]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 3: d1 ('b', [51, 221]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 4: d1 ('b', [42, 229]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 5: d1 ('b', [42, 221]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 6: d1 ('b', [42, 221]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 7: d1 ('b', [44, 224]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 8: d1 ('b', [44, 224]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 9: d1 ('b', [44, 224]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 10: d1 ('b', [44, 224]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 11: d1 ('b', [44, 224]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 12: d1 ('b', [40, 226]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 13: d1 ('b', [40, 226]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 14: d1 ('b', [32, 223]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 15: d1 ('b', [32, 223]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 16: d1 ('b', [32, 223]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 17: d1 ('b', [36, 221]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep77.pkl decision 18: d1 ('b', [36, 221]) prim ('b', [50, 102])
+dump_luna_v2/SwingXtimes_ep78.pkl decision 0: d1 None prim ('a', [104, 179])
+dump_luna_v2/SwingXtimes_ep78.pkl decision 1: d1 ('b', [38, 175]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 2: d1 ('b', [26, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 3: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 4: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 5: d1 ('b', [26, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 6: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 7: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 8: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 9: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 10: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 11: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 12: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 13: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 14: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 15: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 16: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 17: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 18: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 19: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 20: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 21: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 22: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 23: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 24: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 25: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 26: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 27: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 28: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 29: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 30: d1 ('b', [27, 168]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 31: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 32: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 33: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 34: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 35: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 36: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 37: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 38: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 39: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 40: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 41: d1 ('b', [27, 166]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 42: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 43: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 44: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 45: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 46: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 47: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 48: d1 ('b', [27, 167]) prim None
+dump_luna_v2/SwingXtimes_ep78.pkl decision 49: d1 ('b', [2, 195]) prim None
+dump_luna_v2/SwingXtimes_ep79.pkl decision 1: d1 ('b', [88, 81]) prim ('b', [89, 79])
+dump_luna_v2/SwingXtimes_ep79.pkl decision 3: d1 ('b', [88, 81]) prim ('b', [89, 79])
+dump_luna_v2/SwingXtimes_ep79.pkl decision 5: d1 ('b', [88, 81]) prim ('b', [89, 79])
+dump_luna_v2/VideoRepick_ep60.pkl decision 0: d1 ('a', [99, 123]) prim None
+dump_luna_v2/VideoRepick_ep61.pkl decision 0: d1 ('a', [105, 126]) prim ('a', [106, 126])
+dump_luna_v2/VideoRepick_ep61.pkl decision 2: d1 ('a', [105, 127]) prim ('a', [106, 127])
+dump_luna_v2/VideoRepick_ep62.pkl decision 0: d1 ('a', [93, 158]) prim ('a', [94, 158])
+dump_luna_v2/VideoRepick_ep63.pkl decision 2: d1 ('a', [107, 194]) prim ('a', [108, 194])
+dump_luna_v2/VideoRepick_ep64.pkl decision 0: d1 ('a', [83, 145]) prim ('a', [68, 147])
+dump_luna_v2/VideoRepick_ep65.pkl decision 0: d1 ('a', [111, 154]) prim ('a', [103, 157])
+dump_luna_v2/VideoRepick_ep66.pkl decision 0: d1 ('a', [89, 168]) prim ('a', [82, 171])
+dump_luna_v2/VideoRepick_ep66.pkl decision 2: d1 ('a', [54, 165]) prim ('a', [88, 169])
+dump_luna_v2/VideoRepick_ep67.pkl decision 0: d1 ('a', [55, 93]) prim ('a', [106, 94])
+dump_luna_v2/VideoRepick_ep68.pkl decision 0: d1 ('a', [101, 119]) prim ('a', [93, 118])
+dump_luna_v2/VideoRepick_ep68.pkl decision 2: d1 ('a', [109, 119]) prim ('a', [100, 117])
+dump_luna_v2/VideoRepick_ep68.pkl decision 4: d1 ('a', [25, 154]) prim ('a', [91, 121])
+dump_luna_v2/VideoRepick_ep69.pkl decision 0: d1 ('a', [96, 91]) prim ('a', [91, 89])
+dump_luna_v2/VideoRepick_ep69.pkl decision 2: d1 ('a', [96, 92]) prim ('a', [88, 88])
+dump_luna_v2/VideoRepick_ep69.pkl decision 4: d1 ('a', [16, 134]) prim ('a', [88, 89])
+dump_luna_v2/VideoRepick_ep70.pkl decision 0: d1 ('a', [27, 137]) prim ('a', [99, 175])
+dump_luna_v2/VideoRepick_ep71.pkl decision 0: d1 None prim ('a', [74, 174])
+dump_luna_v2/VideoRepick_ep72.pkl decision 0: d1 ('a', [35, 155]) prim ('a', [97, 142])
+dump_luna_v2/VideoRepick_ep73.pkl decision 0: d1 ('a', [23, 124]) prim ('a', [85, 188])
+dump_luna_v2/VideoRepick_ep74.pkl decision 0: d1 ('a', [5, 66]) prim ('a', [101, 180])
+dump_luna_v2/VideoRepick_ep74.pkl decision 2: d1 ('a', [22, 192]) prim ('a', [98, 179])
+dump_luna_v2/VideoRepick_ep74.pkl decision 4: d1 ('a', [108, 172]) prim ('a', [98, 178])
+dump_luna_v2/VideoRepick_ep75.pkl decision 0: d1 ('a', [58, 103]) prim ('a', [75, 98])
+dump_luna_v2/VideoRepick_ep76.pkl decision 0: d1 ('a', [106, 144]) prim None
+dump_luna_v2/VideoRepick_ep77.pkl decision 0: d1 ('a', [84, 118]) prim ('a', [71, 117])
+dump_luna_v2/VideoRepick_ep78.pkl decision 0: d1 ('a', [82, 135]) prim ('a', [72, 135])
+dump_luna_v2/VideoRepick_ep78.pkl decision 2: d1 ('a', [22, 142]) prim ('a', [72, 134])
+dump_luna_v2/VideoRepick_ep79.pkl decision 2: d1 ('a', [54, 172]) prim None
+dump_luna_v2/VideoRepick_ep79.pkl decision 4: d1 ('a', [53, 173]) prim None

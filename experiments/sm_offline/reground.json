@@ -1,0 +1,445 @@
+{
+ "SwingXtimes": {
+  "0.02": {
+   "d1": {
+    "right": 42,
+    "wrong": 3,
+    "phantom": 3,
+    "event": 16,
+    "fidelity_bad": 3,
+    "rescued": [],
+    "lift_flag": 10,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     70,
+     71,
+     76,
+     79
+    ]
+   },
+   "sm": {
+    "right": 45,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 7,
+    "fidelity_bad": 0,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   }
+  },
+  "0.03": {
+   "d1": {
+    "right": 42,
+    "wrong": 3,
+    "phantom": 3,
+    "event": 16,
+    "fidelity_bad": 3,
+    "rescued": [],
+    "lift_flag": 10,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     70,
+     71,
+     76,
+     79
+    ]
+   },
+   "sm": {
+    "right": 45,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 7,
+    "fidelity_bad": 0,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   }
+  },
+  "0.05": {
+   "d1": {
+    "right": 45,
+    "wrong": 3,
+    "phantom": 3,
+    "event": 13,
+    "fidelity_bad": 3,
+    "rescued": [],
+    "lift_flag": 10,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "sm": {
+    "right": 47,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 5,
+    "fidelity_bad": 0,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   }
+  },
+  "0.08": {
+   "d1": {
+    "right": 45,
+    "wrong": 4,
+    "phantom": 3,
+    "event": 12,
+    "fidelity_bad": 3,
+    "rescued": [],
+    "lift_flag": 10,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "sm": {
+    "right": 47,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 5,
+    "fidelity_bad": 0,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   }
+  },
+  "0.12": {
+   "d1": {
+    "right": 44,
+    "wrong": 3,
+    "phantom": 3,
+    "event": 14,
+    "fidelity_bad": 3,
+    "rescued": [],
+    "lift_flag": 10,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76
+    ]
+   },
+   "sm": {
+    "right": 47,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 5,
+    "fidelity_bad": 0,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   }
+  }
+ },
+ "VideoRepick": {
+  "0.02": {
+   "d1": {
+    "right": 16,
+    "wrong": 8,
+    "phantom": 3,
+    "event": 8,
+    "fidelity_bad": 5,
+    "rescued": [
+     74
+    ],
+    "lift_flag": 6,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   },
+   "sm": {
+    "right": 14,
+    "wrong": 5,
+    "phantom": 4,
+    "event": 13,
+    "fidelity_bad": 4,
+    "rescued": [
+     70,
+     74
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66
+    ]
+   }
+  },
+  "0.03": {
+   "d1": {
+    "right": 15,
+    "wrong": 9,
+    "phantom": 3,
+    "event": 8,
+    "fidelity_bad": 5,
+    "rescued": [
+     74
+    ],
+    "lift_flag": 6,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   },
+   "sm": {
+    "right": 14,
+    "wrong": 4,
+    "phantom": 3,
+    "event": 14,
+    "fidelity_bad": 3,
+    "rescued": [
+     70,
+     74
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66
+    ]
+   }
+  },
+  "0.05": {
+   "d1": {
+    "right": 15,
+    "wrong": 9,
+    "phantom": 3,
+    "event": 8,
+    "fidelity_bad": 5,
+    "rescued": [
+     74
+    ],
+    "lift_flag": 6,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   },
+   "sm": {
+    "right": 16,
+    "wrong": 4,
+    "phantom": 3,
+    "event": 12,
+    "fidelity_bad": 3,
+    "rescued": [
+     70,
+     74
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   }
+  },
+  "0.08": {
+   "d1": {
+    "right": 15,
+    "wrong": 8,
+    "phantom": 3,
+    "event": 9,
+    "fidelity_bad": 5,
+    "rescued": [
+     74
+    ],
+    "lift_flag": 6,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   },
+   "sm": {
+    "right": 16,
+    "wrong": 4,
+    "phantom": 3,
+    "event": 12,
+    "fidelity_bad": 3,
+    "rescued": [
+     70,
+     74
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   }
+  },
+  "0.12": {
+   "d1": {
+    "right": 13,
+    "wrong": 9,
+    "phantom": 2,
+    "event": 10,
+    "fidelity_bad": 6,
+    "rescued": [
+     74
+    ],
+    "lift_flag": 6,
+    "fallback": 0,
+    "won_kept": [
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   },
+   "sm": {
+    "right": 14,
+    "wrong": 8,
+    "phantom": 2,
+    "event": 10,
+    "fidelity_bad": 6,
+    "rescued": [
+     70,
+     74
+    ],
+    "lift_flag": 0,
+    "fallback": 0,
+    "won_kept": [
+     62,
+     63,
+     65,
+     66,
+     79
+    ]
+   }
+  }
+ },
+ "choice_score_sm": {
+  "0.02": 49,
+  "0.03": 51,
+  "0.05": 55,
+  "0.08": 55,
+  "0.12": 45
+ },
+ "chosen_r": 0.05
+}

@@ -1,0 +1,258 @@
+Write the task programs for five robot tasks: one Python file per task, each defining
+`view(mem) -> TaskView`. A memory module records everything that happens in an episode and calls the task's function
+before each decision of a robot controller. The function reads the record through `mem` and returns what the
+controller needs for its next command: a few state lines, the next command, and how sure it is.
+
+HOW THE CONTROLLER WORKS
+A language model controls a robot arm through a menu of high-level commands. At each decision it sees: the task goal;
+the observation text since its previous decision (each visible object by kind with its pixel position [y, x] in a
+256 x 256 front image, the gripper's pixel position, height and finger opening, each with a timestep t); the menu;
+and, at the first decision only, the demonstration video's observation text if the task has one. It never sees
+earlier steps again. It also sees a MEMORY text, rendered from the TaskView your function returns: your state lines,
+the recent commands, and a last line "NEXT: <why> -> choose '<choice>', point [y, x]". The controller answers with
+{"choice": "<label>", "point": [y, x] or null}; a point is a pixel in the front image (row y, column x), needed by
+commands that act on an object. An episode allows at most 50 decisions.
+
+THE TASKS (example goals as the controller receives them, and the menus)
+RouteStick
+  example goals (train episodes): watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path
+  menu: a. move to the nearest left target by circling around the stick clockwise; b. move to the nearest right target by circling around the stick clockwise; c. move to the nearest left target by circling around the stick counterclockwise; d. move to the nearest right target by circling around the stick counterclockwise
+SwingXtimes
+  example goals (train episodes): pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+                                  pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion two times, finally press the button to stop
+                                  pick up the green cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+  menu: a. pick up the cube [needs a point]; b. move to the top of the target [needs a point]; c. put the cube on the table; d. press the button
+VideoUnmaskSwap
+  example goals (train episodes): watch the video carefully, then pick up the container hiding the blue cube
+                                  watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the green cube
+                                  watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the red cube
+  menu: a. pick up the container [needs a point]; b. put down the container
+StopCube
+  example goals (train episodes): press the button to stop the cube just as it reaches the target for the fifth time
+                                  press the button to stop the cube just as it reaches the target for the fourth time
+                                  press the button to stop the cube just as it reaches the target for the second time
+  menu: a. move to the top of the button to prepare; b. remain static; c. press button to stop the cube
+VideoRepick
+  example goals (train episodes): watch the video carefully, then pick up the same block that was previously picked up again, finally put it down and press the button to stop
+                                  watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for three times, finally put it down and press the button to stop
+                                  watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for two times, finally put it down and press the button to stop
+  menu: a. pick up the cube [needs a point]; b. put it down; c. press the button to finish
+
+THE MEMORY MODULE (installed as arbiter_kb.memmod; generated from its source: signatures and documentation)
+```python
+# arbiter_kb.memmod.api
+L3: what a task program may use, what it returns, and how that reaches the action model.
+
+A task program is one file with one function:
+
+    def view(mem: Memory) -> TaskView
+
+It reads the episode through `mem` (world coordinates and probabilities included) and returns a few state lines, the
+next command, a confidence and a short reason. The renderer turns that into the MEMORY text. The action model never
+sees world coordinates or distributions: the only position in the text is the pixel point of the next command.
+
+The renderer adds two guards that no task program has to write:
+  stall           the latest `stall_n` commands had the same label and made no progress -> a STALLED line that
+                  lists the other options; if the view still chooses the stalled label, NEXT switches to its first
+                  alternative with another label, or to "cannot tell";
+  low confidence  the view's confidence is below `tau` -> an UNCERTAIN line with the alternatives it listed.
+
+class Memory:
+    # The query API. Phases are "demo" (the demonstration video) and "exec" (the robot acting).
+    task: str
+    cache: dict  # free for your program; cleared at the start of every episode
+    def goal(self) -> 'str': ...
+        # The task goal text.
+    def menu(self) -> 'list': ...
+        # The current menu: [{"label", "action", "need_parameter"}].
+    def label(self, *words: 'str') -> 'str | None': ...
+        # The label of the FIRST menu option whose action text contains every word (case-insensitive), or None. Several options can share words (e.g. "left" and "clockwise"): give enough words, or use labels().
+    def labels(self, *words: 'str') -> 'list[str]': ...
+        # The labels of all menu options whose action text contains every word (case-insensitive), in menu order.
+    def now(self) -> 'int': ...
+        # The time of the latest frame (-1 before any frame).
+    def exec_start(self) -> 'int | None': ...
+        # The time of the first execution frame (None while only demonstration frames exist). Frames before it are the demonstration video; a task without a video starts in the execution phase.
+    def frames(self, phase: 'str | None' = None) -> 'list[FrameRec]': ...
+        # Every recorded frame of a phase, oldest first: .t, .phase, .obs (FrameObs), .flags.
+    def commands(self, ok_only: 'bool' = False) -> 'list[CommandRec]': ...
+        # Commands so far, oldest first: .label, .action, .point, .obj (object at the point), .result ("executed", "no_op", "api_error", "planner_error" or "harness_error"), .ok (result == "executed": the simulator ran it, which does not mean it achieved anything), .n_frames (frames recorded while it ran), .flags.
+    def frames_of(self, command: 'CommandRec') -> 'list[FrameRec]': ...
+        # The frames recorded while a command ran (empty if the clock did not advance).
+    def issues(self) -> 'list[dict]': ...
+        # Data-quality flags of the record (jumps, track jumps, low track quality, commands without progress).
+    def goal_number(self, default: 'int' = 1) -> 'int': ...
+        # The repeat count the goal states ("three times", "twice", "again"), else `default`.
+    def goal_ordinal(self, default: 'int' = 1) -> 'int': ...
+        # The ordinal the goal states ("for the fourth time"), else `default`.
+    def goal_colors(self) -> 'list[str]': ...
+        # Colour words in the goal, in order of mention (repeats kept).
+    def inventory(self) -> 'list[dict]': ...
+        # What the record holds about every object, one dict each: {"id", "cls", "color" (or None), "demo_frames", "exec_frames" (frames in which it was visible), "first_t", "last_t", "last_phase", "visible" (now), "moved_m" (xy extent of all its sightings, metres), "jumps", "low_q" (flag counts)}. Start here to see which ids, classes and colours an episode really has.
+    def objects(self, cls: 'str | None' = None, color: 'str | None' = None) -> 'list[str]': ...
+        # Object ids, optionally of one class ("cube", "container", "target", "button", ...) or colour.
+    def cls(self, obj: 'str') -> 'str | None': ...
+        # The class of an object id.
+    def visible(self, obj: 'str') -> 'bool': ...
+        # Visible in the latest frame.
+    def xyz(self, obj: 'str') -> 'np.ndarray | None': ...
+        # Last observed world position (metres), or None if never seen.
+    def pixel(self, obj: 'str', phase: 'str | None' = None) -> 'list | None': ...
+        # Last observed pixel as [y, x] (the controller's point format), or None if never seen. phase=None: the latest sighting in any phase, so early in the execution phase it can be a demonstration position (check seen(obj)["phase"] / ["age"]); phase="exec" or "demo": the latest sighting in that phase only, None if the object was not seen in it.
+    def seen(self, obj: 'str') -> 'dict | None': ...
+        # How fresh the object's last position is: {"t", "phase", "age" (frames since then; 0 = visible now), "visible"}; None if never seen. A position from the demonstration phase, or an old one, may be stale.
+    def last_seen(self, obj: 'str') -> 'int | None': ...
+        # The time of the last frame in which the object was visible, or None.
+    def object_at(self, point) -> 'str | None': ...
+        # The visible object nearest to pixel [y, x] in the latest frame, or None.
+    def mean_xy(self, obj: 'str', phase: 'str | None' = None) -> 'np.ndarray | None': ...
+        # Mean world xy of an object over a phase (for objects that do not move).
+    def ee(self) -> 'np.ndarray | None': ...
+        # End-effector world position in the latest frame.
+    def events(self, kind=None, phase: 'str | None' = None, obj: 'str | None' = None) -> 'list[Event]': ...
+        # Detected events, oldest first: .t, .phase, .kind, .obj, .args, .data. `kind` may be one name or a collection. Each phase has its own detectors, so every object visible in a phase's first frame gives an `appear` there. All events are causal (reported when complete, from frames up to .t). Kinds: appear / disappear an object became visible / stopped being visible (.obj; disappear: data["last_xyz"]) move_start / move_stop a CONTAINER started / stopped moving (.obj, data["xyz"]); other classes give none near_pass two moving containers passed close to each other (.args = (a, b)); reported when the pass ends grip_close / grip_open the fingers closed / opened (data["ee"], data["width"]); says nothing about holding hand_pause the hand stopped after moving (data["ee"], data["closed"]) pick_up the fingers closed on something (.obj = the object at the hand, or "unknown") release the fingers opened while holding (.obj = what was held; data["how"] = "placed", "set_down" or "dropped") press a closed, empty hand dipped low and rose again (a button press) hold_above a pause while holding, hand high and off to one side (data["side"] = "left" or "right", the robot's left is +y); a repeat on the same side is not reported Detection is from robot state and tracks, not from command results, and it can miss or add events: compare with commands() and lifts() before counting on one kind.
+    def held(self, phase: 'str' = 'exec') -> 'str | None': ...
+        # The object in the gripper now: its id, "unknown" if something is held but not identified, else None.
+    def lifts(self, phase: 'str | None' = None, min_dz: 'float' = 0.03, cls: 'str | None' = None) -> 'list[Lift]': ...
+        # Intervals in which an object was more than `min_dz` above its resting height: .obj, .t0, .t1, .dz, .ongoing. Does not depend on the gripper.
+    def path(self, who: 'str' = 'ee', phase: 'str | None' = None, clean: 'bool' = True) -> 'Path': ...
+        # Positions over time of the end effector ("ee") or an object, in continuous pieces. clean=True ends a piece at every flagged jump and drops orphan frames after one (see .dropped). Use .segments(by="stops") or .segments(by="visits", places={name: xy}); each segment has .t0 .t1 .pts .start .end .dy (> 0: toward the robot's left) .rotation() (+1 counterclockwise, -1 clockwise, seen from above).
+    def arrivals(self, obj: 'str', place, radius: 'float' = 0.03, phase: 'str | None' = 'exec') -> 'list[int]': ...
+        # Times at which `obj` entered the disc of `radius` metres around `place` (an object id or an xy).
+    def counts(self, ok_only: 'bool' = True) -> 'dict': ...
+        # Number of commands per menu label (executed ones only by default).
+    def stalled(self) -> 'int': ...
+        # How many of the latest commands in a row had the same label and made no progress.
+    def belief(self, pred: 'str', subj: 'str') -> 'Answer': ...
+        # A relation belief: .value .conf .t .source .support .probs. Supported: belief("Inside", cube) -> the container hiding the cube.
+
+class TaskView:
+    state: list  # a few short lines for the action model (no world coordinates)
+    choice: str | None = None  # menu label of the next command; None: the program cannot tell
+    point: list | None = None  # [y, x] pixel for commands that need one
+    confidence: float = 1.0  # 0..1 that `choice` (with `point`) is right
+    why: str = ""  # one short clause shown before the choice
+    alternatives: list = field(default_factory=list)  # [(choice, point, confidence)], best first, for the guard
+
+# result types
+class FrameRec:
+    i: int  # index in Timeline.frames
+    t: int
+    phase: str  # "demo" | "exec"
+    obs: FrameObs
+    flags: set = field(default_factory=set)
+
+class CommandRec:
+    index: int  # 0-based decision index
+    label: str | None
+    action: str
+    point: list | None  # [y, x] as sent
+    obj: str | None  # the object the point selected (nearest visible object), or None
+    t: int  # time of the last frame before the command
+    menu: list
+    result: str | None = None  # None while it is executing; else one of RESULTS
+    status: str | None = None
+    n_frames: int = 0  # frames recorded while it ran
+    first_frame: int | None = None  # index of its first frame in Timeline.frames
+    flags: set = field(default_factory=set)
+    ok  # property: The executor's result was "executed".
+
+class Event:
+    t: int
+    phase: str
+    kind: str
+    obj: str | None  # the object it is about (for pick_up / release: the object at the hand), or None
+    args: tuple = ()
+    data: dict = field(default_factory=dict)
+    conf: float = 1.0
+
+class Path:
+    """Positions over time of the end effector or of one object, in continuous pieces: a piece ends where the
+timeline flags a jump, so no chord ever spans a teleport."""
+    who: str
+    pieces: list  # list of (ts [N], pts [N, 3])
+    dropped: list  # (t, reason) of frames left out by clean=True
+    pts  # property: All kept points, [N, 3].
+    ts  # property: Times of all kept points, [N].
+    def segments(self, by: 'str' = 'stops', places: 'dict | None' = None, radius: 'float | None' = None, v_stop: 'float' = 0.002, n_stop: 'int' = 3, min_move: 'float' = 0.02) -> 'list[Segment]': ...  # Cut the path at events. by="stops": at pauses (speed below `v_stop` m/frame for `n_stop` frames); moves shorter than `min_move` are left out. by="visits": at visits to `places` ({name: xy}); a visit is a run of frames within `radius` of a place (default: 0.3 x the smallest distance between two places, kept within 1.5 - 5 cm). One segment per pair of consecutive visits to different places, plus the approach to the first visited place when the path starts away from it.
+
+class Segment:
+    """One piece of a path between two cut points. xyz in world metres (+x forward, +y robot's left, +z up)."""
+    t0: int
+    t1: int
+    pts: np.ndarray  # [N, 3]
+    start: str | None = None  # name of the place it leaves (segments(by="visits")), else None
+    end: str | None = None  # name of the place it reaches, else None
+    displacement  # property: End point minus start point, [3].
+    dy  # property: > 0: it ends further to the robot's left than it starts.
+    length  # property: Path length in the xy plane, m.
+    def rotation(self, center=None, min_area: 'float' = 1e-06) -> 'int': ...  # +1 counterclockwise, -1 clockwise (seen from above), 0 if the path is too straight to tell.
+    def swept(self, center=None) -> 'float': ...  # Signed area (m^2) the path sweeps about `center` (xy; default: the midpoint of its end points), seen from above: > 0 counterclockwise, < 0 clockwise.
+
+class Lift:
+    obj: str
+    t0: int
+    t1: int
+    dz: float  # highest rise above its resting height, m
+    ongoing: bool  # still up at the last frame
+
+class Answer:
+    """The uniform result of a belief query."""
+    value: object  # the most likely value (None: unknown)
+    conf: float  # its probability, 0..1
+    t: int  # time of the latest evidence
+    source: str  # provider name
+    support: list = field(default_factory=list)
+    probs: dict = field(default_factory=dict)  # every hypothesis with its probability (None key: unknown/elsewhere)
+
+# arbiter_kb.types (world frame: +x forward, +y the robot's left, +z up, metres)
+class FrameObs:
+    t: int
+    objects: dict[str, ObjObs]
+    ee_xyz: np.ndarray  # [3] end-effector position
+    gripper_width: float  # metres, sum of finger widths
+    is_video: bool
+    rgb: np.ndarray | None = None  # front image, only when a later phase needs it
+
+class ObjObs:
+    """One object in one frame, as a Source reports it. `id` is the track id and may be WRONG
+under corruption; positions are always the truth of whatever the track is following."""
+    id: str  # e.g. "bin_0", "cube_green"
+    cls: str  # "container" | "cube" | "target" (a flat place a cube goes onto; it hides nothing)
+    visible: bool
+    xyz: np.ndarray | None  # world metres; None if not visible
+    uv: np.ndarray | None  # front-image pixel (u = column, v = row); None if not visible / no camera
+    track_q: float  # 0..1 tracker quality (oracle and synthetic: 1.0)
+
+# data-quality flags
+Frame flags
+  phase_start   the first frame of the execution phase
+  jump          the end effector moved more than `jump_m` (0.08 m) since the previous frame of the same phase: a
+                reset or a teleport, not a motion
+  obj_jump:<id> that object's track moved more than `jump_m` between two consecutive sightings in the same phase
+                (in one frame, or across a gap in which it was not visible: a track break)
+  low_q:<id>    that object's track quality is below `low_q`
+Command flags
+  unparsed      the controller's answer could not be read (no command, no label, or a point that is not two numbers)
+  failed        the executor's result was not "executed"
+  no_time       no frame was recorded while the command ran (the clock did not advance)
+
+Command results (CommandRec.result, as the harness reports them)
+  executed       the simulator ran the command (frames were recorded; this says nothing about task progress)
+  no_op          a valid command that changed nothing: no frame was recorded
+  api_error      the simulator rejected the command (not on the menu, or a missing / unusable point)
+  planner_error  the motion planner found no plan for it
+  harness_error  an infrastructure error
+Only "executed" continues the episode in the benchmark harness; any other result ends it.
+```
+
+REQUIREMENTS
+- Five files, named RouteStick.py, SwingXtimes.py, VideoUnmaskSwap.py, StopCube.py, VideoRepick.py. Each: Python 3.11
+  standard library, numpy, and `from arbiter_kb.memmod import TaskView`; defines `view(mem)`; shares no code with
+  the others.
+- Read the episode only through `mem`. Deterministic; fast (it runs before every decision).
+- The state lines are for the controller: short, no world coordinates, no record times, no object ids. Positions
+  reach it only as the pixel point.
+- An exception inside view() is caught; the controller then gets a task-agnostic record without a NEXT line.
+
+Answer with the five complete files, each in its own ```python block whose first line is `# file: <Task>.py`.

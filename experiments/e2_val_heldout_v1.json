@@ -1,0 +1,52 @@
+{
+ "schema_version": 4,
+ "name": "e2-val-heldout-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "arms": [
+  "bsg2_m",
+  "mm_m",
+  "ld_m",
+  "kb_m",
+  "gen_iter",
+  "opus_code_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "val",
+   "episodes": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "E2 clean held-out set: validation 35-49, never used by any study; run once after this commit"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "E2 (paper/E2_PREREG.md): primary bsg2_m - kb_m and bsg2_m - mm_m, task-stratified bootstrap 95% CI (10,000, seed 0)",
+  "api_cost_stop_usd": 0.9
+ }
+}

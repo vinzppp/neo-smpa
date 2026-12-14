@@ -1,0 +1,82 @@
+{
+ "schema_version": 4,
+ "name": "memmod-d1-bsg-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/memmod",
+ "preregistration": "experiments/memmod_design/PREREG.md",
+ "arms": [
+  "mem3sxd1_m",
+  "mem3nxd1_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "train",
+   "episodes": [],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "memmod d1 BSG ablation (PREREG.md): simple and no belief provider on VideoUnmaskSwap train eps 60-99; pairs with mem3xd1_m of memmod_d1_eval_v1",
+   "episodes_by_task": {
+    "VideoUnmaskSwap": [
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99
+    ],
+    "RouteStick": [],
+    "SwingXtimes": [],
+    "StopCube": [],
+    "VideoRepick": []
+   }
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "memmod d1 BSG ablation (PREREG.md): simple and no belief provider on VideoUnmaskSwap train eps 60-99; pairs with mem3xd1_m of memmod_d1_eval_v1",
+  "api_cost_stop_usd": 0.3
+ }
+}

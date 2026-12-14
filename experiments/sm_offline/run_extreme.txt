@@ -1,0 +1,50 @@
+{
+ "select": "extreme (exploratory)",
+ "rules_sha256": "c6a31ebd9bd6e9d4",
+ "reference_sanity_won_with_d1_disagreement": [],
+ "lost_rescued": [
+  61,
+  68,
+  72,
+  75
+ ],
+ "lost_not_rescued": [
+  60,
+  62,
+  63,
+  69,
+  77,
+  78
+ ],
+ "lost_no_decision_to_score": [
+  73
+ ],
+ "won_harmed": [],
+ "lost_harmed_before_first_error": [
+  77
+ ],
+ "committed_targets_ok": {
+  "60": false,
+  "61": true,
+  "62": false,
+  "63": false,
+  "64": true,
+  "65": true,
+  "66": true,
+  "67": true,
+  "68": true,
+  "69": false,
+  "70": true,
+  "71": true,
+  "72": true,
+  "73": null,
+  "74": true,
+  "75": false,
+  "76": true,
+  "77": false,
+  "78": false,
+  "79": true
+ },
+ "n_won": 9,
+ "n_lost": 11
+}

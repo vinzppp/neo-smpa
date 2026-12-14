@@ -1,0 +1,74 @@
+{
+  "schema_version": 4,
+  "frozen": true,
+  "extends": "e2_base_v1.json",
+  "parent_manifest_sha": "5ef2d74e291103ae",
+  "research_branch": "research/pi05-exec",
+  "preregistration": "ai/plans/pi05_exec.md",
+  "direct_fallback": "none",
+  "require_dump": true,
+  "executor": "pi05",
+  "name": "pi05-stream-r5-v1",
+  "arms": [
+    "mem3dxrcigs_m"
+  ],
+  "perception": "hodor",
+  "perception_vocab": "v2",
+  "pi05_subgoal": "memory",
+  "overrides": {
+    "watchdog": {
+      "episode_wall_s": 5400,
+      "reset_wall_s": 2400,
+      "executor_command_wall_s": 1200
+    }
+  },
+  "stages": {
+    "smoke": {
+      "split": "train",
+      "episodes": [],
+      "episodes_by_task": {
+        "SwingXtimes": [
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "VideoRepick": [
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "VideoUnmaskSwap": [
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "RouteStick": [
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      "backend": "api",
+      "observations": [
+        {
+          "mode": "clean",
+          "seed": 73301,
+          "dropout": 0.0,
+          "jitter_px": 0.0,
+          "bridge": "memi_slots"
+        }
+      ],
+      "note": "round 5: 20 train episodes not looked at before (75-79), run once; pass lines fixed in ai/plans/pi05_exec.md, round 5. The stage is named smoke only because the harness has no other free train stage"
+    }
+  },
+  "run_note": "the pi0.5 server must be listening (PI05_HOST, PI05_PORT; /root/pi05 on the pod) and PI05_CLIENT_PATH must hold openpi_client and its two pure-python dependencies; the rest as recipe_hodor_v1 (dummy OPENAI_API_KEY, MEMMOD_DUMP outside the repository, HODOR variables as /root/mm/run_conf.sh). No model is called.",
+  "pi05_inputs": "official"
+}

@@ -1,0 +1,36 @@
+{
+ "schema_version": 4,
+ "name": "memmod-ledger-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/memmod",
+ "preregistration": "experiments/memmod_design/PREREG.md",
+ "arms": [
+  "mem3xledger_m"
+ ],
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [
+    0,
+    1
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "memmod sample episodes for the designer's dossier: no task program, controller alone, train eps 0-1; run with MEMMOD_DUMP"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "memmod sample episodes for the designer's dossier: no task program, controller alone, train eps 0-1; run with MEMMOD_DUMP",
+  "api_cost_stop_usd": 0.05
+ }
+}

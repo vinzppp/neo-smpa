@@ -1,0 +1,99 @@
+{
+ "schema_version": 4,
+ "name": "e1-task-view-v1",
+ "frozen": true,
+ "extends": "memory_or_policy_g1_v1.json",
+ "parent_manifest_sha": "75ee3199ac0853fe",
+ "research_branch": "research/e1-task-view",
+ "preregistration": "none: EXPLORATORY E1 (post hoc design after confirmation_20261102T170540Z). Coordinator brief 2026-12-08, approved by the user. Validation split only.",
+ "execution_image": "arbiterkb-robomme-cpu:bb6c37c",
+ "execution_host": "Mac, Docker linux/amd64, CPU rendering",
+ "arms": [
+  "gen",
+  "bsg2_m",
+  "mm_m",
+  "ld_m",
+  "kb_m"
+ ],
+ "memory_policy": {
+  "memories": {
+   "bsg2": "arbiter_kb/bsg2_memory.py BSG2Memory (task-specific belief scene graph view; exploratory)",
+   "gen": "stress/mop_policy.py GenPolicy: memory policy (fields) and action policy generated once per episode by the controller model from goal, menu and demonstration text; close to MEMI's un-optimized Init stage but per episode and without training episodes"
+  }
+ },
+ "stages": {
+  "smoke": {
+   "split": "val",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "debug episodes: the only episodes used to develop bsg2"
+  },
+  "validation": {
+   "split": "val",
+   "episodes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "evaluation episodes, never used for debugging; run once after the code is frozen"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "EXPLORATORY E1: bsg2_m vs kb_m and ld_m on unused validation episodes; paired differences with task-stratified bootstrap 95% intervals (10,000 resamples, seed 0)",
+  "api_cost_stop_usd": 5.9,
+  "budget_note": "E1 total cap $6 (raised from $3 when the gen arm was added, user 2026-12-08). Before this stage $0.055 was spent (envcheck, gen smoke, two bsg2 debug runs), so the evaluation stage stops at $5.9 of its own rows."
+ },
+ "freeze_note": "Code frozen at this commit before any evaluation episode (val 5-34) was run. bsg2 was developed on val 0-4 only (bsg2_debug1: 22/25; bsg2_debug2 re-ran the 3 failures after two view fixes: StopCube ep1 now succeeds, VideoRepick ep2/ep3 still press the button one cycle early although the view shows '2 of 3 required')."
+}

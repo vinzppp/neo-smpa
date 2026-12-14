@@ -1,0 +1,11 @@
+RouteStick: decisions 78, prim differs from d1 0, d1 replay differs from the recorded command 0
+StopCube: decisions 125, prim differs from d1 0, d1 replay differs from the recorded command 0
+SwingXtimes: decisions 505, prim differs from d1 5, d1 replay differs from the recorded command 301
+VideoRepick: decisions 58, prim differs from d1 0, d1 replay differs from the recorded command 20
+VideoUnmaskSwap: decisions 38, prim differs from d1 0, d1 replay differs from the recorded command 7
+TOTAL decisions 804, differ 5
+dump_luna_v2/SwingXtimes_ep72.pkl decision 7: d1 ('a', [62, 201]) prim ('b', [14, 195])
+dump_luna_v2/SwingXtimes_ep72.pkl decision 8: d1 ('a', [78, 195]) prim ('b', [14, 195])
+dump_luna_v2/SwingXtimes_ep72.pkl decision 9: d1 ('a', [79, 195]) prim ('b', [14, 195])
+dump_luna_v2/SwingXtimes_ep72.pkl decision 10: d1 ('a', [79, 195]) prim ('b', [14, 195])
+dump_luna_v2/SwingXtimes_ep72.pkl decision 11: d1 ('a', [79, 195]) prim ('b', [14, 195])

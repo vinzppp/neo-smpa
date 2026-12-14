@@ -1,0 +1,81 @@
+dump_direct_v2/SwingXtimes_ep65 decision 1: pixel>12: d1 ('b', [103, 99]) prim1 ('b', [89, 91])
+dump_direct_v2/SwingXtimes_ep66 decision 3: pixel>12: d1 ('b', [53, 43]) prim1 ('b', [88, 74])
+dump_direct_v2/SwingXtimes_ep66 decision 4: pixel>12: d1 ('b', [57, 197]) prim1 ('b', [92, 163])
+dump_direct_v2/SwingXtimes_ep67 decision 0: label: d1 None prim1 ('a', [47, 99])
+dump_direct_v2/SwingXtimes_ep67 decision 1: label: d1 ('b', [92, 71]) prim1 None
+dump_direct_v2/SwingXtimes_ep67 decision 2: label: d1 ('b', [16, 126]) prim1 None
+dump_direct_v2/SwingXtimes_ep67 decision 3: label: d1 ('b', [92, 71]) prim1 None
+dump_direct_v2/SwingXtimes_ep67 decision 4: label: d1 ('b', [79, 171]) prim1 None
+dump_direct_v2/SwingXtimes_ep67 decision 5: label: d1 ('b', [92, 71]) prim1 None
+dump_direct_v2/SwingXtimes_ep67 decision 6: label: d1 ('b', [81, 174]) prim1 None
+dump_direct_v2/SwingXtimes_ep74 decision 3: pixel>12: d1 ('b', [53, 36]) prim1 ('b', [91, 68])
+dump_direct_v2/SwingXtimes_ep74 decision 4: pixel>12: d1 ('b', [65, 232]) prim1 ('b', [95, 190])
+dump_direct_v2/VideoRepick_ep64 decision 0: pixel>12: d1 ('a', [83, 145]) prim1 ('a', [68, 147])
+dump_direct_v2/VideoRepick_ep64 decision 2: pixel>12: d1 ('a', [21, 153]) prim1 ('a', [69, 147])
+dump_direct_v2/VideoRepick_ep64 decision 4: pixel>12: d1 ('a', [21, 152]) prim1 ('a', [69, 145])
+dump_direct_v2/VideoRepick_ep66 decision 2: pixel>12: d1 ('a', [54, 165]) prim1 ('a', [88, 169])
+dump_direct_v2/VideoRepick_ep77 decision 0: pixel>12: d1 ('a', [84, 118]) prim1 ('a', [71, 117])
+dump_direct_v2/VideoRepick_ep78 decision 2: pixel>12: d1 ('a', [22, 142]) prim1 ('a', [72, 134])
+dump_direct_v2: decisions in won episodes 235
+dump_direct/SwingXtimes_ep69 decision 0: label: d1 None prim1 ('a', [121, 139])
+dump_direct/SwingXtimes_ep69 decision 1: label: d1 ('b', [16, 115]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 2: label: d1 ('b', [6, 115]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 3: label: d1 ('b', [64, 84]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 4: label: d1 ('b', [63, 82]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 5: label: d1 ('b', [72, 80]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 6: label: d1 ('b', [71, 75]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 7: label: d1 ('b', [70, 76]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 8: label: d1 ('b', [66, 81]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 9: label: d1 ('b', [71, 81]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 10: label: d1 ('b', [71, 81]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 11: label: d1 ('b', [70, 82]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 12: label: d1 ('b', [70, 82]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 13: label: d1 ('b', [70, 82]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 14: label: d1 ('b', [71, 81]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 15: label: d1 ('b', [65, 75]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 16: label: d1 ('b', [72, 79]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 17: label: d1 ('b', [72, 79]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 18: label: d1 ('b', [42, 156]) prim1 None
+dump_direct/SwingXtimes_ep69 decision 19: pixel>12: d1 ('b', [78, 167]) prim1 ('b', [77, 140])
+dump_direct/SwingXtimes_ep69 decision 20: label: d1 ('c', None) prim1 ('b', [77, 140])
+dump_direct/SwingXtimes_ep69 decision 21: label: d1 ('d', None) prim1 ('a', [89, 177])
+dump_direct/VideoRepick_ep64 decision 2: pixel>12: d1 ('a', [21, 153]) prim1 ('a', [76, 146])
+dump_direct/VideoRepick_ep64 decision 4: pixel>12: d1 ('a', [21, 152]) prim1 ('a', [75, 144])
+dump_direct/VideoRepick_ep68 decision 2: pixel>12: d1 ('a', [109, 119]) prim1 ('a', [97, 117])
+dump_direct/VideoRepick_ep68 decision 4: pixel>12: d1 ('a', [102, 122]) prim1 ('a', [89, 121])
+dump_direct/VideoRepick_ep77 decision 0: pixel>12: d1 ('a', [24, 122]) prim1 ('a', [59, 116])
+dump_direct/VideoRepick_ep78 decision 0: pixel>12: d1 ('a', [63, 120]) prim1 ('a', [73, 135])
+dump_direct/VideoRepick_ep78 decision 2: pixel>12: d1 ('a', [63, 120]) prim1 ('a', [72, 134])
+dump_direct: decisions in won episodes 300
+dump_luna_v2/SwingXtimes_ep65 decision 1: pixel>12: d1 ('b', [103, 99]) prim1 ('b', [89, 91])
+dump_luna_v2/SwingXtimes_ep66 decision 3: pixel>12: d1 ('b', [53, 43]) prim1 ('b', [88, 74])
+dump_luna_v2/SwingXtimes_ep66 decision 4: pixel>12: d1 ('b', [57, 197]) prim1 ('b', [92, 163])
+dump_luna_v2/SwingXtimes_ep67 decision 0: label: d1 None prim1 ('a', [47, 99])
+dump_luna_v2/SwingXtimes_ep67 decision 1: label: d1 ('b', [92, 71]) prim1 None
+dump_luna_v2/SwingXtimes_ep67 decision 2: label: d1 ('b', [16, 126]) prim1 None
+dump_luna_v2/SwingXtimes_ep67 decision 3: label: d1 ('b', [92, 71]) prim1 None
+dump_luna_v2/SwingXtimes_ep67 decision 4: label: d1 ('b', [79, 171]) prim1 None
+dump_luna_v2/SwingXtimes_ep67 decision 5: label: d1 ('b', [92, 71]) prim1 None
+dump_luna_v2/SwingXtimes_ep67 decision 6: label: d1 ('b', [81, 174]) prim1 None
+dump_luna_v2/SwingXtimes_ep73 decision 1: pixel>12: d1 ('b', [41, 59]) prim1 ('b', [70, 74])
+dump_luna_v2/SwingXtimes_ep73 decision 3: pixel>12: d1 ('b', [91, 77]) prim1 ('b', [70, 74])
+dump_luna_v2/SwingXtimes_ep74 decision 3: pixel>12: d1 ('b', [53, 36]) prim1 ('b', [91, 68])
+dump_luna_v2/SwingXtimes_ep74 decision 4: pixel>12: d1 ('b', [65, 232]) prim1 ('b', [95, 190])
+dump_luna_v2/VideoRepick_ep66 decision 2: pixel>12: d1 ('a', [54, 165]) prim1 ('a', [88, 169])
+dump_luna_v2/VideoRepick_ep74 decision 0: pixel>12: d1 ('a', [5, 66]) prim1 ('a', [101, 180])
+dump_luna_v2/VideoRepick_ep74 decision 2: pixel>12: d1 ('a', [22, 192]) prim1 ('a', [98, 179])
+dump_luna_v2: decisions in won episodes 342
+dump_direct SwingXtimes label 21
+dump_direct SwingXtimes pixel>12 1
+dump_direct VideoRepick pixel<=12 9
+dump_direct VideoRepick pixel>12 7
+dump_direct_v2 SwingXtimes label 7
+dump_direct_v2 SwingXtimes pixel<=12 8
+dump_direct_v2 SwingXtimes pixel>12 5
+dump_direct_v2 VideoRepick pixel<=12 9
+dump_direct_v2 VideoRepick pixel>12 6
+dump_luna_v2 SwingXtimes label 7
+dump_luna_v2 SwingXtimes pixel<=12 9
+dump_luna_v2 SwingXtimes pixel>12 7
+dump_luna_v2 VideoRepick pixel<=12 9
+dump_luna_v2 VideoRepick pixel>12 3

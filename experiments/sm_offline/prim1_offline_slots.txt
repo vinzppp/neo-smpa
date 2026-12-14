@@ -1,0 +1,581 @@
+{
+ "SwingXtimes": {
+  "truth_snap": {
+   "machine": {
+    "lost_rescued": [
+     61,
+     63,
+     68,
+     69,
+     72,
+     75,
+     77
+    ],
+    "won_harmed": [
+     67
+    ],
+    "lost_harmed_before_first": []
+   },
+   "d1": {
+    "lost_rescued": [],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   },
+   "d1_replay": {
+    "lost_rescued": [],
+    "won_harmed": [
+     67
+    ],
+    "lost_harmed_before_first": [
+     60,
+     62,
+     77,
+     78
+    ]
+   },
+   "prim1": {
+    "lost_rescued": [
+     61,
+     63,
+     68,
+     69,
+     72,
+     75
+    ],
+    "won_harmed": [
+     67
+    ],
+    "lost_harmed_before_first": [
+     77
+    ]
+   },
+   "d1_slots": {
+    "lost_rescued": [
+     61,
+     63,
+     68,
+     69,
+     72,
+     75
+    ],
+    "won_harmed": [
+     67
+    ],
+    "lost_harmed_before_first": [
+     60,
+     62,
+     77,
+     78
+    ]
+   },
+   "prim1_slots": {
+    "lost_rescued": [
+     61,
+     63,
+     68,
+     69,
+     72,
+     75
+    ],
+    "won_harmed": [
+     67
+    ],
+    "lost_harmed_before_first": [
+     73,
+     77
+    ]
+   }
+  },
+  "lost_no_decision_to_score": [
+   73
+  ],
+  "realistic_R005": {
+   "machine": {
+    "right": 47,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 5,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "d1": {
+    "right": 45,
+    "wrong": 3,
+    "phantom": 3,
+    "event": 13,
+    "rescued": [],
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "d1_replay": {
+    "right": 45,
+    "wrong": 3,
+    "phantom": 3,
+    "event": 13,
+    "rescued": [],
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "prim1": {
+    "right": 46,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 6,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "d1_slots": {
+    "right": 49,
+    "wrong": 1,
+    "phantom": 0,
+    "event": 11,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   },
+   "prim1_slots": {
+    "right": 47,
+    "wrong": 0,
+    "phantom": 0,
+    "event": 4,
+    "rescued": [
+     61,
+     68,
+     69,
+     75
+    ],
+    "won_kept": [
+     64,
+     66,
+     70,
+     71,
+     74,
+     76,
+     79
+    ]
+   }
+  },
+  "check_d1_realistic_equals_sm_reground": true,
+  "events": {
+   "prim1": {
+    "60": {
+     "bind_missing": 1
+    },
+    "61": {
+     "new_candidate": 3
+    },
+    "62": {
+     "bind_missing": 1
+    },
+    "67": {
+     "bind_missing": 1
+    },
+    "72": {
+     "new_candidate": 1
+    },
+    "77": {
+     "new_candidate": 2
+    },
+    "78": {
+     "bind_missing": 1
+    },
+    "79": {
+     "bind_ambiguous": 1
+    }
+   },
+   "prim1_slots": {
+    "60": {
+     "bind_missing": 1
+    },
+    "62": {
+     "bind_missing": 1
+    },
+    "67": {
+     "bind_missing": 1
+    },
+    "73": {
+     "bind_missing": 1
+    },
+    "77": {
+     "bind_missing": 1
+    },
+    "78": {
+     "bind_missing": 1
+    }
+   }
+  },
+  "prim1_vs_machine_before_first": {
+   "67": [
+    [
+     7,
+     [
+      "b",
+      "right"
+     ],
+     [
+      "c",
+      null
+     ]
+    ],
+    [
+     8,
+     [
+      "b",
+      "right"
+     ],
+     [
+      "d",
+      null
+     ]
+    ]
+   ],
+   "77": [
+    [
+     2,
+     [
+      "b",
+      "left"
+     ],
+     [
+      "b",
+      "right"
+     ]
+    ]
+   ]
+  }
+ },
+ "VideoRepick": {
+  "truth_snap": {
+   "machine": {
+    "lost_rescued": [
+     67,
+     68,
+     69,
+     70,
+     71,
+     74,
+     75
+    ],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   },
+   "d1": {
+    "lost_rescued": [],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   },
+   "d1_replay": {
+    "lost_rescued": [],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   },
+   "prim1": {
+    "lost_rescued": [
+     67,
+     68,
+     69,
+     70,
+     71,
+     74,
+     75
+    ],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   },
+   "d1_slots": {
+    "lost_rescued": [
+     68,
+     69,
+     70,
+     74
+    ],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   },
+   "prim1_slots": {
+    "lost_rescued": [
+     67,
+     68,
+     69,
+     70,
+     71,
+     74,
+     75
+    ],
+    "won_harmed": [],
+    "lost_harmed_before_first": []
+   }
+  },
+  "lost_no_decision_to_score": [],
+  "realistic_R005": {
+   "machine": {
+    "right": 22,
+    "wrong": 1,
+    "phantom": 0,
+    "event": 9,
+    "rescued": [
+     68,
+     69,
+     70,
+     74
+    ],
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     78,
+     79
+    ]
+   },
+   "d1": {
+    "right": 19,
+    "wrong": 6,
+    "phantom": 0,
+    "event": 7,
+    "rescued": [
+     74
+    ],
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     78,
+     79
+    ]
+   },
+   "d1_replay": {
+    "right": 19,
+    "wrong": 5,
+    "phantom": 0,
+    "event": 7,
+    "rescued": [
+     74
+    ],
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     78,
+     79
+    ]
+   },
+   "prim1": {
+    "right": 22,
+    "wrong": 1,
+    "phantom": 0,
+    "event": 9,
+    "rescued": [
+     68,
+     69,
+     70,
+     74
+    ],
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     78,
+     79
+    ]
+   },
+   "d1_slots": {
+    "right": 22,
+    "wrong": 4,
+    "phantom": 0,
+    "event": 5,
+    "rescued": [
+     68,
+     69,
+     70,
+     74
+    ],
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     78,
+     79
+    ]
+   },
+   "prim1_slots": {
+    "right": 22,
+    "wrong": 1,
+    "phantom": 0,
+    "event": 9,
+    "rescued": [
+     68,
+     69,
+     70,
+     74
+    ],
+    "won_kept": [
+     61,
+     62,
+     63,
+     65,
+     66,
+     78,
+     79
+    ]
+   }
+  },
+  "check_d1_realistic_equals_sm_reground": true,
+  "events": {
+   "prim1": {
+    "60": {
+     "track_lost": 1
+    },
+    "67": {
+     "pick_unsure": 1
+    },
+    "71": {
+     "pick_unsure": 1
+    },
+    "73": {
+     "pick_unsure": 1
+    },
+    "75": {
+     "pick_unsure": 1
+    },
+    "76": {
+     "track_lost": 1
+    },
+    "79": {
+     "track_lost": 2
+    }
+   },
+   "prim1_slots": {
+    "60": {
+     "track_lost": 1
+    },
+    "67": {
+     "pick_unsure": 1
+    },
+    "71": {
+     "pick_unsure": 1
+    },
+    "73": {
+     "pick_unsure": 1
+    },
+    "75": {
+     "pick_unsure": 1
+    },
+    "76": {
+     "track_lost": 1
+    },
+    "79": {
+     "track_lost": 2
+    }
+   }
+  },
+  "prim1_vs_machine_before_first": {},
+  "lost_demo_cube_moving_frames_seen": {
+   "60": [
+    42,
+    21
+   ],
+   "67": [
+    1,
+    0
+   ],
+   "68": [
+    44,
+    44
+   ],
+   "69": [
+    87,
+    87
+   ],
+   "70": [
+    87,
+    87
+   ],
+   "71": [
+    0,
+    0
+   ],
+   "72": [
+    87,
+    0
+   ],
+   "73": [
+    86,
+    0
+   ],
+   "74": [
+    88,
+    88
+   ],
+   "75": [
+    1,
+    0
+   ],
+   "76": [
+    88,
+    29
+   ]
+  }
+ }
+}

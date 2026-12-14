@@ -1,0 +1,14 @@
+{
+ "schema_version": 4,
+ "name": "e2-e3-base-v1",
+ "frozen": true,
+ "extends": "e1_task_view_v1.json",
+ "parent_manifest_sha": "3ec9ac823a6fe6b8",
+ "research_branch": "research/e2-test-confirm",
+ "preregistration": "paper/E2_PREREG.md",
+ "execution_image": "none: RunPod RTX 4090 pod, venv /root/e1/venv, MEMI bb6c37c at /root/e1/memi, ManiSkill 07be6fb (same pod and venv as E1's pod rows)",
+ "execution_host": "RunPod RTX 4090 pod; shards with --shard K/N; SAPIEN_RENDER_DEVICE=cuda",
+ "arms": [],
+ "stages": {},
+ "freeze_note": "base for the E2 test confirmation and the E3' gen_iter train design rounds; bsg2 and the matched policy are unchanged from e1_task_view_v1 (code at e7251ae)"
+}

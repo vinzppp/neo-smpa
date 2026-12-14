@@ -1,0 +1,107 @@
+{
+ "bcc_r0": {
+  "RouteStick": [
+   5,
+   10
+  ],
+  "SwingXtimes": [
+   10,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   7,
+   10
+  ],
+  "VideoRepick": [
+   6,
+   10
+  ],
+  "total": [
+   38,
+   50
+  ]
+ },
+ "bcc_r1": {
+  "RouteStick": [
+   4,
+   10
+  ],
+  "SwingXtimes": [
+   10,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   5,
+   10
+  ],
+  "VideoRepick": [
+   7,
+   10
+  ],
+  "total": [
+   36,
+   50
+  ]
+ },
+ "bcc_r2": {
+  "RouteStick": [
+   5,
+   10
+  ],
+  "SwingXtimes": [
+   10,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   8,
+   10
+  ],
+  "VideoRepick": [
+   7,
+   10
+  ],
+  "total": [
+   40,
+   50
+  ]
+ },
+ "bcc_r3": {
+  "RouteStick": [
+   1,
+   10
+  ],
+  "SwingXtimes": [
+   9,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   8,
+   10
+  ],
+  "VideoRepick": [
+   7,
+   10
+  ],
+  "total": [
+   35,
+   50
+  ]
+ },
+ "selected_round": 2
+}

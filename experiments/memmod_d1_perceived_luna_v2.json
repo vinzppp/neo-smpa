@@ -1,0 +1,82 @@
+{
+ "schema_version": 4,
+ "name": "memmod-d1-perceived-luna-v2",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/memmod-perceived",
+ "preregistration": "experiments/memmod_design/PREREG.md (programs/d1 frozen); this run is exploratory (Vincent, 2026-12-09)",
+ "perception": "hodor",
+ "arms": [
+  "mem3rxd1_m"
+ ],
+ "overrides": {
+  "watchdog": {
+   "episode_wall_s": 5400,
+   "reset_wall_s": 2400,
+   "executor_command_wall_s": 1200
+  }
+ },
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [
+    60
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "free preflight: one episode per task, perception time and GPU memory"
+  },
+  "confirmation": {
+   "split": "train",
+   "episodes": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "perceived run (vocab v2), Luna arm: the frozen programs/d1 with object rows from HODOR perception; GPT-6 Luna decides with the MEMORY text; in its system note the clause 'the latest steps remain authoritative for what is visible now' is deleted (mode r, MEM3_NOCLAUSE_NOTE); pairs with mem3xd1_m of memmod_d1_eval_v1 on train eps 60-79"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "perceived run, Luna arm: the frozen programs/d1 with object rows from HODOR perception; GPT-6 Luna decides with the MEMORY text; in its system note the clause 'the latest steps remain authoritative for what is visible now' is deleted (mode r, MEM3_NOCLAUSE_NOTE); pairs with mem3xd1_m of memmod_d1_eval_v1 on train eps 60-79",
+  "api_cost_stop_usd": 1.0
+ },
+ "perception_note": "vocabulary from the instruction only (stress/perceive.open_config: 5 place slots, the instruction's coloured cubes, 4 generic cube slots) plus one 'button.' slot when the instruction names a button; robot proprioception from the simulator; simulator object records kept as gt_object_records for scoring only; watchdog walls raised for the perception time (the walls bound runaway cells, not the policy); v2 (stress/perceived_capture.PHRASES): 'round target.' for target and 'button on a white base.' for button, chosen on train 80-84 (ai/notes/perceived_vocab.md); v1's 'target.' found no target",
+ "perception_vocab": "v2",
+ "supersedes_vocab_of": "memmod_d1_perceived_luna_v1.json"
+}

@@ -1,0 +1,47 @@
+{
+ "schema_version": 4,
+ "name": "e5-val-blind-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "arms": [
+  "blind_code_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "val",
+   "episodes": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "E5 blind_code_m (frozen bc_r2, train 45/50) on validation 35-49, run once after this commit; paired with the other arms' rows of run e2_val_heldout (manifest dafc0e259e7dcb3b, commit 454217f)"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "E5 (paper/E2_PREREG.md section 9): blind_code_m - mm_m and blind_code_m - kb_m, task-stratified bootstrap 95% CI (10,000, seed 0)",
+  "api_cost_stop_usd": 0.3
+ }
+}

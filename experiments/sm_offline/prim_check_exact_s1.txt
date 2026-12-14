@@ -1,0 +1,7 @@
+RouteStick: decisions 7, prim differs from d1 0, d1 replay differs from the recorded command 2
+StopCube: decisions 76, prim differs from d1 0, d1 replay differs from the recorded command 55
+SwingXtimes: decisions 32, prim differs from d1 0, d1 replay differs from the recorded command 2
+VideoRepick: decisions 18, prim differs from d1 0, d1 replay differs from the recorded command 3
+VideoUnmaskSwap: decisions 4, prim differs from d1 0, d1 replay differs from the recorded command 1
+TOTAL decisions 137, differ 0
+

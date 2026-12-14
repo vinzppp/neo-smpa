@@ -1,0 +1,225 @@
+{
+  "args": {
+    "corrupt": "none,id_swap",
+    "force": false,
+    "freeze": false,
+    "keep": true,
+    "n": 30,
+    "p": 0.5,
+    "selftest": false,
+    "source": "synthetic",
+    "split": "test"
+  },
+  "commit": "064b3f2",
+  "contract_version": 1,
+  "corruption_log": {
+    "id_swap": {
+      "1000": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1001": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 77
+      },
+      "1002": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1003": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1004": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1005": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1006": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1007": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1008": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1009": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1010": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1011": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1012": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1013": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1014": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 95
+      },
+      "1015": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 145
+      },
+      "1016": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1017": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 100
+      },
+      "1018": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1019": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1020": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1021": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1022": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1023": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1024": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 81
+      },
+      "1025": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1026": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1027": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1028": {
+        "corrupted": false,
+        "ids": null,
+        "selected": false,
+        "t": null
+      },
+      "1029": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      }
+    },
+    "none": {}
+  },
+  "created": "2026-10-28 08:31:55",
+  "dirty": false,
+  "first_data_read": "2026-10-28 08:31:52",
+  "llm_cache": {
+    "hits": 0,
+    "misses": 0
+  },
+  "median_step_ms": 0.06999999823165126,
+  "params_file_mtime": "2026-10-28 08:29:10",
+  "params_hash": "af1610cdfc83"
+}

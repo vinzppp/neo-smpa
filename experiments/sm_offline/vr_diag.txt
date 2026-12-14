@@ -1,0 +1,32 @@
+60 LOST demo_cube bin_0 d1_track cube_1 (conf 0.5) truth_at_grasp bin_0 truth_at_last bin_0 d1_hits bin_2 | slot_at_grasp cube_8 -> bin_0 | last_xy_rule -> bin_2 | slot_hits bin_2 | lift_k 91 nf 260 | track_right_point_wrong
+    d1 track runs (slot, truth, phase, from, to): cube_8,bin_0,demo,0-204
+61 WON  demo_cube bin_1 d1_track cube_0 (conf 0.75) truth_at_grasp bin_1 truth_at_last bin_1 d1_hits bin_1 | slot_at_grasp cube_6 -> bin_1 | last_xy_rule -> bin_1 | slot_hits bin_1 | lift_k 93 nf 265 | right
+62 WON  demo_cube bin_2 d1_track cube_1 (conf 0.75) truth_at_grasp bin_2 truth_at_last bin_2 d1_hits bin_2 | slot_at_grasp cube_7 -> bin_2 | last_xy_rule -> bin_2 | slot_hits bin_2 | lift_k 90 nf 313 | right
+63 WON  demo_cube cube_blue_2 d1_track cube_0 (conf 0.95) truth_at_grasp cube_blue_2 truth_at_last cube_blue_2 d1_hits cube_blue_2 | slot_at_grasp cube_6 -> cube_blue_2 | last_xy_rule -> cube_blue_2 | slot_hits cube_blue_2 | lift_k 88 nf 148 | right
+64 WON  demo_cube bin_2 d1_track cube_2 (conf 0.95) truth_at_grasp bin_2 truth_at_last bin_2 d1_hits bin_2 | slot_at_grasp cube_8 -> bin_2 | last_xy_rule -> bin_2 | slot_hits bin_2 | lift_k 102 nf 273 | right
+65 WON  demo_cube bin_2 d1_track cube_1 (conf 0.75) truth_at_grasp bin_2 truth_at_last bin_2 d1_hits bin_2 | slot_at_grasp cube_7 -> bin_2 | last_xy_rule -> bin_2 | slot_hits bin_2 | lift_k 89 nf 308 | right
+66 WON  demo_cube bin_0 d1_track cube_1 (conf 0.75) truth_at_grasp bin_0 truth_at_last bin_0 d1_hits bin_0 | slot_at_grasp cube_7 -> bin_0 | last_xy_rule -> bin_0 | slot_hits bin_0 | lift_k 98 nf 377 | right
+67 LOST demo_cube cube_blue_3 d1_track cube_1 (conf 0.95) truth_at_grasp None truth_at_last cube_green_1 d1_hits cube_green_1 | slot_at_grasp None -> None | last_xy_rule -> None | slot_hits None | lift_k 95 nf 157 | track_unknown_at_grasp
+    d1 track runs (slot, truth, phase, from, to): cube_8,cube_green_1,demo,0-38; cube_8,None,demo,39-39; cube_8,cube_green_1,demo,40-40; cube_6,None,demo,68-130; cube_8,cube_green_1,demo,156-156
+68 LOST demo_cube bin_0 d1_track cube_0 (conf 0.75) truth_at_grasp bin_0 truth_at_last bin_0 d1_hits bin_0 | slot_at_grasp cube_6 -> bin_0 | last_xy_rule -> bin_0 | slot_hits bin_0 | lift_k 96 nf 278 | right
+    d1 track runs (slot, truth, phase, from, to): cube_6,bin_0,demo,0-124; cube_6,None,demo,125-142; cube_6,bin_0,demo,143-277
+69 LOST demo_cube bin_2 d1_track cube_1 (conf 0.75) truth_at_grasp bin_2 truth_at_last bin_2 d1_hits bin_2 | slot_at_grasp cube_7 -> bin_2 | last_xy_rule -> bin_2 | slot_hits bin_2 | lift_k 94 nf 317 | right
+    d1 track runs (slot, truth, phase, from, to): cube_7,bin_2,demo,0-316
+70 LOST demo_cube bin_0 d1_track cube_0 (conf 0.75) truth_at_grasp bin_0 truth_at_last bin_0 d1_hits bin_1 | slot_at_grasp cube_6 -> bin_0 | last_xy_rule -> bin_1 | slot_hits bin_0 | lift_k 92 nf 374 | track_right_point_wrong
+    d1 track runs (slot, truth, phase, from, to): cube_6,bin_0,demo,0-119; cube_8,None,demo,127-167; cube_7,None,demo,169-169; cube_8,None,demo,171-372
+71 LOST demo_cube cube_red_0 d1_track None (conf 0.0) truth_at_grasp unseen truth_at_last None d1_hits None | slot_at_grasp None -> None | last_xy_rule -> None | slot_hits None | lift_k 97 nf 170 | no_track
+    d1 track runs (slot, truth, phase, from, to): 
+72 LOST demo_cube bin_0 d1_track cube_2 (conf 0.75) truth_at_grasp None truth_at_last None d1_hits bin_2 | slot_at_grasp container_2 -> bin_0 | last_xy_rule -> None | slot_hits bin_0 | lift_k 94 nf 315 | track_unknown_at_grasp
+    d1 track runs (slot, truth, phase, from, to): cube_8,None,demo,44-67; cube_7,None,demo,68-154
+73 LOST demo_cube bin_1 d1_track cube_1 (conf 0.5) truth_at_grasp None truth_at_last None d1_hits bin_0 | slot_at_grasp cube_6 -> bin_1 | last_xy_rule -> None | slot_hits bin_2 | lift_k 90 nf 315 | track_unknown_at_grasp
+    d1 track runs (slot, truth, phase, from, to): cube_8,None,demo,29-35; cube_9,None,demo,36-36; cube_8,None,demo,37-39; cube_9,None,demo,40-60; s5_button_cap,None,demo,61-61; cube_9,None,demo,62-67; cube_8,None,demo,68-71; cube_9,None,demo,72-74; cube_8,None,demo,75-105; cube_9,None,demo,106-157; cube_8,None,demo,158-158; cube_9,None,demo,159-313
+74 LOST demo_cube bin_0 d1_track cube_0 (conf 0.95) truth_at_grasp bin_0 truth_at_last bin_0 d1_hits bin_2 | slot_at_grasp cube_6 -> bin_0 | last_xy_rule -> bin_2 | slot_hits bin_0 | lift_k 97 nf 322 | track_right_point_wrong
+    d1 track runs (slot, truth, phase, from, to): cube_6,bin_0,demo,0-101; cube_7,None,demo,124-145; cube_8,None,demo,149-167
+75 LOST demo_cube cube_red_3 d1_track cube_1 (conf 0.95) truth_at_grasp cube_green_0 truth_at_last cube_green_0 d1_hits cube_green_0 | slot_at_grasp None -> None | last_xy_rule -> None | slot_hits None | lift_k 101 nf 174 | bound_wrong_at_grasp
+    d1 track runs (slot, truth, phase, from, to): cube_8,cube_green_0,demo,0-72; cube_8,None,demo,73-73; cube_7,None,demo,80-97; cube_8,cube_green_0,demo,103-104; cube_8,None,demo,105-105; cube_8,cube_green_0,demo,106-126; cube_8,None,demo,127-127; cube_8,cube_green_0,demo,128-129; cube_7,None,demo,137-150; cube_8,cube_green_0,demo,164-173
+76 LOST demo_cube bin_1 d1_track cube_2 (conf 0.75) truth_at_grasp bin_1 truth_at_last bin_1 d1_hits bin_0 | slot_at_grasp cube_8 -> bin_1 | last_xy_rule -> bin_0 | slot_hits bin_0 | lift_k 91 nf 316 | track_right_point_wrong
+    d1 track runs (slot, truth, phase, from, to): cube_8,bin_1,demo,0-224; cube_8,None,demo,225-225
+77 WON  demo_cube bin_1 d1_track cube_0 (conf 0.5) truth_at_grasp bin_1 truth_at_last bin_1 d1_hits bin_1 | slot_at_grasp cube_6 -> bin_1 | last_xy_rule -> bin_1 | slot_hits bin_1 | lift_k 102 nf 340 | right
+78 WON  demo_cube bin_0 d1_track cube_1 (conf 0.75) truth_at_grasp bin_0 truth_at_last bin_0 d1_hits bin_0 | slot_at_grasp cube_7 -> bin_0 | last_xy_rule -> bin_0 | slot_hits bin_0 | lift_k 90 nf 366 | right
+79 WON  demo_cube cube_green_4 d1_track cube_0 (conf 0.95) truth_at_grasp cube_green_4 truth_at_last cube_green_4 d1_hits cube_green_4 | slot_at_grasp cube_7 -> cube_green_4 | last_xy_rule -> cube_green_4 | slot_hits cube_green_4 | lift_k 115 nf 209 | right
+TALLY {"LOST bound_wrong_at_grasp": 1, "LOST no_track": 1, "LOST right": 2, "LOST track_right_point_wrong": 4, "LOST track_unknown_at_grasp": 3, "WON  right": 9}

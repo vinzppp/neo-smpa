@@ -1,0 +1,351 @@
+{
+ "RouteStick": {
+  "status": "written",
+  "recipe": {
+   "labels": {
+    "left_cw": [
+     [
+      "left",
+      "clockwise"
+     ]
+    ],
+    "right_cw": [
+     [
+      "right",
+      "clockwise"
+     ]
+    ],
+    "left_ccw": [
+     [
+      "left",
+      "counterclockwise"
+     ]
+    ],
+    "right_ccw": [
+     [
+      "right",
+      "counterclockwise"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "replay": "demo_path",
+     "done": [
+      [
+       "arrived",
+       {}
+      ]
+     ]
+    }
+   ]
+  },
+  "sha256": "6f14c66404ce7d63bee24a9016649c3a7715b4797ddd06d8a453b53651fa540d",
+  "errors": []
+ },
+ "SwingXtimes": {
+  "status": "written",
+  "recipe": {
+   "labels": {
+    "pick": [
+     [
+      "pick",
+      "cube"
+     ]
+    ],
+    "move": [
+     [
+      "move",
+      "target"
+     ]
+    ],
+    "put": [
+     [
+      "put",
+      "table"
+     ]
+    ],
+    "press": [
+     [
+      "press",
+      "button"
+     ]
+    ]
+   },
+   "roles": {
+    "cube": {
+     "bind": "colour",
+     "cls": "cube"
+    },
+    "targets": {
+     "bind": "extremes",
+     "cls": "target",
+     "sides": [
+      "right",
+      "left"
+     ]
+    }
+   },
+   "need": [
+    "cube",
+    "right",
+    "left"
+   ],
+   "steps": [
+    {
+     "do": "pick",
+     "role": "cube",
+     "done": [
+      [
+       "grasped",
+       {}
+      ]
+     ]
+    },
+    {
+     "repeat": "goal_number",
+     "body": [
+      {
+       "do": "move",
+       "role": "right",
+       "visit": 0.1,
+       "pre": [
+        [
+         "places",
+         {
+          "k": 2,
+          "cls": "target"
+         }
+        ]
+       ],
+       "done": [
+        [
+         "arrived",
+         {
+          "r": 0.1
+         }
+        ]
+       ]
+      },
+      {
+       "do": "move",
+       "role": "left",
+       "visit": 0.1,
+       "done": [
+        [
+         "arrived",
+         {
+          "r": 0.1
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "do": "put",
+     "done": [
+      [
+       "released",
+       {}
+      ]
+     ]
+    },
+    {
+     "do": "press",
+     "terminal": true
+    }
+   ],
+   "hold": {
+    "verify": true,
+    "lift": "class"
+   }
+  },
+  "sha256": "3c67edc088a72bc84359b06e85a1500fda5dec1063cd7f6ca242c6757fb37e54",
+  "errors": []
+ },
+ "VideoUnmaskSwap": {
+  "status": "written",
+  "recipe": {
+   "labels": {
+    "pick": [
+     [
+      "pick",
+      "container"
+     ]
+    ],
+    "put": [
+     [
+      "put",
+      "down"
+     ]
+    ]
+   },
+   "roles": {
+    "first": {
+     "bind": "hider",
+     "cls": "container",
+     "index": 0
+    },
+    "second": {
+     "bind": "hider",
+     "cls": "container",
+     "index": 1
+    }
+   },
+   "steps": [
+    {
+     "do": "pick",
+     "role": "first",
+     "done": [
+      [
+       "grasped",
+       {}
+      ]
+     ]
+    },
+    {
+     "do": "put",
+     "done": [
+      [
+       "released",
+       {}
+      ]
+     ]
+    },
+    {
+     "do": "pick",
+     "role": "second",
+     "done": [
+      [
+       "grasped",
+       {}
+      ]
+     ]
+    }
+   ]
+  },
+  "sha256": "af27f24d82077bf2d0d2d4aa74e7012b9d6157e844f665416e9347344645c8b7",
+  "errors": []
+ },
+ "StopCube": {
+  "status": "written",
+  "recipe": {
+   "labels": {
+    "prepare": [
+     [
+      "top",
+      "button",
+      "prepare"
+     ]
+    ],
+    "static": [
+     [
+      "remain",
+      "static"
+     ]
+    ],
+    "press": [
+     [
+      "press",
+      "stop"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "do": "prepare"
+    },
+    {
+     "do": "static",
+     "wait": true
+    },
+    {
+     "do": "press",
+     "terminal": true
+    }
+   ]
+  },
+  "sha256": "05f08b6f5837d5aeb2d00ca5b6b595b11f4a13e52929c14c5b8991d68c00f842",
+  "errors": []
+ },
+ "VideoRepick": {
+  "status": "written",
+  "recipe": {
+   "labels": {
+    "pick": [
+     [
+      "pick",
+      "cube"
+     ]
+    ],
+    "put": [
+     [
+      "put",
+      "down"
+     ]
+    ],
+    "press": [
+     [
+      "press",
+      "button"
+     ]
+    ]
+   },
+   "roles": {
+    "block": {
+     "bind": "demo_grasp",
+     "cls": "cube"
+    }
+   },
+   "need": [
+    "block"
+   ],
+   "steps": [
+    {
+     "repeat": "goal_number",
+     "body": [
+      {
+       "do": "pick",
+       "role": "block",
+       "pre": [
+        [
+         "anchor_seen",
+         {}
+        ],
+        [
+         "follow_kept",
+         {}
+        ]
+       ],
+       "done": [
+        [
+         "grasped",
+         {}
+        ]
+       ]
+      },
+      {
+       "do": "put",
+       "done": [
+        [
+         "released",
+         {}
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "do": "press",
+     "terminal": true
+    }
+   ],
+   "hold": {
+    "verify": false
+   }
+  },
+  "sha256": "318abbe4a56aca4d50e2c96feb72ec59d295fee841c44fd70c51953bbcefa99d",
+  "errors": []
+ }
+}

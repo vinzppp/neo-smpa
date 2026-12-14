@@ -1,0 +1,270 @@
+{
+  "args": {
+    "corrupt": "none,id_swap",
+    "force": false,
+    "freeze": false,
+    "keep": true,
+    "n": 30,
+    "p": 1.0,
+    "selftest": false,
+    "source": "synthetic",
+    "split": "test"
+  },
+  "commit": "f6c44e2",
+  "contract_version": 1,
+  "corruption_log": {
+    "id_swap": {
+      "1000": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_0"
+        ],
+        "selected": true,
+        "t": 103
+      },
+      "1001": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 77
+      },
+      "1002": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 80
+      },
+      "1003": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1004": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1005": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1006": {
+        "corrupted": true,
+        "ids": [
+          "bin_0",
+          "bin_3"
+        ],
+        "selected": true,
+        "t": 99
+      },
+      "1007": {
+        "corrupted": true,
+        "ids": [
+          "bin_0",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 78
+      },
+      "1008": {
+        "corrupted": true,
+        "ids": [
+          "bin_0",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 81
+      },
+      "1009": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1010": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 96
+      },
+      "1011": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1012": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1013": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 87
+      },
+      "1014": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 95
+      },
+      "1015": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 145
+      },
+      "1016": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1017": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 100
+      },
+      "1018": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 133
+      },
+      "1019": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 81
+      },
+      "1020": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1021": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_0"
+        ],
+        "selected": true,
+        "t": 79
+      },
+      "1022": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 102
+      },
+      "1023": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      },
+      "1024": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 81
+      },
+      "1025": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 98
+      },
+      "1026": {
+        "corrupted": true,
+        "ids": [
+          "bin_1",
+          "bin_2"
+        ],
+        "selected": true,
+        "t": 97
+      },
+      "1027": {
+        "corrupted": true,
+        "ids": [
+          "bin_2",
+          "bin_1"
+        ],
+        "selected": true,
+        "t": 98
+      },
+      "1028": {
+        "corrupted": true,
+        "ids": [
+          "bin_0",
+          "bin_3"
+        ],
+        "selected": true,
+        "t": 79
+      },
+      "1029": {
+        "corrupted": false,
+        "ids": null,
+        "selected": true,
+        "t": null
+      }
+    },
+    "none": {}
+  },
+  "created": "2026-10-28 08:31:40",
+  "dirty": false,
+  "first_data_read": "2026-10-28 08:31:37",
+  "llm_cache": {
+    "hits": 0,
+    "misses": 0
+  },
+  "median_step_ms": 0.06954199852771126,
+  "params_file_mtime": "2026-10-28 08:29:10",
+  "params_hash": "af1610cdfc83"
+}

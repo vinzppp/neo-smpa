@@ -1,0 +1,33 @@
+{
+ "schema_version": 4,
+ "name": "e3-gen-iter-seed-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "arms": [
+  "gen"
+ ],
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [
+    0
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "E3' round 0: the existing one-shot gen prompt on train ep 0 of each task; its generated design becomes gi_r0"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "E3' round 0: the existing one-shot gen prompt on train ep 0 of each task; its generated design becomes gi_r0",
+  "api_cost_stop_usd": 0.05
+ }
+}

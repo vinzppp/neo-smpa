@@ -1,0 +1,37 @@
+{
+  "conditions": {
+    "none": {
+      "cover_precision": 1.0,
+      "cover_recall": 1.0,
+      "pass_precision": 1.0,
+      "pass_recall": 0.8309,
+      "n_true_passes": 272,
+      "move_err_median_m": 0.0,
+      "move_err_max_m": 0.0001,
+      "n_moves": 380,
+      "view_tokens_median": 430,
+      "view_tokens_max": 534
+    },
+    "pos_noise": {
+      "cover_precision": 1.0,
+      "cover_recall": 1.0,
+      "pass_precision": 0.325,
+      "pass_recall": 0.0846,
+      "n_true_passes": 272,
+      "move_err_median_m": 0.0156,
+      "move_err_max_m": 0.0368,
+      "n_moves": 38,
+      "view_tokens_median": 292,
+      "view_tokens_max": 452
+    }
+  },
+  "meta": {
+    "commit": "b20eff4",
+    "dirty": false,
+    "params_hash": "65d1345cf1be",
+    "split": "train",
+    "n": 100,
+    "pos_noise_m": 0.015,
+    "created": "2026-10-28 06:33:36"
+  }
+}

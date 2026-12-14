@@ -1,0 +1,418 @@
+{
+ "anchor_follow": {
+  "stored": {
+   "lost_rescued": [
+    69,
+    70,
+    74
+   ],
+   "lost_not_rescued": [
+    60,
+    67,
+    68,
+    71,
+    72,
+    73,
+    75,
+    76
+   ],
+   "won_harmed": []
+  },
+  "index": {
+   "lost_rescued": [
+    69,
+    70,
+    74
+   ],
+   "lost_not_rescued": [
+    60,
+    67,
+    68,
+    71,
+    72,
+    73,
+    75,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "index_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  },
+  "aligned": {
+   "lost_rescued": [
+    69,
+    70,
+    74
+   ],
+   "lost_not_rescued": [
+    60,
+    67,
+    68,
+    71,
+    72,
+    73,
+    75,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "aligned_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  }
+ },
+ "anchor_follow_project": {
+  "stored": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "won_harmed": []
+  },
+  "index": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "index_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  },
+  "aligned": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "aligned_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  }
+ },
+ "anchor_follow_project_support": {
+  "stored": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "won_harmed": []
+  },
+  "index": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "index_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  },
+  "aligned": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "aligned_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  }
+ },
+ "joint_v2": {
+  "stored": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "won_harmed": []
+  },
+  "index": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "index_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  },
+  "aligned": {
+   "lost_rescued": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    74,
+    75
+   ],
+   "lost_not_rescued": [
+    60,
+    72,
+    73,
+    76
+   ],
+   "lost_no_decision_to_score": [],
+   "won_harmed": [],
+   "won_with_d1_disagreement": []
+  },
+  "aligned_first_error": {
+   "60": 0,
+   "61": null,
+   "62": null,
+   "63": null,
+   "64": null,
+   "65": null,
+   "66": null,
+   "67": 0,
+   "68": 4,
+   "69": 4,
+   "70": 0,
+   "71": 0,
+   "72": 0,
+   "73": 0,
+   "74": 0,
+   "75": 0,
+   "76": 0,
+   "77": null,
+   "78": null,
+   "79": null
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "arbiter": {
+    "every_k": 50,
+    "max_calls": 6,
+    "p_ambiguous": 0.5,
+    "p_clear": 0.9,
+    "p_unlikely": 0.1,
+    "vlm_model": "qwen/qwen3.5-9b",
+    "vlm_provider": "Parasail,DeepInfra",
+    "vlm_thinking": false
+  },
+  "baseline": {
+    "c": 0.5,
+    "d_ov": 0.03,
+    "j_max": 0.03
+  },
+  "detect": {
+    "d_3d": 0.1,
+    "d_px": 30.0,
+    "g_close": 0.07,
+    "g_open": 0.075,
+    "k_lag": 1,
+    "m_win": 1,
+    "merge_xy": 0.05,
+    "move_min": 0.0416,
+    "n_off": 2,
+    "n_on": 2,
+    "n_pause": 4,
+    "press_rise": 0.03,
+    "rev_cos": -0.5,
+    "rev_min": 0.02,
+    "v_move": 0.001,
+    "v_pause": 0.002,
+    "v_start": 0.003,
+    "v_stop": 0.0015,
+    "valley": 0.35,
+    "w_empty": 0.005,
+    "w_settle": 0.001,
+    "y_side": 0.1,
+    "z_drop": 0.12,
+    "z_hold": 0.07,
+    "z_low": 0.05
+  },
+  "frozen": true,
+  "hash": "fe4e94112a74",
+  "monitor": {
+    "tau_hi": 0.8,
+    "tau_lo": 0.5
+  },
+  "note": "M1.1 defaults plus R1 eps_far 0.5 (M2 infra) and M3's r_grasp / r_on / r_near / left_margin / on_dz / g_close / g_open, untuned; R7 (lam) removed in v1.6; hand-pause detector (v_pause, n_pause); semantic actions (z_low, z_drop, z_hold, press_rise, y_side). Nothing has been tuned on test seeds.",
+  "prompts_hash": "4612ab9e1390",
+  "rule": {
+    "d0": 0.02,
+    "eps_far": 0.5,
+    "eps_none": 0.01,
+    "left_margin": 0.02,
+    "on_dz_max": 0.08,
+    "on_dz_min": 0.005,
+    "q0": 0.2,
+    "r6_feature": "min_3d",
+    "r_cover": 0.06,
+    "r_grasp": 0.05,
+    "r_near": 0.08,
+    "r_on": 0.04,
+    "sigma_cover": 0.02,
+    "w_max": 0.5
+  }
+}

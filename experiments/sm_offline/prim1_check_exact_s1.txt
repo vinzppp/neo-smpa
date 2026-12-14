@@ -1,0 +1,17 @@
+RouteStick: decisions 7, prim differs from d1 0, d1 replay differs from the recorded command 2
+StopCube: decisions 76, prim differs from d1 0, d1 replay differs from the recorded command 55
+SwingXtimes: decisions 32, prim differs from d1 6, d1 replay differs from the recorded command 2
+VideoRepick: decisions 18, prim differs from d1 5, d1 replay differs from the recorded command 3
+VideoUnmaskSwap: decisions 4, prim differs from d1 0, d1 replay differs from the recorded command 1
+TOTAL decisions 137, differ 11
+dump_pre/SwingXtimes_ep1.pkl decision 2: d1 ('b', [82, 183]) prim ('b', [81, 182])
+dump_pre/SwingXtimes_ep1.pkl decision 4: d1 ('b', [82, 183]) prim ('b', [81, 182])
+dump_pre/SwingXtimes_ep1.pkl decision 6: d1 ('b', [82, 183]) prim ('b', [81, 182])
+dump_pre/VideoRepick_ep0.pkl decision 0: d1 ('a', [100, 178]) prim ('a', [101, 178])
+dump_pre/VideoRepick_ep1.pkl decision 0: d1 ('a', [138, 164]) prim ('a', [138, 163])
+dump_pre/VideoRepick_ep1.pkl decision 2: d1 ('a', [137, 163]) prim ('a', [138, 163])
+dump_ledger/SwingXtimes_ep1.pkl decision 2: d1 ('b', [82, 183]) prim ('b', [81, 182])
+dump_ledger/SwingXtimes_ep1.pkl decision 4: d1 ('b', [82, 183]) prim ('b', [81, 182])
+dump_ledger/SwingXtimes_ep1.pkl decision 6: d1 ('b', [82, 183]) prim ('b', [81, 182])
+dump_ledger/VideoRepick_ep0.pkl decision 0: d1 ('a', [100, 178]) prim ('a', [101, 178])
+dump_ledger/VideoRepick_ep1.pkl decision 0: d1 ('a', [138, 164]) prim ('a', [138, 163])

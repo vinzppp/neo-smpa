@@ -1,0 +1,111 @@
+{
+ "RouteStick": {
+  "fields": [
+   {
+    "name": "demo_route",
+    "description": "On the first decision, record the ordered sequence of highlighted-target transitions shown by this episode’s demonstration, including repeated visits, its starting highlighted target, and its observed ending/completion cue. Identify targets by their demonstrated positions and their relation to the other targets, but treat coordinates as demonstration evidence, not execution coordinates. For each transition, record the destination target, whether its image x-coordinate is smaller (left) or larger (right) than the current target, and the clockwise/counterclockwise menu direction supported by the demonstrated gripper/waypoint path around the sticks. In [y,x], left means smaller x and right means larger x. Record uncertainty explicitly; do not turn unclear evidence into a guess. Initialize from this episode’s demonstration only."
+   },
+   {
+    "name": "route_progress",
+    "description": "Index of the next transition in demo_route, initialized to the first transition. At each decision, use the newest observation sequence to match the current highlighted target and other targets to the route, accounting for their changed execution positions. Advance only when observations show the expected destination has become highlighted, or other clear evidence shows that transition completed. Do not advance because a command was issued, because the gripper moved, or because the demonstration advanced. If the highlighted target still matches the transition’s source, treat that transition as ongoing or not yet completed."
+   },
+   {
+    "name": "last_move",
+    "description": "Record the route index and menu option issued most recently, or none initially. Use it with the newest observations to determine whether that transition is still in progress, completed, or failed to produce the expected target advancement. Never repeat or replace a move merely because a new decision is available; retry only when observations show the expected advancement did not occur and the task still requires that transition."
+   },
+   {
+    "name": "route_status",
+    "description": "Track whether the demonstration route is reliable and whether completion has been confirmed. Initialize as active if the target sequence and required move properties are clear; otherwise mark the uncertain transition(s) and keep the route active without guessing. Mark complete only when observations and the demonstrated ending cue show that no required transition remains. If the route cannot be matched confidently to the execution scene, mark it unresolved and use the newest observations and demonstration evidence to resolve it before acting."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Follow the path shown in this episode’s demonstration, not a fixed coordinate sequence or a route remembered from another episode. On the first decision, inspect the full demonstration and extract the ordered changes in highlighted target, including repeated targets and the final observed state. Infer each move’s direction from the gripper/waypoint path around the sticks. Resolve left/right in the image using [y,x]: smaller x is left; larger x is right. Do not infer left/right from list order, route order, or a target’s stale demonstration coordinate. Before every command, match the current highlighted target and surrounding targets in the newest observations to the next route transition, then select the menu option whose label matches both the required side and direction. Use the menu labels, not assumed option letters. If the command requires a point, provide the current-scene position of the demonstrated destination target; otherwise omit the point. Issue one command for the next transition only. Then wait for observations and do not advance the route or issue the following transition until the expected destination is visibly highlighted or there is other clear evidence that the transition completed. If the source remains highlighted, treat the transition as in progress or uncompleted; do not infer success from gripper motion alone. If the observed target progression conflicts with the route, reassess the scene-to-route match and move inference rather than blindly continuing or inventing a route. Stop only when the demonstrated sequence is exhausted and the observations confirm its ending/completion cue. Respect the 50-decision limit and use remaining decisions to resolve or complete required transitions."
+ },
+ "SwingXtimes": {
+  "fields": [
+   {
+    "name": "plan",
+    "description": "Episode-specific plan, initialized from the goal on the first decision: selected cube kind/color, ordered target sides for every required placement (including repetitions), total placement count, and the final button action. Parse the actual goal each episode; do not assume a color or count. For a back-and-forth instruction repeated N times, record the described alternating sequence repeated N times. Keep the plan unchanged unless the goal is genuinely unclear."
+   },
+   {
+    "name": "progress",
+    "description": "Index of the next unconfirmed placement in plan, starting at 0. Advance by exactly one only when observations show the selected cube is no longer held and is resting at the planned target. Never advance because a command was issued, a target was highlighted, or the cube merely passed near the target."
+   },
+   {
+    "name": "stage",
+    "description": "Stage for the current placement: 'pick', 'move', 'release', or 'verify'; initialize to 'pick'. Set to 'move' only when observations show the selected cube is held. While held, remain in 'move' until the cube/gripper is visibly at the current planned target; then set 'release'. Issue C once in 'release' and set 'verify'. In 'verify', wait for observations confirming the cube is released and resting at that target; then advance progress and set 'pick' if placements remain, otherwise set 'button'. If the cube is released away from the planned target, set 'pick' to recover it for the same placement. Recompute stage from the latest observations each decision, while retaining the current progress and planned destination."
+   }
+  ],
+  "policy_prompt_for_subgoal": "At the first decision, parse the goal and store its actual cube kind/color, ordered side sequence, repetition count, placement total, and final button action in plan. Use observations and the menu to execute one planned placement at a time. Coordinates are [y, x]; among the two targets, the one with larger x is the right target and the one with smaller x is the left target. Identify target sides this way each decision from the latest visible target coordinates, even if targets are listed in a different order or one is highlighted. Use a highlighted target's coordinate as the current coordinate for that same side when available; otherwise use that side's latest visible coordinate. Do not mistake a highlighted target for proof that the cube has arrived.\n\nFor the selected cube, use its latest observed position. If it is not held and stage is 'pick', choose A at the cube's observed position and wait for observations to show it is held. If it is held and stage is 'move', choose B at the latest observed coordinate of the current placement's planned side. A B command may only make partial progress: if later observations still show the cube held and not yet at that target, issue B again toward the same planned side. Do not switch sides or choose C until the held cube/gripper has visibly reached the planned target location. If stage is 'release', choose C once, then set stage to 'verify'. While in 'verify', do not issue C again or advance progress until observations show the cube is no longer held and is resting at the current planned target. If released elsewhere, recover it with A at its observed position and continue toward the same planned destination. After confirmation, advance progress by one; if more placements remain, pick the cube up again from its current position for the next planned side. After all placements are confirmed, choose D at the latest observed button position. Do not press D early. Prefer the newest observed positions; if an object is temporarily missing, use its latest visible position rather than guessing. Stay within the 50-decision limit."
+ },
+ "VideoUnmaskSwap": {
+  "fields": [
+   {
+    "name": "targets",
+    "description": "Ordered records for the containers to pick, in goal order. Each record holds the cube colour it hides, the container's latest estimated [y, x] position, and any uncertainty about its identity. Initially empty. On the first decision, parse the goal to determine the requested cubes and their order. Use the last demonstration observation showing uncovered cubes to locate each requested cube, then identify the container covering that location in the first observation where containers appear. Track that container through every subsequent demonstration observation, matching the full set of old and new positions one-to-one by plausible movement; do not use the ordering of positions in the observation as identity, and do not choose an arbitrary container if identity is ambiguous. Use all available steps, including repeated or near-repeated arrangements, to resolve ambiguity. Store each target's position in the final demonstration observation. During execution, update positions from observations only when the target is identifiable; preserve its last known position otherwise. Remove a target only after its pick is confirmed successful."
+   },
+   {
+    "name": "phase",
+    "description": "Current target status. Initially `ready`. After issuing a pick, set to `attempted`. While attempted, inspect subsequent execution observations; do not immediately repeat the pick. Set to `ready` for the same target only if observations clearly show the pick failed and the target remains available. If the target is clearly held by the gripper or otherwise clearly removed from its original place, mark the pick successful and advance to the next target, or set to `complete` if none remain. If evidence is inconclusive, keep `attempted` and wait for more observations."
+   },
+   {
+    "name": "held",
+    "description": "Whether a container is currently held, and which target it is if identifiable. Initially `none`. Update from execution observations that explicitly say a container is held by the gripper. When a target pick is confirmed, record it as held if the observations show it remains held. Clear this field only when observations show it has been released or is no longer held."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Follow the episode goal and its requested order; do not assume a fixed colour, number of picks, container count, or position. On the first decision, map each requested cube to the container that covers its initial position, then track that container through the entire demonstration. Container observations are unordered: never identify a container by its list index. Associate positions across consecutive steps using a one-to-one match based on plausible movement and the overall sequence; use later steps to resolve crossings or temporary ambiguity. If the mapping remains ambiguous, do not guess: use available observations to resolve it before picking. Use the current target record and its latest identifiable position, in [y, x] order. When `phase` is `ready`, choose the menu command that picks up a container at that position and set `phase` to `attempted`. Wait for execution observations and verify success; a command being executed or a position changing is not proof of success. If the target is visibly held or clearly removed, advance the queue. If it clearly remains in place and was not picked, retry from its latest observed position. If it is still held when another target remains, use the put-down command, wait until release is visible, update the remaining target positions from the observations, then pick the next target. Do not issue a pick while a container is still held. Stop only when every requested pick is confirmed; do not make extra picks. Respect the 50-decision limit."
+ },
+ "StopCube": {
+  "fields": [
+   {
+    "name": "target_count",
+    "description": "Requested target-visit number from this episode's goal. Starts unset; on the first decision, parse and store the count from the current goal. Never reuse a value from another episode."
+   },
+   {
+    "name": "arrivals",
+    "description": "Number of completed cube visits to the target established from observations so far. Starts at 0. Process every new observation in strictly increasing timestamp order. Use the cube's distance to the target and its movement before and after the closest approach to identify each pass; count a pass only once, when the cube has passed its closest approach, and do not count mere proximity or duplicate timestamps. Keep the count even when a decision's observations span several passes."
+   },
+   {
+    "name": "track",
+    "description": "Compact tracking state: latest processed timestamp, cube and target positions, whether the cube is approaching or receding, and whether a closest approach is pending confirmation as a visit. Starts unset. Update from all new timestamped observations in order; ignore repeated or older timestamps. Use relative cube-to-target positions and successive samples to estimate motion and the time/interval to the next closest approach. Retain enough state to recognize a pass across decision boundaries."
+   },
+   {
+    "name": "button_ready",
+    "description": "Whether button preparation has completed. Starts false. Set true after choosing A; choose A only once unless observations clearly indicate preparation failed."
+   },
+   {
+    "name": "stopped",
+    "description": "Whether C has been chosen. Starts false. Set true after choosing C and never choose C again."
+   }
+  ],
+  "policy_prompt_for_subgoal": "Read the requested visit count from this episode's goal. On the first decision, locate the button, cube, and target in the observations, then choose A once, giving the observed button position if required. On every decision, process all newly supplied observations in increasing timestamp order, update arrivals and track, and use the full within-decision trajectory rather than only its final sample. Choose C as a timed action: while the button is ready and the requested visit is still pending, estimate the next closest approach from successive relative positions and the elapsed timestamps. Account for how far B advanced the simulator on previous decisions. If choosing B now is likely to advance past the requested closest approach before another decision, choose C now instead; do not wait for a later observation to confirm the visit. If the requested visit is already clearly past, choose C immediately rather than continuing to wait. Otherwise choose B to advance and keep tracking. After choosing C, never choose it again; use B only when observations show the simulator is advancing and confirmation is useful. If timestamps stop advancing or the same frozen state recurs after a no-op, do not repeat B: if the requested visit is pending and C is available, choose C; otherwise stop issuing actions. Keep the episode's count and position estimates grounded in its current goal and observations, not in any prior episode."
+ },
+ "VideoRepick": {
+  "fields": [
+   {
+    "name": "target",
+    "description": "Identity of the object picked up in the demonstration, plus its latest matched [y, x] position and whether it is held. Initially unresolved until the demonstration is analyzed. Identify the target from an explicit held-object report, matching the held object's kind and position to the gripper at that timestep and to its trajectory immediately before pickup. Track that identity through subsequent timesteps, including its release and later movement. At each new observation, update the position only when the object can be matched to its prior trajectory; use all available timesteps and other objects' trajectories to disambiguate visually identical objects. Do not choose by final-frame proximity to the gripper, arbitrary list order, or nearest object alone. If matching is ambiguous, preserve the last known identity and position and do not substitute another object."
+   },
+   {
+    "name": "target_confidence",
+    "description": "Whether the demonstrated target has been identified and its current position can be matched reliably: unresolved, reliable, or ambiguous. Initially unresolved. Set reliable only when explicit held-object evidence and trajectory continuity identify the same object; set ambiguous if multiple identity assignments remain plausible. Reassess using each new observation and the full demonstration when available. Do not resolve ambiguity by guessing or switching identity."
+   },
+   {
+    "name": "required_putdowns",
+    "description": "Number of execution put-downs required by this episode's goal, initially parsed from the current goal only. Count the requested execution pickup-and-put-down cycles; a request to pick the demonstrated block up again and finally put it down requires one execution cycle. Do not count demonstration actions or import a count from another episode."
+   },
+   {
+    "name": "completed_putdowns",
+    "description": "Number of confirmed execution releases of the target, initially 0. Increment exactly once after a pending put-down and a later observation confirms the target is no longer held and is resting on the table. Never increment merely because a command was issued or because a release occurred in the demonstration."
+   },
+   {
+    "name": "stage",
+    "description": "Execution state, initially ready_to_pick once the target is reliably identified; otherwise identifying. After choosing pickup, set awaiting_pick. Change to ready_to_put only when a later observation explicitly confirms the target is held. After choosing put-down, set awaiting_put. On confirmed release, increment completed_putdowns once and set ready_to_finish if the count is met, otherwise ready_to_pick. Never repeat a pending action before checking newer observations."
+   },
+   {
+    "name": "finished",
+    "description": "Whether the finish command has been issued, initially false. Set true only after choosing the finish command, and issue no further commands."
+   }
+  ],
+  "policy_prompt_for_subgoal": "At the first decision, inspect the full demonstration and current goal. Identify the demonstrated target by anchoring on an explicit observation that names an object as held, matching it to the gripper and its pre-pickup trajectory, then follow that same object's trajectory through release. Use the trajectories of all same-kind objects to disambiguate; object listing order and final-frame proximity are not identity evidence. Record the target's position from the newest observation only when continuity supports the match. If identity or position is ambiguous, do not pick a substitute: use available observations to resolve it, and choose no manipulation action while it remains unresolved. Parse the execution put-down count from this episode's goal, excluding the demonstration. When the target is reliable and stage is ready_to_pick, choose the pickup command at its current [y, x]. When stage is ready_to_put and the target is explicitly confirmed held, choose put-down. Await later observations to confirm each action; do not repeat a pending pickup or put-down. Count a put-down only after a confirmed release, then pick up the same target again if more cycles are required. Once all required execution releases are confirmed, choose the finish command and stop."
+ }
+}

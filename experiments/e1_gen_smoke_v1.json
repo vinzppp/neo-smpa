@@ -1,0 +1,31 @@
+{
+ "schema_version": 4,
+ "name": "e1-gen-smoke-v1",
+ "frozen": false,
+ "extends": "e1_task_view_v1.json",
+ "parent_manifest_sha": "3ec9ac823a6fe6b8",
+ "research_branch": "research/e1-task-view",
+ "arms": [
+  "gen"
+ ],
+ "stages": {
+  "smoke": {
+   "split": "val",
+   "episodes": [
+    0,
+    1
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "gen arm smoke test, val 0-1 of each task (coordinator brief, user-approved 2026-12-08)"
+  }
+ }
+}

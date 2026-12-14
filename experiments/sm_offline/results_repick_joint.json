@@ -1,0 +1,2007 @@
+{
+ "report": {
+  "variant": "joint",
+  "reference_sanity_won_with_d1_disagreement": [],
+  "lost_rescued": [
+   67,
+   68,
+   69,
+   70,
+   71,
+   74,
+   75
+  ],
+  "lost_not_rescued": [
+   60,
+   72,
+   73,
+   76
+  ],
+  "lost_no_decision_to_score": [],
+  "won_harmed": [
+   77
+  ],
+  "unsure_events": {},
+  "n_won": 9,
+  "n_lost": 11
+ },
+ "episodes": [
+  {
+   "episode": 60,
+   "goal_n": 2,
+   "demo_cube": "bin_0",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 259,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      false
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      92,
+      124
+     ],
+     "d1_point": [
+      99,
+      123
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 61,
+   "goal_n": 2,
+   "demo_cube": "bin_1",
+   "decisions": 5,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     345,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     397,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     465,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     517,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 264,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      106,
+      126
+     ],
+     "d1_point": [
+      105,
+      126
+     ]
+    },
+    {
+     "j": 1,
+     "t": 370,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 420,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      106,
+      127
+     ],
+     "d1_point": [
+      105,
+      127
+     ]
+    },
+    {
+     "j": 3,
+     "t": 490,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 540,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 62,
+   "goal_n": 1,
+   "demo_cube": "bin_2",
+   "decisions": 3,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     395,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     453,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 312,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      94,
+      158
+     ],
+     "d1_point": [
+      93,
+      158
+     ]
+    },
+    {
+     "j": 1,
+     "t": 420,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 481,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 63,
+   "goal_n": 2,
+   "demo_cube": "cube_blue_2",
+   "decisions": 5,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     223,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     277,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     346,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     400,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 147,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      108,
+      193
+     ],
+     "d1_point": [
+      108,
+      193
+     ]
+    },
+    {
+     "j": 1,
+     "t": 250,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 300,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      108,
+      194
+     ],
+     "d1_point": [
+      107,
+      194
+     ]
+    },
+    {
+     "j": 3,
+     "t": 373,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 423,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 64,
+   "goal_n": 3,
+   "demo_cube": "bin_2",
+   "decisions": 7,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     357,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     416,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     489,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     547,
+     "put",
+     "pick",
+     2
+    ],
+    [
+     618,
+     "pick",
+     "put",
+     2
+    ],
+    [
+     675,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 272,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      68,
+      147
+     ],
+     "d1_point": [
+      83,
+      145
+     ]
+    },
+    {
+     "j": 1,
+     "t": 386,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 442,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      27,
+      128
+     ],
+     "d1_point": [
+      21,
+      153
+     ]
+    },
+    {
+     "j": 3,
+     "t": 517,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 573,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      69,
+      145
+     ],
+     "d1_point": [
+      21,
+      152
+     ]
+    },
+    {
+     "j": 5,
+     "t": 645,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 6,
+     "t": 701,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 65,
+   "goal_n": 1,
+   "demo_cube": "bin_2",
+   "decisions": 3,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     384,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     438,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 307,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      103,
+      157
+     ],
+     "d1_point": [
+      111,
+      154
+     ]
+    },
+    {
+     "j": 1,
+     "t": 411,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 461,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 66,
+   "goal_n": 2,
+   "demo_cube": "bin_0",
+   "decisions": 5,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     461,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     520,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     591,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     649,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 376,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      82,
+      171
+     ],
+     "d1_point": [
+      89,
+      168
+     ]
+    },
+    {
+     "j": 1,
+     "t": 487,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 547,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      88,
+      169
+     ],
+     "d1_point": [
+      54,
+      165
+     ]
+    },
+    {
+     "j": 3,
+     "t": 616,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 676,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 67,
+   "goal_n": 2,
+   "demo_cube": "cube_blue_3",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 156,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      106,
+      94
+     ],
+     "d1_point": [
+      55,
+      93
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 68,
+   "goal_n": 3,
+   "demo_cube": "bin_0",
+   "decisions": 5,
+   "first_d1_error": 4,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     355,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     407,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     473,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     525,
+     "put",
+     "pick",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 277,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      93,
+      118
+     ],
+     "d1_point": [
+      101,
+      119
+     ]
+    },
+    {
+     "j": 1,
+     "t": 380,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 430,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      93,
+      117
+     ],
+     "d1_point": [
+      109,
+      119
+     ]
+    },
+    {
+     "j": 3,
+     "t": 498,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 548,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      91,
+      119
+     ],
+     "d1_point": [
+      25,
+      154
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 69,
+   "goal_n": 3,
+   "demo_cube": "bin_2",
+   "decisions": 5,
+   "first_d1_error": 4,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     396,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     448,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     515,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     567,
+     "put",
+     "pick",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 316,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      91,
+      89
+     ],
+     "d1_point": [
+      96,
+      91
+     ]
+    },
+    {
+     "j": 1,
+     "t": 421,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 471,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      89,
+      91
+     ],
+     "d1_point": [
+      96,
+      92
+     ]
+    },
+    {
+     "j": 3,
+     "t": 540,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 590,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      90,
+      89
+     ],
+     "d1_point": [
+      16,
+      134
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 70,
+   "goal_n": 3,
+   "demo_cube": "bin_0",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 373,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      99,
+      175
+     ],
+     "d1_point": [
+      27,
+      137
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 71,
+   "goal_n": 2,
+   "demo_cube": "cube_red_0",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 169,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      74,
+      174
+     ],
+     "d1_point": [
+      115,
+      191
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 72,
+   "goal_n": 1,
+   "demo_cube": "bin_0",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 314,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      false
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      154,
+      145
+     ],
+     "d1_point": [
+      35,
+      155
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 73,
+   "goal_n": 2,
+   "demo_cube": "bin_1",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 314,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      false
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      80,
+      125
+     ],
+     "d1_point": [
+      23,
+      124
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 74,
+   "goal_n": 3,
+   "demo_cube": "bin_0",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 321,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      101,
+      180
+     ],
+     "d1_point": [
+      5,
+      66
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 75,
+   "goal_n": 2,
+   "demo_cube": "cube_red_3",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": true,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 173,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      75,
+      98
+     ],
+     "d1_point": [
+      58,
+      103
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 76,
+   "goal_n": 1,
+   "demo_cube": "bin_1",
+   "decisions": 1,
+   "first_d1_error": 0,
+   "sm_right_at_first_error": false,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [],
+   "rows": [
+    {
+     "j": 0,
+     "t": 315,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      false
+     ],
+     "sm": [
+      "a",
+      false
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      62,
+      133
+     ],
+     "d1_point": [
+      106,
+      144
+     ]
+    }
+   ],
+   "won": false
+  },
+  {
+   "episode": 77,
+   "goal_n": 1,
+   "demo_cube": "bin_1",
+   "decisions": 3,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [
+    0
+   ],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     427,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     485,
+     "put",
+     "press",
+     1
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 339,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      false
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      92,
+      125
+     ],
+     "d1_point": [
+      84,
+      118
+     ]
+    },
+    {
+     "j": 1,
+     "t": 455,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 511,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 78,
+   "goal_n": 2,
+   "demo_cube": "bin_0",
+   "decisions": 5,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     449,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     508,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     580,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     638,
+     "put",
+     "press",
+     2
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 365,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      94,
+      129
+     ],
+     "d1_point": [
+      82,
+      135
+     ]
+    },
+    {
+     "j": 1,
+     "t": 478,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 534,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      72,
+      134
+     ],
+     "d1_point": [
+      22,
+      142
+     ]
+    },
+    {
+     "j": 3,
+     "t": 608,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 664,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  },
+  {
+   "episode": 79,
+   "goal_n": 3,
+   "demo_cube": "cube_green_4",
+   "decisions": 7,
+   "first_d1_error": null,
+   "sm_right_at_first_error": null,
+   "harm": [],
+   "unsure_before_first_error": [],
+   "sm_log": [
+    [
+     308,
+     "pick",
+     "put",
+     0
+    ],
+    [
+     387,
+     "put",
+     "pick",
+     1
+    ],
+    [
+     482,
+     "pick",
+     "put",
+     1
+    ],
+    [
+     562,
+     "put",
+     "pick",
+     2
+    ],
+    [
+     662,
+     "pick",
+     "put",
+     2
+    ],
+    [
+     750,
+     "put",
+     "press",
+     3
+    ]
+   ],
+   "rows": [
+    {
+     "j": 0,
+     "t": 208,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "watch",
+     "sm_point": [
+      54,
+      172
+     ],
+     "d1_point": [
+      54,
+      172
+     ]
+    },
+    {
+     "j": 1,
+     "t": 345,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 2,
+     "t": 423,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      54,
+      172
+     ],
+     "d1_point": [
+      54,
+      172
+     ]
+    },
+    {
+     "j": 3,
+     "t": 520,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 4,
+     "t": 602,
+     "ref": [
+      "a",
+      true
+     ],
+     "d1": [
+      "a",
+      true
+     ],
+     "sm": [
+      "a",
+      true
+     ],
+     "sm_unsure": false,
+     "sm_state": "pick",
+     "sm_point": [
+      54,
+      172
+     ],
+     "d1_point": [
+      53,
+      173
+     ]
+    },
+    {
+     "j": 5,
+     "t": 705,
+     "ref": [
+      "b",
+      null
+     ],
+     "d1": [
+      "b",
+      null
+     ],
+     "sm": [
+      "b",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "put",
+     "sm_point": null,
+     "d1_point": null
+    },
+    {
+     "j": 6,
+     "t": 795,
+     "ref": [
+      "c",
+      null
+     ],
+     "d1": [
+      "c",
+      null
+     ],
+     "sm": [
+      "c",
+      null
+     ],
+     "sm_unsure": false,
+     "sm_state": "press",
+     "sm_point": null,
+     "d1_point": null
+    }
+   ],
+   "won": true
+  }
+ ]
+}

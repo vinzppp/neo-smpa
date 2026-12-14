@@ -1,0 +1,60 @@
+{
+ "schema_version": 4,
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/pi05-exec",
+ "preregistration": "ai/plans/pi05_exec.md",
+ "direct_fallback": "none",
+ "require_dump": true,
+ "executor": "pi05",
+ "name": "pi05-oracle-check-v1",
+ "arms": [
+  "mem3dxrci_m"
+ ],
+ "perception": "",
+ "pi05_subgoal": "oracle",
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [],
+   "episodes_by_task": {
+    "SwingXtimes": [
+     60,
+     61
+    ],
+    "VideoRepick": [
+     60,
+     61
+    ],
+    "VideoUnmaskSwap": [
+     60,
+     61
+    ],
+    "RouteStick": [
+     60,
+     61
+    ]
+   },
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "8 episodes with the SIMULATOR'S OWN subgoal sentences (not our method): checks that this loop feeds the checkpoint as the official evaluation does (which won 18 of 20 on test 0-4 of these tasks) and records the arm's motion per chunk"
+  }
+ },
+ "run_note": "uses simulator truth for the subgoals; never report it as our method. The policy object is built but never asked; simulator object rows, no HODOR.",
+ "overrides": {
+  "watchdog": {
+   "episode_wall_s": 5400,
+   "reset_wall_s": 2400,
+   "executor_command_wall_s": 1200
+  }
+ }
+}

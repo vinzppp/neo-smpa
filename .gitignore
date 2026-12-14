@@ -1,0 +1,22 @@
+.env
+.venv/
+data
+results/runs/
+results/llm_cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+results/latest/*_n10_*
+*.tar.gz
+archive/results/*_n10_*
+
+# Local development records and assistant configuration
+/.local-development/
+/.claude/
+/.codex/
+results/e1/
+results/e2/
+results/e3/
+results/e5/

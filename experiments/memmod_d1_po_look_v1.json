@@ -1,0 +1,55 @@
+{
+ "schema_version": 4,
+ "name": "memmod-d1-po-look-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/memmod",
+ "preregistration": "experiments/memmod_design/PREREG.md",
+ "arms": [
+  "mem3pxd1_m",
+  "mem3oxd1_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "train",
+   "episodes": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "interim look (PREREG.md): NEXT-priority and status-only arms with the frozen programs/d1 on train eps 60-79; pairs with memmod_d1_eval_v1"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "interim look (PREREG.md): NEXT-priority and status-only arms with the frozen programs/d1 on train eps 60-79; pairs with memmod_d1_eval_v1",
+  "api_cost_stop_usd": 0.4
+ }
+}

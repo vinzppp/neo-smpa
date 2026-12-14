@@ -1,0 +1,58 @@
+{
+ "select": "verified",
+ "rules_sha256": "c6a31ebd9bd6e9d4",
+ "reference_sanity_won_with_d1_disagreement": [],
+ "lost_rescued": [
+  61,
+  63,
+  68,
+  72
+ ],
+ "lost_not_rescued": [
+  60,
+  62,
+  69,
+  75,
+  77,
+  78
+ ],
+ "lost_no_decision_to_score": [
+  73
+ ],
+ "won_harmed": [
+  65,
+  67,
+  70,
+  71,
+  79
+ ],
+ "lost_harmed_before_first_error": [
+  69,
+  75,
+  77
+ ],
+ "committed_targets_ok": {
+  "60": null,
+  "61": true,
+  "62": false,
+  "63": true,
+  "64": true,
+  "65": false,
+  "66": true,
+  "67": null,
+  "68": true,
+  "69": null,
+  "70": false,
+  "71": null,
+  "72": true,
+  "73": null,
+  "74": true,
+  "75": null,
+  "76": true,
+  "77": false,
+  "78": null,
+  "79": false
+ },
+ "n_won": 9,
+ "n_lost": 11
+}

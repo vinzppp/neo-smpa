@@ -1,0 +1,79 @@
+{
+ "schema_version": 4,
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "claude/exact-vs-memi-d879df",
+ "preregistration": "ai/plans/exact_vs_memi.md",
+ "direct_fallback": "none",
+ "require_dump": true,
+ "name": "exact-newmethod-dev-v1",
+ "arms": [
+  "mem3dxprimcn_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "train",
+   "episodes": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "exact state (simulator rows, bridge memi_named, no perception model): the new method (mem3dxprimcn_m: the primc recipes and switches on geometric tracks) on train 60-99, where the frozen programs/d1 executed directly scored 200/200 (memmod_d1_eval_v1, 0 fallbacks); NEXT is executed without the controller; a decision without a usable NEXT ends the episode as a task failure (direct_fallback none: no model call); memory dumps required; d1 is not run again: its programs are byte-identical to the evaluated ones (data/_memmod_s2 copy, one commit a66540a) and its 200/200 of memmod_d1_eval_v1 is the reference"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "exact state (simulator rows, bridge memi_named, no perception model): the new method (mem3dxprimcn_m: the primc recipes and switches on geometric tracks) on train 60-99, where the frozen programs/d1 executed directly scored 200/200 (memmod_d1_eval_v1, 0 fallbacks); NEXT is executed without the controller; a decision without a usable NEXT ends the episode as a task failure (direct_fallback none: no model call); memory dumps required; d1 is not run again: its programs are byte-identical to the evaluated ones (data/_memmod_s2 copy, one commit a66540a) and its 200/200 of memmod_d1_eval_v1 is the reference",
+  "primary": "success of mem3dxprimcn_m per task out of 40, against d1's recorded 40/40 per task on the same episodes (memmod_d1_eval_v1)",
+  "decision_rule": "ai/plans/exact_vs_memi.md section 4 (step A)",
+  "api_cost_stop_usd": 0.2
+ },
+ "run_note": "backend api only because the direct arms run in the api harness: with direct_fallback none no model is called, but the harness still requires OPENAI_API_KEY (use a dummy value) and OPENAI_API_URL; set MEMMOD_DUMP=<dir outside the repository>"
+}

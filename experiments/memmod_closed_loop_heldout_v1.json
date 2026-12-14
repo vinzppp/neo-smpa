@@ -1,0 +1,87 @@
+{
+ "schema_version": 4,
+ "name": "memmod-closed-loop-heldout-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/memmod-perceived",
+ "preregistration": "exploratory (ai/handoff.md section 6): d1 with HODOR slot ids against the new method; the executor still snaps to the true object in both arms, so only the difference between the arms is read, not the success rate itself",
+ "perception": "hodor",
+ "perception_vocab": "v2",
+ "direct_fallback": "none",
+ "require_dump": true,
+ "arms": [
+  "mem3dxd1_m",
+  "mem3dxprimc_m"
+ ],
+ "tasks": [
+  "SwingXtimes",
+  "VideoRepick"
+ ],
+ "overrides": {
+  "watchdog": {
+   "episode_wall_s": 5400,
+   "reset_wall_s": 2400,
+   "executor_command_wall_s": 1200
+  }
+ },
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [
+    60
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_slots"
+    }
+   ],
+   "note": "free preflight on a development episode (60), so that 85-99 stay unseen: one episode per task and arm; checks in ai/handoff.md section 6"
+  },
+  "confirmation": {
+   "split": "train",
+   "episodes": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_slots"
+    }
+   ],
+   "note": "closed loop on unseen train episodes 85-99, SwingXtimes and VideoRepick, HODOR perception (vocab v2) with HODOR slot ids (bridge memi_slots) for both arms: the frozen programs/d1 (mem3dxd1_m) against the new method (mem3dxprimc_m: commit-once, semantics corrected by geometry, a check after every step); NEXT is executed without the controller; a decision without a usable NEXT ends the episode as a task failure (direct_fallback none: no model call); memory dumps required, one directory per arm"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "closed loop on unseen train episodes 85-99, SwingXtimes and VideoRepick, HODOR perception (vocab v2) with HODOR slot ids (bridge memi_slots) for both arms: the frozen programs/d1 (mem3dxd1_m) against the new method (mem3dxprimc_m: commit-once, semantics corrected by geometry, a check after every step); NEXT is executed without the controller; a decision without a usable NEXT ends the episode as a task failure (direct_fallback none: no model call); memory dumps required, one directory per arm",
+  "primary": "success per arm and the paired difference per task (same task and episode in both arms)",
+  "secondary": "episodes ended by no_next per arm; memory events per arm (policy.memory_events, counted once per decision and kind)",
+  "decision_rule": "new method clearly ahead: it becomes the paper's main line; about equal: the paper argues fewer errors and reported errors; behind: find the cause before adding anything",
+  "api_cost_stop_usd": 0.2
+ },
+ "perception_note": "as memmod_d1_perceived_direct_v2 (vocabulary from the instruction only, v2 phrases); the demo-phase perception of an episode is cached by the first arm and reused by the second (MEMMOD_PERCEPTION_DIR/demo_cache), so both arms see the same demonstration",
+ "run_note": "backend api only because the direct arms run in the api harness: with direct_fallback none no model is called, but the harness still requires OPENAI_API_KEY to be set; set MEMMOD_DUMP=<dir> (dumps go to <dir>/<arm>/)"
+}

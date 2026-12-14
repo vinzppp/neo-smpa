@@ -1,0 +1,2 @@
+SwingXtimes machine (ontable)      n  54  inside 0.91  median err 0.003 m  p90 0.010 m  ratio>0.5 2
+VideoRepick machine (anchor+follow) n  32  inside 0.75  median err 0.008 m  p90 0.076 m  ratio>0.5 5

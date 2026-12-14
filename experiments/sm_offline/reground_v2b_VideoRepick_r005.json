@@ -1,0 +1,941 @@
+[
+ {
+  "episode": 60,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 10.2
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "bin_1",
+     "match_px": 8.2,
+     "fidelity": true,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 61,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_1",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_1",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_1",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_1",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 62,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 63,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "cube_blue_2",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_blue_2",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "cube_blue_2",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_blue_2",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 64,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "PHANTOM",
+     "match_px": 13.3,
+     "fidelity": false,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "PHANTOM",
+     "match_px": 11.4,
+     "fidelity": false,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 5,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 6,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 65,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 66,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 35.1
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 67,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "wrong",
+     "obj": "cube_green_1",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_blue_3",
+     "match_px": 2.0,
+     "fidelity": true,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 68,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 10.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 10.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "wrong",
+     "obj": "bin_1",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 4.1,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 69,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 70,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 71,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "wrong",
+     "obj": "cube_green_0",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 1.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_red_0",
+     "match_px": 3.2,
+     "fidelity": true,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 72,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "wrong",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 62.4
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 73,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "PHANTOM",
+     "match_px": 41.0,
+     "fidelity": false,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 74,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": false,
+     "lift_px": 147.8
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 75,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "wrong",
+     "obj": "cube_green_0",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_red_3",
+     "match_px": 1.4,
+     "fidelity": true,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 76,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "event",
+     "n": 0,
+     "lift_px": 18.0
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "PHANTOM",
+     "match_px": 21.9,
+     "fidelity": false,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": false
+   }
+  ]
+ },
+ {
+  "episode": 77,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "wrong",
+     "obj": "bin_2",
+     "match_px": 1.0,
+     "fidelity": false,
+     "lift_px": 22.4
+    },
+    "sm": {
+     "kind": "wrong",
+     "obj": "PHANTOM",
+     "match_px": 20.1,
+     "fidelity": false,
+     "fallback": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 78,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.0,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "bin_0",
+     "match_px": 1.0,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ },
+ {
+  "episode": 79,
+  "rows": [
+   {
+    "j": 0,
+    "d1": {
+     "kind": "right",
+     "obj": "cube_green_4",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_green_4",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 1,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 2,
+    "d1": {
+     "kind": "right",
+     "obj": "cube_green_4",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_green_4",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 3,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 4,
+    "d1": {
+     "kind": "right",
+     "obj": "cube_green_4",
+     "match_px": 1.4,
+     "fidelity": true,
+     "lift_px": 0.0
+    },
+    "sm": {
+     "kind": "right",
+     "obj": "cube_green_4",
+     "match_px": 1.4,
+     "fidelity": true
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 5,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   },
+   {
+    "j": 6,
+    "d1": {
+     "kind": "label_ok"
+    },
+    "sm": {
+     "kind": "label_ok"
+    },
+    "d1_truth_snap_ok": true
+   }
+  ]
+ }
+]

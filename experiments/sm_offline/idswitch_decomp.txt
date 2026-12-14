@@ -1,0 +1,136 @@
+VideoRepick 60 LOST frames 260 rows 401 aligned 260/260 same-index 1.00 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 2 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.76
+     ('cube_0', 210, 'demo', 'hodor', 'cube_7', 'cube_7', 'bin_1', 'bin_0')
+     ('cube_0', 221, 'demo', 'hodor', 'cube_7', 'cube_7', 'bin_0', 'bin_1')
+VideoRepick 61 WON  frames 541 rows 685 aligned 541/541 same-index 0.49 | slot->track changes slotmap-way 19 aligned 15 | track truth switches: hodor 0 vt_reappear 8 vt_steal 5 (exec: 0/3/1) | slot truth switches 0 | truth coverage 0.93
+     ('bin_0', 96, 'demo', 'vt_steal', 'container_1', 'container_0', 'button', 'bin_1')
+     ('bin_0', 119, 'demo', 'vt_steal', 'container_0', 'container_1', 'bin_1', 'button')
+     ('bin_0', 128, 'demo', 'vt_reappear', 'container_1', 'container_0', 'button', 'bin_1')
+     ('bin_0', 139, 'demo', 'vt_steal', 'container_0', 'container_1', 'bin_1', 'button')
+     ('bin_0', 140, 'demo', 'vt_steal', 'container_1', 'container_0', 'button', 'bin_1')
+     ('bin_0', 144, 'demo', 'vt_reappear', 'container_0', 'container_1', 'bin_1', 'button')
+     ('bin_0', 146, 'demo', 'vt_reappear', 'container_1', 'container_0', 'button', 'bin_1')
+     ('bin_0', 169, 'demo', 'vt_reappear', 'container_0', 'container_1', 'bin_1', 'button')
+     ('bin_0', 204, 'demo', 'vt_reappear', 'container_1', 'container_0', 'button', 'bin_1')
+     ('bin_0', 324, 'exec', 'vt_steal', 'container_0', 'container_1', 'bin_1', 'button')
+     ('bin_0', 339, 'exec', 'vt_reappear', 'container_1', 'container_0', 'button', 'bin_1')
+     ('bin_0', 434, 'exec', 'vt_reappear', 'container_0', 'container_1', 'bin_1', 'button')
+     ('bin_0', 450, 'exec', 'vt_reappear', 'container_1', 'container_0', 'button', 'bin_1')
+VideoRepick 62 WON  frames 482 rows 620 aligned 482/482 same-index 0.65 | slot->track changes slotmap-way 8 aligned 7 | track truth switches: hodor 4 vt_reappear 15 vt_steal 4 (exec: 0/3/1) | slot truth switches 7 | truth coverage 0.98
+     ('bin_1', 151, 'demo', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_2')
+     ('bin_1', 196, 'demo', 'vt_reappear', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 198, 'demo', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_0')
+     ('bin_1', 199, 'demo', 'hodor', 'container_2', 'container_2', 'bin_0', 'bin_2')
+     ('bin_1', 200, 'demo', 'hodor', 'container_2', 'container_2', 'bin_2', 'bin_0')
+     ('bin_1', 204, 'demo', 'hodor', 'container_2', 'container_2', 'bin_0', 'bin_2')
+     ('bin_1', 210, 'demo', 'vt_reappear', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 214, 'demo', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_0')
+     ('bin_1', 216, 'demo', 'vt_reappear', 'container_2', 'container_1', 'bin_0', 'bin_1')
+     ('bin_1', 227, 'demo', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_2')
+     ('bin_1', 231, 'demo', 'vt_reappear', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 245, 'demo', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_2')
+     ('bin_1', 246, 'demo', 'vt_steal', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 257, 'demo', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_2')
+     ('bin_1', 261, 'demo', 'vt_reappear', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 271, 'demo', 'vt_steal', 'container_1', 'container_2', 'bin_1', 'bin_2')
+     ('bin_1', 281, 'demo', 'vt_reappear', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 372, 'exec', 'vt_steal', 'container_1', 'container_3', 'bin_1', 'bin_2')
+     ('bin_1', 375, 'exec', 'vt_reappear', 'container_3', 'container_1', 'bin_2', 'bin_1')
+     ('bin_1', 380, 'exec', 'vt_reappear', 'container_1', 'container_3', 'bin_1', 'bin_2')
+     ('bin_2', 216, 'demo', 'hodor', 'container_2', 'container_2', 'bin_0', 'bin_2')
+     ('bin_2', 218, 'demo', 'vt_steal', 'container_2', 'container_1', 'bin_2', 'bin_1')
+     ('bin_2', 345, 'exec', 'vt_reappear', 'container_1', 'container_2', 'bin_1', 'bin_0')
+VideoRepick 63 WON  frames 424 rows 567 aligned 424/424 same-index 0.36 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.79
+VideoRepick 64 WON  frames 702 rows 849 aligned 702/702 same-index 0.44 | slot->track changes slotmap-way 81 aligned 186 | track truth switches: hodor 3 vt_reappear 0 vt_steal 1 (exec: 0/0/0) | slot truth switches 1 | truth coverage 0.68
+     ('bin_0', 112, 'demo', 'hodor', 'container_0', 'container_0', 'button', 'bin_2')
+     ('bin_0', 117, 'demo', 'hodor', 'container_0', 'container_0', 'bin_2', 'button')
+     ('bin_0', 126, 'demo', 'vt_steal', 'container_0', 'container_1', 'button', 'bin_2')
+     ('bin_0', 158, 'demo', 'hodor', 'container_0', 'container_0', 'bin_2', 'button')
+VideoRepick 65 WON  frames 462 rows 612 aligned 462/462 same-index 0.66 | slot->track changes slotmap-way 2 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.84
+VideoRepick 66 WON  frames 677 rows 805 aligned 677/677 same-index 0.56 | slot->track changes slotmap-way 21 aligned 21 | track truth switches: hodor 0 vt_reappear 3 vt_steal 0 (exec: 0/3/0) | slot truth switches 0 | truth coverage 0.83
+     ('bin_2', 380, 'exec', 'vt_reappear', 'container_2', 'container_3', 'bin_0', 'bin_2')
+     ('bin_2', 448, 'exec', 'vt_reappear', 'container_3', 'container_2', 'bin_2', 'bin_0')
+     ('bin_3', 599, 'exec', 'vt_reappear', 'container_3', 'container_2', 'bin_2', 'bin_0')
+VideoRepick 67 LOST frames 157 rows 340 aligned 157/157 same-index 0.99 | slot->track changes slotmap-way 2 aligned 3 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.72
+VideoRepick 68 LOST frames 549 rows 684 aligned 549/549 same-index 0.51 | slot->track changes slotmap-way 23 aligned 113 | track truth switches: hodor 2 vt_reappear 3 vt_steal 0 (exec: 0/2/0) | slot truth switches 2 | truth coverage 0.65
+     ('bin_0', 362, 'exec', 'vt_reappear', 'container_0', 'container_2', 'button', 'bin_0')
+     ('cube_1', 45, 'demo', 'vt_reappear', 'cube_7', 'cube_8', 'bin_2', 'bin_1')
+     ('bin_1', 230, 'demo', 'hodor', 'container_1', 'container_1', 'bin_2', 'bin_0')
+     ('bin_1', 236, 'demo', 'hodor', 'container_1', 'container_1', 'bin_0', 'bin_2')
+     ('bin_2', 376, 'exec', 'vt_reappear', 'container_2', 'container_0', 'bin_0', 'button')
+VideoRepick 69 LOST frames 591 rows 728 aligned 591/591 same-index 0.53 | slot->track changes slotmap-way 30 aligned 52 | track truth switches: hodor 2 vt_reappear 1 vt_steal 2 (exec: 1/0/1) | slot truth switches 0 | truth coverage 0.65
+     ('bin_0', 128, 'demo', 'vt_reappear', 'container_0', 'container_2', 'button', 'bin_2')
+     ('bin_0', 149, 'demo', 'vt_steal', 'container_2', 'container_0', 'bin_2', 'button')
+     ('bin_2', 262, 'demo', 'hodor', 'container_2', 'container_2', 'bin_2', 'bin_1')
+     ('bin_2', 401, 'exec', 'hodor', 'container_2', 'container_2', 'bin_1', 'bin_2')
+     ('bin_2', 563, 'exec', 'vt_steal', 'container_2', 'container_3', 'bin_2', 'bin_1')
+VideoRepick 70 LOST frames 374 rows 521 aligned 374/374 same-index 1.00 | slot->track changes slotmap-way 78 aligned 58 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.67
+VideoRepick 71 LOST frames 170 rows 315 aligned 170/170 same-index 1.00 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.87
+VideoRepick 72 LOST frames 315 rows 458 aligned 315/315 same-index 1.00 | slot->track changes slotmap-way 7 aligned 7 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.83
+VideoRepick 73 LOST frames 315 rows 455 aligned 315/315 same-index 1.00 | slot->track changes slotmap-way 132 aligned 130 | track truth switches: hodor 0 vt_reappear 0 vt_steal 1 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.54
+     ('bin_2', 314, 'demo', 'vt_steal', 'container_2', 'container_4', 'bin_0', 'bin_1')
+VideoRepick 74 LOST frames 322 rows 468 aligned 322/322 same-index 1.00 | slot->track changes slotmap-way 5 aligned 5 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.74
+VideoRepick 75 LOST frames 174 rows 353 aligned 174/174 same-index 1.00 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.96
+VideoRepick 76 LOST frames 316 rows 455 aligned 316/316 same-index 1.00 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.99
+VideoRepick 77 WON  frames 512 rows 642 aligned 512/512 same-index 0.66 | slot->track changes slotmap-way 89 aligned 126 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.61
+VideoRepick 78 WON  frames 665 rows 807 aligned 665/665 same-index 0.60 | slot->track changes slotmap-way 10 aligned 12 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.73
+VideoRepick 79 WON  frames 796 rows 928 aligned 796/796 same-index 0.26 | slot->track changes slotmap-way 10 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.98
+SwingXtimes 60 LOST frames 208 rows 210 aligned 208/208 same-index 1.00 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.71
+SwingXtimes 61 LOST frames 268 rows 269 aligned 268/268 same-index 1.00 | slot->track changes slotmap-way 13 aligned 13 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.61
+SwingXtimes 62 LOST frames 221 rows 223 aligned 221/221 same-index 1.00 | slot->track changes slotmap-way 18 aligned 18 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.68
+SwingXtimes 63 LOST frames 225 rows 226 aligned 225/225 same-index 1.00 | slot->track changes slotmap-way 39 aligned 39 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.85
+SwingXtimes 64 WON  frames 281 rows 393 aligned 281/281 same-index 1.00 | slot->track changes slotmap-way 5 aligned 5 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.80
+SwingXtimes 65 WON  frames 343 rows 434 aligned 343/343 same-index 1.00 | slot->track changes slotmap-way 42 aligned 42 | track truth switches: hodor 2 vt_reappear 0 vt_steal 0 (exec: 2/0/0) | slot truth switches 0 | truth coverage 0.65
+     ('button_0', 319, 'exec', 'hodor', 's6_button_cap', 's6_button_cap', 'button', 'cube_green_0')
+     ('button_0', 336, 'exec', 'hodor', 's6_button_cap', 's6_button_cap', 'cube_green_0', 'button')
+SwingXtimes 66 WON  frames 310 rows 402 aligned 310/310 same-index 1.00 | slot->track changes slotmap-way 63 aligned 63 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.76
+SwingXtimes 67 WON  frames 488 rows 571 aligned 488/488 same-index 1.00 | slot->track changes slotmap-way 19 aligned 19 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.83
+SwingXtimes 68 LOST frames 232 rows 234 aligned 232/232 same-index 1.00 | slot->track changes slotmap-way 69 aligned 61 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.48
+SwingXtimes 69 LOST frames 269 rows 270 aligned 269/269 same-index 1.00 | slot->track changes slotmap-way 7 aligned 5 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.61
+SwingXtimes 70 WON  frames 239 rows 358 aligned 239/239 same-index 1.00 | slot->track changes slotmap-way 3 aligned 3 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.67
+SwingXtimes 71 WON  frames 393 rows 491 aligned 393/393 same-index 1.00 | slot->track changes slotmap-way 12 aligned 12 | track truth switches: hodor 0 vt_reappear 0 vt_steal 1 (exec: 0/0/1) | slot truth switches 0 | truth coverage 0.77
+     ('target_0', 370, 'exec', 'vt_steal', 'target_0', 'target_4', 'temp_target_1', 'cube_blue_0')
+SwingXtimes 72 LOST frames 3297 rows 3366 aligned 3297/3297 same-index 1.00 | slot->track changes slotmap-way 755 aligned 686 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.62
+SwingXtimes 73 LOST frames 1 rows 1 aligned 1/1 same-index 1.00 | slot->track changes slotmap-way 0 aligned 0 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 1.00
+SwingXtimes 74 WON  frames 317 rows 411 aligned 317/317 same-index 1.00 | slot->track changes slotmap-way 73 aligned 69 | track truth switches: hodor 2 vt_reappear 0 vt_steal 0 (exec: 2/0/0) | slot truth switches 0 | truth coverage 0.80
+     ('button_0', 268, 'exec', 'hodor', 's6_button_cap', 's6_button_cap', 'button', 'cube_red_0')
+     ('button_0', 271, 'exec', 'hodor', 's6_button_cap', 's6_button_cap', 'cube_red_0', 'button')
+SwingXtimes 75 LOST frames 249 rows 250 aligned 249/249 same-index 1.00 | slot->track changes slotmap-way 65 aligned 63 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.69
+SwingXtimes 76 WON  frames 312 rows 429 aligned 312/312 same-index 1.00 | slot->track changes slotmap-way 5 aligned 5 | track truth switches: hodor 0 vt_reappear 0 vt_steal 1 (exec: 0/0/1) | slot truth switches 0 | truth coverage 0.66
+     ('target_1', 300, 'exec', 'vt_steal', 'target_2', 'target_4', 'temp_target_1', 'cube_red_0')
+SwingXtimes 77 LOST frames 247 rows 247 aligned 247/247 same-index 1.00 | slot->track changes slotmap-way 107 aligned 107 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.70
+SwingXtimes 78 LOST frames 206 rows 208 aligned 206/206 same-index 1.00 | slot->track changes slotmap-way 1 aligned 1 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.73
+SwingXtimes 79 WON  frames 363 rows 465 aligned 363/363 same-index 1.00 | slot->track changes slotmap-way 35 aligned 31 | track truth switches: hodor 0 vt_reappear 0 vt_steal 0 (exec: 0/0/0) | slot truth switches 0 | truth coverage 0.70
+
+TOTALS
+('SwingXtimes', 'LOST', 'episodes') 11
+('SwingXtimes', 'LOST', 'hodor') 0
+('SwingXtimes', 'LOST', 'hodor_exec') 0
+('SwingXtimes', 'LOST', 'slot_truth') 0
+('SwingXtimes', 'LOST', 'vt_reappear') 0
+('SwingXtimes', 'LOST', 'vt_reappear_exec') 0
+('SwingXtimes', 'LOST', 'vt_steal') 0
+('SwingXtimes', 'LOST', 'vt_steal_exec') 0
+('SwingXtimes', 'WON ', 'episodes') 9
+('SwingXtimes', 'WON ', 'hodor') 4
+('SwingXtimes', 'WON ', 'hodor_exec') 4
+('SwingXtimes', 'WON ', 'slot_truth') 0
+('SwingXtimes', 'WON ', 'vt_reappear') 0
+('SwingXtimes', 'WON ', 'vt_reappear_exec') 0
+('SwingXtimes', 'WON ', 'vt_steal') 2
+('SwingXtimes', 'WON ', 'vt_steal_exec') 2
+('VideoRepick', 'LOST', 'episodes') 11
+('VideoRepick', 'LOST', 'hodor') 6
+('VideoRepick', 'LOST', 'hodor_exec') 1
+('VideoRepick', 'LOST', 'slot_truth') 2
+('VideoRepick', 'LOST', 'vt_reappear') 4
+('VideoRepick', 'LOST', 'vt_reappear_exec') 2
+('VideoRepick', 'LOST', 'vt_steal') 3
+('VideoRepick', 'LOST', 'vt_steal_exec') 1
+('VideoRepick', 'WON ', 'episodes') 9
+('VideoRepick', 'WON ', 'hodor') 7
+('VideoRepick', 'WON ', 'hodor_exec') 0
+('VideoRepick', 'WON ', 'slot_truth') 8
+('VideoRepick', 'WON ', 'vt_reappear') 26
+('VideoRepick', 'WON ', 'vt_reappear_exec') 9
+('VideoRepick', 'WON ', 'vt_steal') 10
+('VideoRepick', 'WON ', 'vt_steal_exec') 2

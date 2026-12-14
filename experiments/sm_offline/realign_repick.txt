@@ -1,0 +1,17 @@
+anchor_follow
+  index    {"lost_rescued": [69, 70, 74], "lost_not_rescued": [60, 67, 68, 71, 72, 73, 75, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  aligned  {"lost_rescued": [69, 70, 74], "lost_not_rescued": [60, 67, 68, 71, 72, 73, 75, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  first d1 error decision differs (index, aligned): {}
+anchor_follow_project
+  index    {"lost_rescued": [67, 68, 69, 70, 71, 74, 75], "lost_not_rescued": [60, 72, 73, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  aligned  {"lost_rescued": [67, 68, 69, 70, 71, 74, 75], "lost_not_rescued": [60, 72, 73, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  first d1 error decision differs (index, aligned): {}
+anchor_follow_project_support
+  index    {"lost_rescued": [67, 68, 69, 70, 71, 74, 75], "lost_not_rescued": [60, 72, 73, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  aligned  {"lost_rescued": [67, 68, 69, 70, 71, 74, 75], "lost_not_rescued": [60, 72, 73, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  first d1 error decision differs (index, aligned): {}
+joint_v2
+  index    {"lost_rescued": [67, 68, 69, 70, 71, 74, 75], "lost_not_rescued": [60, 72, 73, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  aligned  {"lost_rescued": [67, 68, 69, 70, 71, 74, 75], "lost_not_rescued": [60, 72, 73, 76], "lost_no_decision_to_score": [], "won_harmed": [], "won_with_d1_disagreement": []}
+  first d1 error decision differs (index, aligned): {}
+rows moved by alignment (moved, frames): {60: (1, 260), 61: (277, 541), 62: (170, 482), 63: (273, 424), 64: (393, 702), 65: (155, 462), 66: (297, 677), 67: (1, 157), 68: (268, 549), 69: (275, 591), 70: (0, 374), 71: (0, 170), 72: (1, 315), 73: (1, 315), 74: (0, 322), 75: (0, 174), 76: (0, 316), 77: (173, 512), 78: (265, 665), 79: (588, 796)}

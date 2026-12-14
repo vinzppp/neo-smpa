@@ -1,0 +1,90 @@
+{
+ "schema_version": 4,
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "claude/exact-vs-memi-d879df",
+ "preregistration": "ai/plans/exact_vs_memi.md",
+ "direct_fallback": "none",
+ "require_dump": true,
+ "name": "exact-vs-memi-test-v1",
+ "arms": [
+  "mem3dxd1_m",
+  "mem3dxprimcn_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "test",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "exact state (simulator rows, bridge memi_named), the official test split 0-49 of the five tasks: the frozen programs/d1 (mem3dxd1_m) and the new method (mem3dxprimcn_m), both executed directly with no model call, to be set beside MEMI's released rollout logs (MEMI bb6c37c, results/<policy>/memi) and this project's earlier rows on the same episodes (memory_or_policy_confirmation_v1: stock MEMI, MM-m, LD-m with GPT-6 Luna). Read once. Neither arm has run on the test split before; the memmod API and its guards were shaped after reading other arms' failures on these episodes (PREREG.md), which is stated with the result"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "exact state (simulator rows, bridge memi_named), the official test split 0-49 of the five tasks: the frozen programs/d1 (mem3dxd1_m) and the new method (mem3dxprimcn_m), both executed directly with no model call, to be set beside MEMI's released rollout logs (MEMI bb6c37c, results/<policy>/memi) and this project's earlier rows on the same episodes (memory_or_policy_confirmation_v1: stock MEMI, MM-m, LD-m with GPT-6 Luna). Read once. Neither arm has run on the test split before; the memmod API and its guards were shaped after reading other arms' failures on these episodes (PREREG.md), which is stated with the result",
+  "primary": "success per arm out of 250 and per task out of 50; paired difference to MEMI's released GPT-6 Luna rows by (task, episode), task-stratified bootstrap (10,000, seed 0)",
+  "decision_rule": "ai/plans/exact_vs_memi.md section 4 (step B)",
+  "api_cost_stop_usd": 0.2
+ },
+ "run_note": "backend api only because the direct arms run in the api harness: with direct_fallback none no model is called, but the harness still requires OPENAI_API_KEY (use a dummy value) and OPENAI_API_URL; set MEMMOD_DUMP=<dir outside the repository>; the test split needs a FREEZE line for this manifest's sha in results/test_reads.log before the run"
+}

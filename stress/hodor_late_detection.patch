@@ -1,0 +1,24 @@
+--- sg_pilot.py.orig_7dcab7e	2026-12-09 14:08:44.632917870 +0000
++++ sg_pilot.py	2026-12-09 14:08:44.650917962 +0000
+@@ -1046,6 +1046,21 @@
+             super().__init__(config)
+             det = self.tracker.detector
+             det.grounding_dino = TopEdgeFilter(det.grounding_dino)
++            # added (arbiter-kb perceived run): a class not yet seeded retries GroundingDINO+SAM only every
++            # `late_detection_every` frames (default 1 = every frame, the original behaviour)
++            every = int(config.perception.get("late_detection_every", 1) or 1)
++            if every > 1:
++                tr = tracker = self.tracker
++                process, skip = tr.process, tr._skip_late_detection
++
++                def process_(image_bgr, frame_index, *a, **k):
++                    tr._late_frame = int(frame_index)
++                    return process(image_bgr, frame_index, *a, **k)
++
++                def skip_(class_index):
++                    return skip(class_index) or getattr(tr, "_late_frame", 0) % every != 0
++
++                tr.process, tr._skip_late_detection = process_, skip_
+ 
+         def _depth_to_pointcloud(self, depth, rgb, intrinsics, extrinsics, binary_mask):
+             fx, fy, cx, cy = (

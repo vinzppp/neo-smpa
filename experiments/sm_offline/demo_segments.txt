@@ -1,0 +1,5 @@
+VideoRepick: demos 100, step sequence matches 100 (100%)
+VideoPlaceOrder: demos 100, step sequence matches 0 (0%)
+   miss x24: events ('pick', 'put', 'pick', 'put', 'pick', 'put', 'pick', 'put') vs subgoals ('pick', 'put', 'other', 'pick', 'put', 'pick', 'put')
+   miss x15: events ('pick', 'put', 'pick', 'put', 'pick', 'put', 'pick', 'put', 'pick', 'put') vs subgoals ('pick', 'put', 'pick', 'put', 'pick', 'put', 'other', 'pick', 'put')
+   miss x13: events ('pick', 'put', 'pick', 'put', 'pick', 'put', 'pick', 'put') vs subgoals ('pick', 'put', 'pick', 'put', 'other', 'pick', 'put')

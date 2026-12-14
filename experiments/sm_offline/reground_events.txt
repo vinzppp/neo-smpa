@@ -1,0 +1,31 @@
+SwingXtimes sm events
+63 1 go_right n_dets 2 dists [0.198, 0.484]
+63 2 go_left n_dets 2 dists [0.0, 0.561]
+63 3 go_left n_dets 2 dists [0.0, 0.506]
+63 4 go_left n_dets 2 dists [0.0, 0.77]
+65 1 go_right n_dets 2 dists [0.196, 0.281]
+65 2 go_left n_dets 2 dists [0.0, 0.308]
+65 3 go_right n_dets 2 dists [0.043, 0.257]
+65 4 go_left n_dets 2 dists [0.0, 0.299]
+72 1 go_right n_dets 2 dists [0.247, 0.373]
+72 2 go_left n_dets 3 dists [0.0, 0.358, 0.373]
+72 3 go_right n_dets 2 dists [0.001, 0.387]
+72 4 go_left n_dets 2 dists [0.0, 0.359]
+77 1 go_right n_dets 1 dists [0.4]
+77 2 go_left n_dets 3 dists [0.0, 0.341, 0.605]
+77 3 go_right n_dets 2 dists [0.359, 0.436]
+77 4 go_right n_dets 2 dists [0.433, 0.466]
+VideoRepick sm events / wrong
+60 0 n_dets 1 dists [0.093] est-to-truth-target 0.063
+64 0 n_dets 2 dists [0.118, 0.236] est-to-truth-target 0.008
+64 2 n_dets 3 dists [0.0, 0.123, 0.248] est-to-truth-target 0.002
+64 4 n_dets 3 dists [0.0, 0.121, 0.245] est-to-truth-target 0.003
+67 0 n_dets 3 dists [0.116, 0.295, 0.306] est-to-truth-target 0.004
+71 0 n_dets 3 dists [0.201, 0.228, 0.312] est-to-truth-target 0.005
+73 0 n_dets 2 dists [0.0, 0.09] est-to-truth-target 0.107
+75 0 n_dets 3 dists [0.108, 0.158, 0.35] est-to-truth-target 0.005
+76 0 n_dets 0 dists [] est-to-truth-target 0.23
+77 0 n_dets 1 dists [0.109] est-to-truth-target 0.077
+63 2 n_dets 3 dists [0.0, 0.176, 0.449] est-to-truth-target 0.009
+68 2 n_dets 3 dists [0.0, 0.027, 0.158] est-to-truth-target 0.022
+68 4 n_dets 3 dists [0.0, 0.007, 0.152] est-to-truth-target 0.025

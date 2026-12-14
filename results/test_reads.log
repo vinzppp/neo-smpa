@@ -1,0 +1,128 @@
+2026-10-28T08:27:44Z	FREEZE	af1610cdfc83	params.json via run.py --freeze
+2026-10-28T08:30:29Z	READ	af1610cdfc83	synthetic none n=30
+2026-10-28T08:30:30Z	READ	af1610cdfc83	synthetic+id_swap@1.0 id_swap n=30
+2026-10-28T08:30:33Z	READ	af1610cdfc83	synthetic none n=30
+2026-10-28T08:30:34Z	READ	af1610cdfc83	synthetic+id_swap@0.5 id_swap n=30
+2026-10-28T08:30:49Z	READ	af1610cdfc83	synthetic none n=30
+2026-10-28T08:30:51Z	READ	af1610cdfc83	synthetic+id_swap@1.0 id_swap n=30
+2026-10-28T08:30:54Z	READ	af1610cdfc83	synthetic none n=10
+2026-10-28T08:30:55Z	READ	af1610cdfc83	synthetic+id_swap@1.0 id_swap n=10
+2026-10-28T08:30:56Z	READ	af1610cdfc83	synthetic none n=10
+2026-10-28T08:30:57Z	READ	af1610cdfc83	synthetic+id_swap@1.0 id_swap n=10
+2026-10-28T08:31:37Z	READ	af1610cdfc83	synthetic none n=30
+2026-10-28T08:31:38Z	READ	af1610cdfc83	synthetic+id_swap@1.0 id_swap n=30
+2026-10-28T08:31:42Z	READ	af1610cdfc83	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T08:31:52Z	READ	af1610cdfc83	synthetic none n=30
+2026-10-28T08:31:54Z	READ	af1610cdfc83	synthetic+id_swap@0.5 id_swap n=30
+2026-10-28T08:53:14Z	FREEZE	41d4718f2eb1	params.json via run.py --freeze
+2026-10-28T08:53:38Z	READ	41d4718f2eb1	synthetic none n=60
+2026-10-28T08:53:46Z	READ	41d4718f2eb1	synthetic+id_swap_overlap@0.5 id_swap_overlap n=60
+2026-10-28T08:53:55Z	READ	41d4718f2eb1	synthetic+pos_noise@0.015 pos_noise n=60
+2026-10-28T08:54:19Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T08:54:56Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T08:55:05Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T08:55:53Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T08:56:02Z	READ	41d4718f2eb1	synthetic none n=30
+2026-10-28T08:56:03Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=30
+2026-10-28T08:56:05Z	READ	41d4718f2eb1	synthetic none n=10
+2026-10-28T08:56:06Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=10
+2026-10-28T08:56:07Z	READ	41d4718f2eb1	synthetic none n=10
+2026-10-28T08:56:07Z	READ	41d4718f2eb1	synthetic+id_swap@1.0 id_swap n=10
+2026-10-28T08:56:08Z	READ	41d4718f2eb1	synthetic none n=60
+2026-10-28T08:56:16Z	READ	41d4718f2eb1	synthetic+id_swap_overlap@0.5 id_swap_overlap n=60
+2026-10-28T08:56:25Z	READ	41d4718f2eb1	synthetic+pos_noise@0.015 pos_noise n=60
+2026-10-28T09:26:02Z	FREEZE	4e44acb946f6	params.json via run.py --freeze
+2026-10-28T09:27:02Z	READ	4e44acb946f6	synthetic none n=60
+2026-10-28T09:27:10Z	READ	4e44acb946f6	synthetic+id_swap_overlap@0.5 id_swap_overlap n=60
+2026-10-28T09:27:18Z	READ	4e44acb946f6	synthetic+pos_noise@0.015 pos_noise n=60
+2026-10-28T09:27:41Z	READ	4e44acb946f6	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T09:53:07Z	READ	4e44acb946f6	synthetic+id_swap@1.0 id_swap n=1
+2026-10-28T11:41:21Z	FREEZE	9503a8d31c79	params.json via run.py --freeze
+2026-10-28T11:43:54Z	FREEZE	f59aaea5e5b2	params.json via run.py --freeze
+2026-10-28T12:56:51Z	FREEZE	0bd36c532ca4	params.json via run.py --freeze
+2026-10-28T13:00:42Z	FREEZE	b0a2dd3cb30b	params.json via run.py --freeze
+2026-10-28T13:06:04Z	READ	b0a2dd3cb30b	synthetic none n=20
+2026-10-28T13:06:05Z	READ	b0a2dd3cb30b	synthetic+id_swap_overlap@0.5 id_swap_overlap n=20
+2026-10-28T13:06:05Z	READ	b0a2dd3cb30b	synthetic+pos_noise@0.015 pos_noise n=20
+2026-10-28T13:06:07Z	READ	b0a2dd3cb30b	synthetic none n=20
+2026-10-28T13:06:07Z	READ	b0a2dd3cb30b	synthetic+id_swap_overlap@0.5 id_swap_overlap n=20
+2026-10-28T13:06:08Z	READ	b0a2dd3cb30b	synthetic+pos_noise@0.015 pos_noise n=20
+2026-10-28T13:30:33Z	FREEZE	65d1345cf1be	params.json via run.py --freeze
+2026-10-28T14:30:18Z	FREEZE	40d899eba31d	params.json via run.py --freeze
+2026-10-28T14:41:32Z	FREEZE	2941773a1dd4	params.json via run.py --freeze
+2026-10-28T18:05:46Z	FREEZE	354e33c10d24	params.json via run.py --freeze
+2026-10-28T18:31:11Z	FREEZE	b30ff78fe225	params.json via run.py --freeze
+2026-10-28T18:32:59Z	FREEZE	b30ff78fe225	params.json via run.py --freeze
+2026-10-28T18:51:42Z	FREEZE	3004630543ee	params.json via run.py --freeze
+2026-10-28T18:52:36Z	FREEZE	84d49928248d	params.json via run.py --freeze
+2026-10-28T18:57:48Z	FREEZE	25533d5e7b7f	params.json via run.py --freeze
+2026-10-28T19:35:04Z	FREEZE	4565b592715c	params.json via run.py --freeze
+2026-10-29T08:27:18Z	FREEZE	4565b592715c	params.json via run.py --freeze; prompts ab198bbca95d
+2026-10-29T08:41:07Z	FREEZE	ef8a9cb0eaa3	params.json via run.py --freeze; prompts ab198bbca95d
+2026-10-29T08:42:52Z	FREEZE	0856382779c8	params.json via run.py --freeze; prompts ab198bbca95d
+2026-10-29T08:50:32Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts ab198bbca95d
+2026-10-29T08:51:54Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts ba6ba13b8dbd
+2026-10-29T10:37:29Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts 8d8317413c24
+2026-10-29T10:39:42Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts 53ba1d190629
+2026-10-29T10:53:06Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts a13ec9fcb5e5
+2026-10-29T10:53:34Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts 2f2213558b45
+2026-10-29T11:08:07Z	FREEZE	49a8577dc73f	params.json via run.py --freeze; prompts 0c77893f87f4
+2026-10-29T13:57:15Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 0c77893f87f4
+2026-10-29T13:58:23Z	READ	a810942859b9	G perceived test, claim 3 (claim3_g.py), {"soft/min_3d": "soft/min_3d/0.02", "soft/min_q": "soft/min_q/0.05", "kb/min_3d": "kb/min_3d/0.02", "kb/min_q": "kb/min_q/0.05"}
+2026-10-29T14:00:11Z	READ	a810942859b9	G perceived test, perceived_qa.py arms R,K r6 min_q:0.05
+2026-10-29T14:15:07Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 0c77893f87f4
+2026-10-29T14:17:24Z	READ	a810942859b9	G perceived test, claim 3 (claim3_g.py) CORRECTION: spec AURC, same choice, {"soft/min_3d": "soft/min_3d/0.02", "soft/min_q": "soft/min_q/0.05", "kb/min_3d": "kb/min_3d/0.02", "kb/min_q": "kb/min_q/0.05"}
+2026-10-29T14:18:18Z	READ	a810942859b9	G perceived test, claim 3 attribution ablations (post-hoc), claim3_g.py
+2026-10-29T16:23:19Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts c8d7e42cdcaa
+2026-10-29T17:01:50Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 0efc37182a16
+2026-10-29T17:02:23Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts c4b915da48c6
+2026-10-29T17:31:02Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts a77dcc72ad41
+2026-10-29T18:51:31Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts bd847974fa4c
+2026-10-29T20:36:27Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 05918c9eb8a7
+2026-10-29T21:55:36Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts f9dafdf84d96
+2026-10-30T01:56:18Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 04ea2269866f
+2026-10-30T02:06:43Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 88111cd4ccc1
+2026-10-30T02:56:22Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 7aade10cec0b
+2026-10-30T07:02:03Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 82d83ed1f52d
+2026-10-30T07:48:29Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 7148880935b2
+2026-10-30T08:11:12Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 4750fdef3d00
+2026-10-30T08:36:16Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts d61f95f6d595
+2026-10-30T08:38:12Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 946e17f79534
+2026-10-30T09:52:25Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 257b7978ca93
+2026-10-30T09:52:43Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 4064b5e9c877
+2026-10-30T09:53:04Z	FREEZE	a810942859b9	params.json via run.py --freeze; prompts 08c6cb1474ce
+2026-10-30T10:11:03Z	FREEZE	b4caad02074a	params.json via run.py --freeze; prompts 9eefe9411062
+2026-10-30T10:12:05Z	FREEZE	b4caad02074a	params.json via run.py --freeze; prompts 9eefe9411062
+2026-10-30T10:26:52Z	FREEZE	b4caad02074a	params.json via run.py --freeze; prompts ee3beb21a92e
+2026-10-30T10:27:40Z	FREEZE	b4caad02074a	params.json via run.py --freeze; prompts a16ca1181978
+2026-10-30T10:28:47Z	FREEZE	b4caad02074a	params.json via run.py --freeze; prompts 643e351eb3f1
+2026-10-30T11:05:21Z	FREEZE	fe4e94112a74	params.json via run.py --freeze; prompts 4612ab9e1390
+2026-10-31T00:53:55Z	READ	fe4e94112a74	G perceived test, paper_compare.py post-hoc repair ladder; no tuning
+2026-10-31T00:55:25Z	READ	fe4e94112a74	G perceived test, paper_compare.py post-hoc repair ladder; no tuning
+2026-10-31T01:46:10Z	READ	fe4e94112a74	G perceived test, paper_error_analysis.py post-hoc diagnosis; no tuning
+2026-10-31T01:49:22Z	READ	fe4e94112a74	G perceived test, paper_error_analysis.py post-hoc diagnosis; no tuning
+2026-10-31T01:51:53Z	READ	fe4e94112a74	G perceived test, paper_error_analysis.py post-hoc diagnosis; no tuning
+2026-10-31T01:54:10Z	READ	fe4e94112a74	G perceived test, paper_error_analysis.py post-hoc diagnosis; no tuning
+2026-10-31T04:38:47Z	FREEZE	ec0b1fe2ff7f7027	RoboMME common harness v1 manifest at 5c89d28; val gates before heldout
+2026-10-31T05:52:46Z	FREEZE	507cbdd26bf429e7	RoboMME common v1 OpenRouter Luna transport amendment at ac667fd; val gates before heldout
+2026-10-31T09:58:31Z	RESULT	507cbdd26bf429e7	RoboMME clean val smoke 15/16 scored; NO-GO degradation/heldout; ButtonUnmaskSwap soft unscored incomplete
+2026-10-31T10:13:36Z	FREEZE	06f1636d5e387243	RoboMME common v2 process-watchdog manifest at 1e5833a; smoke before validation; degradation/heldout blocked
+2026-10-31T10:14:24Z	RETIRED	06f1636d5e387243	Pre-run audit: reset 180s was below VideoRepick v1 reset proxy 205.5s; zero v2 cells run
+2026-10-31T10:14:24Z	FREEZE	a839ccc592f8aa55	RoboMME common v2.1 watchdog manifest at 0b0a9b1; reset 360s; smoke before validation; degradation/heldout blocked
+2026-10-31T10:23:06Z	RESULT	a839ccc592f8aa55	R2 watchdog selftest PASS; simulator preflight 4/4 audit PASS; API smoke not started because authorized credential absent; NO-GO validation/degradation/heldout
+2026-10-31T14:10:29Z	BLOCKED	a839ccc592f8aa55	OpenRouter public registry lists openai/gpt-6-luna, but no newly authorized credential exists in secure environment sources; 0 requests, $0 cost, no smoke run ID, NO-GO validation/degradation/heldout
+2026-10-31T15:00:09Z	RESULT	a839ccc592f8aa55	Smoke smoke_20261031T142402Z audit PASS 16/16; validation_20261031T145940Z stopped before API at first cell because parent gate-file was not forwarded to worker; infrastructure_error preserved, no rerun, minimal propagation fix required
+2026-10-31T21:42:00Z	RESULT	a839ccc592f8aa55	Validation validation_20261031T150046Z audit PASS 144/144: MEMI 24, FullHist 17, ArbiterKB 15, soft 9 successes; 5 scored timeouts; NO-GO heldout/degradation; no test READ
+2026-11-01T21:18:56Z	FREEZE	75ee3199ac0853fe	memory-or-policy G1 pilot manifest at 301b63d; val only; 225 cells; $2 stop; test not read
+2026-11-02T15:28:54Z	FREEZE	67df681ec8d4ee4d	memory-or-policy confirmation; test 0-49 x 5 tasks x 9 arms; 2250 cells; USD 6 stop; RunPod dev pod, 6 shards
+2026-11-02T17:05:49Z	READ	67df681ec8d4ee4d	RoboMME common harness confirmation
+2026-12-09T03:05:25Z	FREEZE	7b035dc5f3927fef	e2-test-replication-v1 at research/e2-test-confirm; test 0-49 x 5 tasks x 4 arms (bsg2_m, opus_code_m, mm_m, kb_m); 1000 cells; USD 1.9 stop; RunPod 4090 pod; frozen-design replication on already-read episodes
+2026-12-12T12:53:33Z	FREEZE	d6242b4ff7b19c5a	recipe-exact-v1 at claude/opus-recipe-43d771; test 0-49 x 5 tasks x 1 arm (mem3dxrci_m: step tables Opus wrote from the task descriptions only, run directly, no model call); 250 cells; exact state; episodes already read by earlier arms
+2026-12-12T12:53:33Z	FREEZE	ba4706104d7faba4	recipe-hodor-v1 at claude/opus-recipe-43d771; test 0-9 x 5 tasks x 1 arm (mem3dxrci_m, same tables); 50 cells; HODOR perception vocab v2, slot ids; no model call
+2026-12-12T13:51:02Z	READ	d6242b4ff7b19c5a	RoboMME common harness confirmation
+2026-12-12T14:18:00Z	RETIRED	ba4706104d7faba4	recipe-hodor-v1 with arm mem3dxrci_m: replaced before any cell ran by 6e0f0ec3e81254f3 (arm mem3dxrcig_m); zero cells run
+2026-12-12T14:18:00Z	FREEZE	6e0f0ec3e81254f3	recipe-hodor-v1 at claude/opus-recipe-43d771 (13dc902 merged); test 0-9 x 5 tasks x 1 arm mem3dxrcig_m (the same Opus tables programs/rci; VideoRepick anchor followed by geometry, track_stale logged); 50 cells; HODOR perception vocab v2, slot ids; no model call
+2026-12-12T14:22:55Z	READ	6e0f0ec3e81254f3	RoboMME common harness confirmation
+2026-12-12T16:00:47Z	FREEZE	bec9a713859780c5	recipe-hodor-rest-v1 at claude/opus-recipe-43d771: test 10-49 x 5 tasks x 1 arm mem3dxrcig_m (same arm, tables and memory code as 6e0f0ec3e81254f3, whose test 0-9 are kept); 200 cells; HODOR perception vocab v2, slot ids; no model call
+2026-12-12T16:01:39Z	READ	bec9a713859780c5	RoboMME common harness confirmation
+2026-12-13T14:38:00Z	FREEZE	4fa1511423d4bd61	pi05-test200-v1 at research/pi05-freeze200 (code of ea8eb22, the round-6 run): test 0-49 x 4 tasks (SwingXtimes, VideoRepick, VideoUnmaskSwap, RouteStick) x 1 arm mem3dxrcigu_m, pi0.5 executor, HODOR perception vocab v2, official inputs; 200 cells per policy seed, seeds 7, 11, 23 on this one freeze; gate: round 6 passed (14/15, RouteStick 4/5); StopCube evaluated apart

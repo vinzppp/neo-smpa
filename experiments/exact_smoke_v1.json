@@ -1,0 +1,39 @@
+{
+ "schema_version": 4,
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "claude/exact-vs-memi-d879df",
+ "preregistration": "ai/plans/exact_vs_memi.md",
+ "direct_fallback": "none",
+ "require_dump": true,
+ "name": "exact-smoke-v1",
+ "arms": [
+  "mem3dxd1_m",
+  "mem3dxprimcn_m"
+ ],
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [
+    60
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "free preflight: both arms, five tasks, train episode 60 (10 episodes); checks in ai/plans/exact_vs_memi.md section 8"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "free preflight for exact_newmethod_dev_v1: d1 and the new method executed directly on train episode 60 of the five tasks (10 episodes), simulator rows, no model call",
+  "api_cost_stop_usd": 0.2
+ },
+ "run_note": "backend api only because the direct arms run in the api harness: with direct_fallback none no model is called, but the harness still requires OPENAI_API_KEY (use a dummy value) and OPENAI_API_URL; set MEMMOD_DUMP=<dir outside the repository>"
+}

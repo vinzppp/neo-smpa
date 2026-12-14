@@ -1,0 +1,596 @@
+===== RouteStick
+
+--- train ep0: task_failure (fail), 2 decisions
+  goal: watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path
+  mem.exec_start() = 101; mem.now() = 150; frames: demo 101, exec 50
+  mem.inventory():
+    {"id": "cube_0", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_1", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_2", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_3", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "highlighted_target_0", "cls": "highlighted target", "color": null, "demo_frames": 54, "exec_frames": 46, "first_t": 0, "last_t": 146, "last_phase": "exec", "visible": false, "moved_m": 0.28, "jumps": 2, "low_q": 0}
+    {"id": "highlighted_target_1", "cls": "highlighted target", "color": null, "demo_frames": 52, "exec_frames": 7, "first_t": 43, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_0", "cls": "target", "color": null, "demo_frames": 101, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_1", "cls": "target", "color": null, "demo_frames": 101, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_2", "cls": "target", "color": null, "demo_frames": 94, "exec_frames": 50, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_3", "cls": "target", "color": null, "demo_frames": 49, "exec_frames": 43, "first_t": 0, "last_t": 143, "last_phase": "exec", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "waypoint_0", "cls": "waypoint", "color": null, "demo_frames": 100, "exec_frames": 46, "first_t": 0, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.288, "jumps": 0, "low_q": 0}
+    {"id": "target_4", "cls": "target", "color": null, "demo_frames": 54, "exec_frames": 4, "first_t": 46, "last_t": 150, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 15, demo.disappear: 6, exec.appear: 12, exec.disappear: 2
+  events other than appear / hand_pause (first 50 of 8):
+    t=43 demo disappear obj=target_3 {'last_xyz': [-0.055, 0.163, 0.01]}
+    t=46 demo disappear obj=highlighted_target_0 {'last_xyz': [-0.014, 0.297, -0.0]}
+    t=93 demo disappear obj=target_2 {'last_xyz': [-0.096, 0.029, 0.01]}
+    t=95 demo disappear obj=highlighted_target_1 {'last_xyz': [-0.055, 0.163, -0.0]}
+    t=100 demo disappear obj=target_4 {'last_xyz': [-0.014, 0.297, 0.01]}
+    t=100 demo disappear obj=waypoint_0 {'last_xyz': [-0.073, 0.031, 0.01]}
+    t=144 exec disappear obj=target_3 {'last_xyz': [-0.055, 0.163, 0.01]}
+    t=147 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.014, 0.297, -0.0]}
+  mem.lifts(): none
+  mem.issues(): obj_jump:highlighted_target_0 x2 (t=93..100); jump x1 (t=100..100); no_time x1 (t=150..150)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.016  0.296  0.070    3.679  
+    8 demo   0.026  0.263  0.070    3.549  
+   16 demo   0.056  0.228  0.070    3.447  
+   24 demo   0.060  0.200  0.070    3.417  
+   32 demo   0.039  0.180  0.070    3.457  
+   40 demo  -0.008  0.167  0.070    3.554  
+   48 demo  -0.053  0.164  0.070    3.642  
+   56 demo  -0.023  0.140  0.070    3.550  
+   64 demo   0.011  0.101  0.070    3.428  
+   72 demo   0.021  0.071  0.070    3.365  
+   80 demo   0.006  0.049  0.070    3.362  
+   88 demo  -0.035  0.035  0.070    3.409  
+   93 demo  -0.073  0.031  0.070    3.458  obj_jump:highlighted_target_0
+   96 demo  -0.091  0.030  0.070    3.480  
+  100 demo  -0.016  0.296  0.070    3.680  jump obj_jump:highlighted_target_0
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+  101 exec  -0.016  0.296  0.070    3.679  phase_start
+  109 exec   0.026  0.263  0.070    3.549  
+  117 exec   0.056  0.228  0.070    3.447  
+  125 exec   0.060  0.200  0.070    3.417  
+  133 exec   0.039  0.180  0.070    3.457  
+  141 exec  -0.008  0.167  0.070    3.554  
+  149 exec  -0.053  0.164  0.070    3.642  
+  mem.commands():
+    #0 b (move to the nearest right target by circling around the stick clockwise) point=None obj=None -> executed, 50 frames
+    #1 a (move to the nearest left target by circling around the stick clockwise) point=None obj=None -> executed, 0 frames
+  the controller's observation text at its second decision (start):
+    t=112 gripper at [102, 205] height 0.070 fingers 4379% open cube at [63, 84], [72, 117], [78, 153], [92, 189] highlighted target at [99, 205] target at [70, 73], [76, 102], [83, 134], [91, 168] waypoint at [111, 196] t=128 gripper at [105, 189] height 0.070 fingers 4281% open cube at [63, 84], [72, 117], [78, 153], [96, 187] highlighted target at [99, 205] target at [70, 73], [76, 102], [83, 134], [91, 168] waypoint at [114, 180] t=144 gripper at [85, 176] height 0.070 fingers 4503% open cube at [63, 84], [72, 117], [80, 152], [86, 192] highlighted target at [91, 168], [99, 205] target at [70, 73], [76, 102], [83, 134] waypoint at [95, 170] t=150 gripper at [80, 174] height 0.070 fingers 455 ...
+
+--- train ep1: task_failure (fail), 1 decisions
+  goal: watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path
+  mem.exec_start() = None; mem.now() = 100; frames: demo 101, exec 0
+  mem.inventory():
+    {"id": "cube_0", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_1", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_2", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_3", "cls": "cube", "color": null, "demo_frames": 101, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "highlighted_target_0", "cls": "highlighted target", "color": null, "demo_frames": 53, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.28, "jumps": 2, "low_q": 0}
+    {"id": "highlighted_target_1", "cls": "highlighted target", "color": null, "demo_frames": 52, "exec_frames": 0, "first_t": 43, "last_t": 94, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_0", "cls": "target", "color": null, "demo_frames": 101, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_1", "cls": "target", "color": null, "demo_frames": 101, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_2", "cls": "target", "color": null, "demo_frames": 94, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_3", "cls": "target", "color": null, "demo_frames": 49, "exec_frames": 0, "first_t": 0, "last_t": 100, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "waypoint_0", "cls": "waypoint", "color": null, "demo_frames": 100, "exec_frames": 0, "first_t": 0, "last_t": 99, "last_phase": "demo", "visible": false, "moved_m": 0.273, "jumps": 0, "low_q": 0}
+    {"id": "target_4", "cls": "target", "color": null, "demo_frames": 55, "exec_frames": 0, "first_t": 45, "last_t": 99, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 15, demo.disappear: 6, demo.hand_pause: 1
+  events other than appear / hand_pause (first 50 of 6):
+    t=43 demo disappear obj=target_3 {'last_xyz': [-0.111, 0.132, 0.01]}
+    t=45 demo disappear obj=highlighted_target_0 {'last_xyz': [-0.122, 0.271, -0.0]}
+    t=93 demo disappear obj=target_2 {'last_xyz': [-0.1, -0.008, 0.01]}
+    t=95 demo disappear obj=highlighted_target_1 {'last_xyz': [-0.111, 0.132, -0.0]}
+    t=100 demo disappear obj=target_4 {'last_xyz': [-0.122, 0.271, 0.01]}
+    t=100 demo disappear obj=waypoint_0 {'last_xyz': [-0.129, 0.001, 0.01]}
+  mem.lifts(): none
+  mem.issues(): obj_jump:highlighted_target_0 x2 (t=93..100); no_time x1 (t=100..100); jump x1 (t=100..100)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.123  0.270  0.070    3.924  
+    8 demo  -0.171  0.246  0.070    3.987  
+   16 demo  -0.207  0.217  0.070    4.003  
+   24 demo  -0.216  0.191  0.070    3.967  
+   32 demo  -0.199  0.167  0.070    3.895  
+   40 demo  -0.155  0.146  0.070    3.790  
+   48 demo  -0.112  0.131  0.070    3.698  
+   56 demo  -0.146  0.114  0.070    3.718  
+   64 demo  -0.188  0.085  0.070    3.709  
+   72 demo  -0.204  0.058  0.070    3.663  
+   80 demo  -0.194  0.034  0.070    3.595  
+   88 demo  -0.157  0.011  0.070    3.506  
+   93 demo  -0.121 -0.001  0.070    3.437  obj_jump:highlighted_target_0
+   96 demo  -0.104 -0.007  0.070    3.406  
+  100 demo  -0.124  0.271  0.070    3.924  jump obj_jump:highlighted_target_0
+  mem.commands():
+    #0 b (move to the nearest right target by circling around the stick clockwise) point=None obj=None -> executed, 0 frames
+  the controller's observation text at its first decision (start):
+    DEMONSTRATION STEPS t=0 gripper at [67, 199] height 0.070 fingers 4905% open cube at [70, 179], [72, 143], [74, 106], [76, 69] highlighted target at [79, 192] target at [81, 159], [83, 125], [85, 91], [87, 56] waypoint at [76, 188] t=16 gripper at [53, 181] height 0.070 fingers 5004% open cube at [70, 179], [72, 143], [74, 106], [76, 69] highlighted target at [79, 192] target at [81, 159], [83, 125], [85, 91], [87, 56] waypoint at [74, 187] t=32 gripper at [54, 169] height 0.070 fingers 4869% open cube at [70, 179], [72, 143], [74, 106], [76, 69] highlighted target at [79, 192] target at [81, 159], [83, 125], [85, 91], [87, 56] waypoint at [66, 164] t=48 gripper at [69, 163] height 0.070 fin ...
+
+===== SwingXtimes
+
+--- train ep0: task_failure (fail), 7 decisions
+  goal: pick up the red cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion two times, finally press the button to stop
+  mem.exec_start() = 1; mem.now() = 288; frames: demo 1, exec 288
+  mem.inventory():
+    {"id": "button_0", "cls": "button", "color": null, "demo_frames": 1, "exec_frames": 288, "first_t": 0, "last_t": 288, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_red", "cls": "cube", "color": "red", "demo_frames": 1, "exec_frames": 288, "first_t": 0, "last_t": 288, "last_phase": "exec", "visible": true, "moved_m": 0.448, "jumps": 0, "low_q": 0}
+    {"id": "target_0", "cls": "target", "color": null, "demo_frames": 1, "exec_frames": 212, "first_t": 0, "last_t": 288, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_1", "cls": "target", "color": null, "demo_frames": 1, "exec_frames": 236, "first_t": 0, "last_t": 272, "last_phase": "exec", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "highlighted_target_0", "cls": "highlighted target", "color": null, "demo_frames": 0, "exec_frames": 128, "first_t": 147, "last_t": 288, "last_phase": "exec", "visible": true, "moved_m": 0.43, "jumps": 3, "low_q": 0}
+  mem.events() counts: demo.appear: 4, exec.appear: 11, exec.disappear: 7, exec.grip_close: 1, exec.hand_pause: 7, exec.hold_above: 4, exec.pick_up: 1
+  events other than appear / hand_pause (first 50 of 13):
+    t=95 exec grip_close obj=None {'ee': [-0.205, -0.063, 0.018], 'width': 0.041}
+    t=97 exec pick_up obj=cube_red {'ee': [-0.205, -0.063, 0.018], 'width': 0.037}
+    t=147 exec disappear obj=target_0 {'last_xyz': [-0.136, -0.207, 0.005]}
+    t=156 exec hold_above obj=None {'ee': [-0.143, -0.208, 0.097], 'side': 'right'}
+    t=185 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.136, -0.207, -0.005]}
+    t=189 exec disappear obj=target_1 {'last_xyz': [-0.087, 0.221, 0.005]}
+    t=197 exec hold_above obj=None {'ee': [-0.104, 0.223, 0.1], 'side': 'left'}
+    t=225 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.087, 0.221, -0.005]}
+    t=230 exec disappear obj=target_0 {'last_xyz': [-0.136, -0.207, 0.005]}
+    t=239 exec hold_above obj=None {'ee': [-0.152, -0.204, 0.1], 'side': 'right'}
+    t=268 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.136, -0.207, -0.005]}
+    t=273 exec disappear obj=target_1 {'last_xyz': [-0.087, 0.221, 0.005]}
+    t=282 exec hold_above obj=None {'ee': [-0.103, 0.224, 0.1], 'side': 'left'}
+  mem.lifts(): cube_red t=112..288 dz=0.129
+  mem.issues(): obj_jump:highlighted_target_0 x3 (t=189..273); no_time x1 (t=288..288)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    1 exec  -0.060 -0.000  0.521    0.080  phase_start
+    9 exec  -0.061 -0.000  0.521    0.080  
+   17 exec  -0.067 -0.005  0.503    0.080  
+  
+  ...
+100    0.037  
+  201 exec  -0.105  0.215  0.100    0.037  
+  209 exec  -0.113  0.138  0.100    0.037  
+  217 exec  -0.127  0.001  0.100    0.037  
+  225 exec  -0.143 -0.129  0.100    0.037  
+  230 exec  -0.149 -0.179  0.100    0.037  obj_jump:highlighted_target_0
+  233 exec  -0.151 -0.196  0.100    0.037  
+  241 exec  -0.152 -0.202  0.100    0.037  
+  249 exec  -0.146 -0.155  0.100    0.037  
+  257 exec  -0.132 -0.043  0.100    0.037  
+  265 exec  -0.116  0.101  0.100    0.037  
+  273 exec  -0.106  0.199  0.100    0.037  obj_jump:highlighted_target_0
+  281 exec  -0.104  0.224  0.100    0.037  
+  mem.commands():
+    #0 a (pick up the cube) point=[64.0, 113.0] obj=cube_red -> executed, 127 frames
+    #1 b (move to the top of the target) point=[77.0, 79.0] obj=target_0 -> executed, 26 frames
+    #2 b (move to the top of the target) point=[86.0, 181.0] obj=target_1 -> executed, 42 frames
+    #3 b (move to the top of the target) point=[77.0, 79.0] obj=target_0 -> executed, 42 frames
+    #4 b (move to the top of the target) point=[86.0, 181.0] obj=target_1 -> executed, 42 frames
+    #5 b (move to the top of the target) point=[86.0, 181.0] obj=highlighted_target_0 -> executed, 9 frames
+    #6 b (move to the top of the target) point=[77.0, 79.0] obj=target_0 -> executed, 0 frames
+  the controller's observation text at its second decision (start):
+    t=16 gripper raised out of the frame fingers 100% open button at [67, 150] red cube at [64, 113] target at [77, 79], [86, 181] t=32 gripper raised out of the frame fingers 100% open button at [67, 150] red cube at [64, 113] target at [77, 79], [86, 181] t=48 gripper at [23, 110] height 0.177 fingers 100% open button at [67, 150] red cube at [64, 113] target at [77, 79], [86, 181] t=64 gripper at [29, 111] height 0.154 fingers 100% open button at [67, 150] red cube at [64, 113] target at [77, 79], [86, 181] t=80 gripper at [55, 113] height 0.061 fingers 100% open button at [67, 150] red cube at [64, 113] target at [77, 79], [86, 181] t=96 gripper at [65, 114] height 0.018 fingers 46% open but ...
+
+--- train ep1: success (environment_success), 9 decisions
+  goal: pick up the green cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+  mem.exec_start() = 1; mem.now() = 440; frames: demo 1, exec 440
+  mem.inventory():
+    {"id": "button_0", "cls": "button", "color": null, "demo_frames": 1, "exec_frames": 437, "first_t": 0, "last_t": 440, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_green", "cls": "cube", "color": "green", "demo_frames": 1, "exec_frames": 440, "first_t": 0, "last_t": 440, "last_phase": "exec", "visible": true, "moved_m": 0.551, "jumps": 0, "low_q": 0}
+    {"id": "target_0", "cls": "target", "color": null, "demo_frames": 1, "exec_frames": 322, "first_t": 0, "last_t": 440, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "target_1", "cls": "target", "color": null, "demo_frames": 1, "exec_frames": 319, "first_t": 0, "last_t": 396, "last_phase": "exec", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "highlighted_target_0", "cls": "highlighted target", "color": null, "demo_frames": 0, "exec_frames": 234, "first_t": 166, "last_t": 440, "last_phase": "exec", "visible": true, "moved_m": 0.487, "jumps": 5, "low_q": 0}
+  mem.events() counts: demo.appear: 4, exec.appear: 17, exec.disappear: 13, exec.grip_close: 1, exec.grip_open: 1, exec.hand_pause: 10, exec.hold_above: 7, exec.pick_up: 1, exec.release: 1
+  events other than appear / hand_pause (first 50 of 24):
+    t=90 exec grip_close obj=None {'ee': [0.105, 0.217, 0.018], 'width': 0.041}
+    t=92 exec pick_up obj=cube_green {'ee': [0.105, 0.217, 0.018], 'width': 0.037}
+    t=125 exec hold_above obj=None {'ee': [0.103, 0.215, 0.15], 'side': 'left'}
+    t=141 exec disappear obj=target_1 {'last_xyz': [-0.112, 0.235, 0.005]}
+    t=153 exec disappear obj=button_0 {'last_xyz': [-0.177, -0.094, 0.015]}
+    t=166 exec disappear obj=target_0 {'last_xyz': [-0.116, -0.252, 0.005]}
+    t=175 exec hold_above obj=None {'ee': [-0.133, -0.245, 0.1], 'side': 'right'}
+    t=203 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.116, -0.252, -0.005]}
+    t=212 exec disappear obj=target_1 {'last_xyz': [-0.112, 0.235, 0.005]}
+    t=220 exec hold_above obj=None {'ee': [-0.131, 0.231, 0.1], 'side': 'left'}
+    t=246 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.112, 0.235, -0.005]}
+    t=254 exec disappear obj=target_0 {'last_xyz': [-0.116, -0.252, 0.005]}
+    t=264 exec hold_above obj=None {'ee': [-0.134, -0.254, 0.1], 'side': 'right'}
+    t=295 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.116, -0.252, -0.005]}
+    t=303 exec disappear obj=target_1 {'last_xyz': [-0.112, 0.235, 0.005]}
+    t=312 exec hold_above obj=None {'ee': [-0.13, 0.236, 0.1], 'side': 'left'}
+    t=341 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.112, 0.235, -0.005]}
+    t=349 exec disappear obj=target_0 {'last_xyz': [-0.116, -0.252, 0.005]}
+    t=359 exec hold_above obj=None {'ee': [-0.134, -0.254, 0.1], 'side': 'right'}
+    t=389 exec disappear obj=highlighted_target_0 {'last_xyz': [-0.116, -0.252, -0.005]}
+    t=397 exec disappear obj=target_1 {'last_xyz': [-0.112, 0.235, 0.005]}
+    t=406 exec hold_above obj=None {'ee': [-0.13, 0.236, 0.1], 'side': 'left'}
+    t=421 exec grip_open obj=None {'ee': [-0.132, 0.236, 0.072], 'width': 0.076}
+    t=421 exec release obj=cube_green {'ee': [-0.132, 0.236, 0.072], 'how': 'set_down'}
+  mem.lifts(): cube_green t=105..417 dz=0.140
+  mem.issues(): obj_jump:highlighted_target_0 x5 (t=212..397); no_time x1 (t=440..440)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    1 exec  -0.060 -0.000  0.521    0.080  phase_start
+    9 exec  -0.060  0.000  0.521    0.080  
+   17 exec  -0.055  0.018  0.495    0.080  
+  
+  ...
+100    0.037  obj_jump:highlighted_target_0
+  353 exec  -0.135 -0.249  0.100    0.037  
+  361 exec  -0.135 -0.253  0.100    0.037  
+  369 exec  -0.134 -0.208  0.100    0.037  
+  377 exec  -0.132 -0.095  0.100    0.037  
+  385 exec  -0.130  0.053  0.100    0.037  
+  393 exec  -0.130  0.176  0.100    0.037  
+  397 exec  -0.130  0.214  0.100    0.037  obj_jump:highlighted_target_0
+  401 exec  -0.131  0.235  0.100    0.037  
+  409 exec  -0.130  0.236  0.097    0.037  
+  417 exec  -0.132  0.236  0.071    0.054  
+  425 exec  -0.132  0.236  0.073    0.080  
+  433 exec  -0.133  0.235  0.110    0.080  
+  mem.commands():
+    #0 a (pick up the cube) point=[127.0, 192.0] obj=cube_green -> executed, 121 frames
+    #1 b (move to the top of the target) point=[81.0, 67.0] obj=target_0 -> executed, 52 frames
+    #2 b (move to the top of the target) point=[82.0, 183.0] obj=target_1 -> executed, 43 frames
+    #3 b (move to the top of the target) point=[81.0, 67.0] obj=target_0 -> executed, 48 frames
+    #4 b (move to the top of the target) point=[82.0, 183.0] obj=target_1 -> executed, 47 frames
+    #5 b (move to the top of the target) point=[81.0, 67.0] obj=target_0 -> executed, 47 frames
+    #6 b (move to the top of the target) point=[82.0, 183.0] obj=target_1 -> executed, 47 frames
+    #7 c (put the cube on the table) point=None obj=None -> executed, 35 frames
+    #8 d (press the button) point=None obj=None -> executed, 0 frames
+  the controller's observation text at its second decision (start):
+    t=16 gripper raised out of the frame fingers 100% open button at [67, 105] green cube at [127, 192] target at [81, 67], [82, 183] t=32 gripper raised out of the frame fingers 100% open button at [67, 105] green cube at [127, 192] target at [81, 67], [82, 183] t=48 gripper at [87, 218] height 0.173 fingers 100% open button at [67, 105] green cube at [127, 192] target at [81, 67], [82, 183] t=64 gripper at [101, 218] height 0.145 fingers 100% open button at [67, 105] green cube at [127, 192] target at [81, 67], [82, 183] t=80 gripper at [124, 195] height 0.034 fingers 100% open button at [67, 105] green cube at [129, 191] target at [79, 179], [81, 67] t=96 gripper at [127, 193] height 0.018 fi ...
+
+===== VideoUnmaskSwap
+
+--- train ep0: success (environment_success), 1 decisions
+  goal: watch the video carefully, then pick up the container hiding the green cube
+  mem.exec_start() = None; mem.now() = 168; frames: demo 169, exec 0
+  mem.inventory():
+    {"id": "cube_blue", "cls": "cube", "color": "blue", "demo_frames": 32, "exec_frames": 0, "first_t": 0, "last_t": 31, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "bin_0", "cls": "container", "color": null, "demo_frames": 137, "exec_frames": 0, "first_t": 32, "last_t": 168, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "bin_1", "cls": "container", "color": null, "demo_frames": 137, "exec_frames": 0, "first_t": 32, "last_t": 168, "last_phase": "demo", "visible": true, "moved_m": 0.195, "jumps": 0, "low_q": 0}
+    {"id": "bin_2", "cls": "container", "color": null, "demo_frames": 137, "exec_frames": 0, "first_t": 32, "last_t": 168, "last_phase": "demo", "visible": true, "moved_m": 0.195, "jumps": 0, "low_q": 0}
+    {"id": "cube_green", "cls": "cube", "color": "green", "demo_frames": 32, "exec_frames": 0, "first_t": 0, "last_t": 31, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_red", "cls": "cube", "color": "red", "demo_frames": 32, "exec_frames": 0, "first_t": 0, "last_t": 31, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 6, demo.disappear: 3, demo.move_start: 4, demo.move_stop: 4, demo.near_pass: 2
+  events other than appear / hand_pause (first 50 of 13):
+    t=32 demo disappear obj=cube_blue {'last_xyz': [-0.035, -0.181, 0.017]}
+    t=32 demo disappear obj=cube_green {'last_xyz': [0.008, 0.042, 0.017]}
+    t=32 demo disappear obj=cube_red {'last_xyz': [0.027, 0.178, 0.017]}
+    t=71 demo move_start obj=bin_1 {'xyz': [0.032, 0.173, 0.052], 't_at': 69}
+    t=71 demo move_start obj=bin_2 {'xyz': [0.002, 0.046, 0.052], 't_at': 69}
+    t=113 demo move_stop obj=bin_1 {'xyz': [0.008, 0.042, 0.052], 't_at': 113}
+    t=113 demo move_stop obj=bin_2 {'xyz': [0.026, 0.178, 0.052], 't_at': 113}
+    t=113 demo near_pass obj=bin_1 {'closeness': 0.953, 'min_d': 28.601, 'thr': 30.0, 'min_3d': 0.115, 'min_q': 1.0, 't_min': 99, 't_open': 94}
+    t=121 demo move_start obj=bin_1 {'xyz': [0.002, 0.046, 0.052], 't_at': 119}
+    t=121 demo move_start obj=bin_2 {'xyz': [0.032, 0.173, 0.052], 't_at': 119}
+    t=163 demo move_stop obj=bin_1 {'xyz': [0.026, 0.178, 0.052], 't_at': 163}
+    t=163 demo move_stop obj=bin_2 {'xyz': [0.008, 0.042, 0.052], 't_at': 163}
+    t=163 demo near_pass obj=bin_1 {'closeness': 0.953, 'min_d': 28.601, 'thr': 30.0, 'min_3d': 0.115, 'min_q': 1.0, 't_min': 149, 't_open': 144}
+  mem.lifts(): none
+  mem.issues(): no_time x1 (t=168..168)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+    8 demo  -0.060 -0.000  0.521    0.080  
+   16 demo  -0.060 -0.000  0.521    0.080  
+   24 demo  -
+  ...
+060 -0.000  0.521    0.080  
+   72 demo  -0.060 -0.000  0.521    0.080  
+   80 demo  -0.060 -0.000  0.521    0.080  
+   88 demo  -0.060 -0.000  0.521    0.080  
+   96 demo  -0.060 -0.000  0.521    0.080  
+  104 demo  -0.060 -0.000  0.521    0.080  
+  112 demo  -0.060 -0.000  0.521    0.080  
+  120 demo  -0.060 -0.000  0.521    0.080  
+  128 demo  -0.060 -0.000  0.521    0.080  
+  136 demo  -0.060 -0.000  0.521    0.080  
+  144 demo  -0.060 -0.000  0.521    0.080  
+  152 demo  -0.060 -0.000  0.521    0.080  
+  160 demo  -0.060 -0.000  0.521    0.080  
+  168 demo  -0.060 -0.000  0.521    0.080  
+  mem.commands():
+    #0 a (pick up the container) point=[100.0, 139.0] obj=bin_2 -> executed, 0 frames
+  the controller's observation text at its first decision (start):
+    DEMONSTRATION STEPS t=0 gripper raised out of the frame fingers 100% open blue cube at [93, 80] green cube at [103, 138] red cube at [107, 176] t=16 gripper raised out of the frame fingers 100% open blue cube at [93, 80] green cube at [103, 138] red cube at [107, 176] t=32 gripper raised out of the frame fingers 100% open container at [91, 78], [100, 139], [104, 178] t=48 gripper raised out of the frame fingers 100% open container at [91, 78], [100, 139], [104, 178] t=64 gripper raised out of the frame fingers 100% open container at [91, 78], [100, 139], [104, 178] t=80 gripper raised out of the frame fingers 100% open container at [91, 78], [92, 148], [114, 169] t=96 gripper raised out of t ...
+
+--- train ep1: task_failure (fail), 1 decisions
+  goal: watch the video carefully, then pick up the container hiding the blue cube
+  mem.exec_start() = None; mem.now() = 168; frames: demo 169, exec 0
+  mem.inventory():
+    {"id": "cube_blue", "cls": "cube", "color": "blue", "demo_frames": 32, "exec_frames": 0, "first_t": 0, "last_t": 31, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "bin_0", "cls": "container", "color": null, "demo_frames": 137, "exec_frames": 0, "first_t": 32, "last_t": 168, "last_phase": "demo", "visible": true, "moved_m": 0.325, "jumps": 0, "low_q": 0}
+    {"id": "bin_1", "cls": "container", "color": null, "demo_frames": 137, "exec_frames": 0, "first_t": 32, "last_t": 168, "last_phase": "demo", "visible": true, "moved_m": 0.163, "jumps": 0, "low_q": 0}
+    {"id": "bin_2", "cls": "container", "color": null, "demo_frames": 137, "exec_frames": 0, "first_t": 32, "last_t": 168, "last_phase": "demo", "visible": true, "moved_m": 0.174, "jumps": 0, "low_q": 0}
+    {"id": "cube_green", "cls": "cube", "color": "green", "demo_frames": 32, "exec_frames": 0, "first_t": 0, "last_t": 31, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_red", "cls": "cube", "color": "red", "demo_frames": 32, "exec_frames": 0, "first_t": 0, "last_t": 31, "last_phase": "demo", "visible": false, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 6, demo.disappear: 3, demo.move_start: 4, demo.move_stop: 4, demo.near_pass: 1
+  events other than appear / hand_pause (first 50 of 12):
+    t=32 demo disappear obj=cube_blue {'last_xyz': [-0.109, -0.078, 0.017]}
+    t=32 demo disappear obj=cube_green {'last_xyz': [0.163, 0.051, 0.017]}
+    t=32 demo disappear obj=cube_red {'last_xyz': [0.028, -0.039, 0.017]}
+    t=71 demo move_start obj=bin_0 {'xyz': [0.163, 0.044, 0.052], 't_at': 69}
+    t=71 demo move_start obj=bin_2 {'xyz': [0.029, -0.031, 0.052], 't_at': 69}
+    t=114 demo move_stop obj=bin_0 {'xyz': [0.028, -0.038, 0.052], 't_at': 114}
+    t=114 demo move_stop obj=bin_2 {'xyz': [0.163, 0.051, 0.052], 't_at': 114}
+    t=121 demo move_start obj=bin_0 {'xyz': [0.026, -0.045, 0.052], 't_at': 119}
+    t=121 demo move_start obj=bin_1 {'xyz': [-0.106, -0.071, 0.052], 't_at': 119}
+    t=163 demo move_stop obj=bin_0 {'xyz': [-0.108, -0.078, 0.052], 't_at': 163}
+    t=163 demo move_stop obj=bin_1 {'xyz': [0.028, -0.038, 0.052], 't_at': 163}
+    t=163 demo near_pass obj=bin_0 {'closeness': 0.836, 'min_d': 25.08, 'thr': 30.0, 'min_3d': 0.118, 'min_q': 1.0, 't_min': 126, 't_open': 121}
+  mem.lifts(): none
+  mem.issues(): no_time x1 (t=168..168)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+    8 demo  -0.060 -0.000  0.521    0.080  
+   16 demo  -0.060 -0.000  0.521    0.080  
+   24 demo  -
+  ...
+060 -0.000  0.521    0.080  
+   72 demo  -0.060 -0.000  0.521    0.080  
+   80 demo  -0.060 -0.000  0.521    0.080  
+   88 demo  -0.060 -0.000  0.521    0.080  
+   96 demo  -0.060 -0.000  0.521    0.080  
+  104 demo  -0.060 -0.000  0.521    0.080  
+  112 demo  -0.060 -0.000  0.521    0.080  
+  120 demo  -0.060 -0.000  0.521    0.080  
+  128 demo  -0.060 -0.000  0.521    0.080  
+  136 demo  -0.060 -0.000  0.521    0.080  
+  144 demo  -0.060 -0.000  0.521    0.080  
+  152 demo  -0.060 -0.000  0.521    0.080  
+  160 demo  -0.060 -0.000  0.521    0.080  
+  168 demo  -0.060 -0.000  0.521    0.080  
+  mem.commands():
+    #0 a (pick up the container) point=[77.0, 107.0] obj=bin_0 -> executed, 0 frames
+  the controller's observation text at its first decision (start):
+    DEMONSTRATION STEPS t=0 gripper raised out of the frame fingers 100% open blue cube at [80, 108] green cube at [143, 144] red cube at [107, 116] t=16 gripper raised out of the frame fingers 100% open blue cube at [80, 108] green cube at [143, 144] red cube at [107, 116] t=32 gripper raised out of the frame fingers 100% open container at [77, 107], [105, 116], [141, 144] t=48 gripper raised out of the frame fingers 100% open container at [77, 107], [105, 116], [141, 144] t=64 gripper raised out of the frame fingers 100% open container at [77, 107], [105, 116], [141, 144] t=80 gripper raised out of the frame fingers 100% open container at [77, 107], [106, 132], [139, 123] t=96 gripper raised o ...
+
+===== StopCube
+
+--- train ep0: timeout (high_level_action_budget), 50 decisions
+  goal: press the button to stop the cube just as it reaches the target for the fourth time
+  mem.exec_start() = 1; mem.now() = 392; frames: demo 1, exec 392
+  mem.inventory():
+    {"id": "button_0", "cls": "button", "color": null, "demo_frames": 1, "exec_frames": 392, "first_t": 0, "last_t": 392, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_0", "cls": "cube", "color": null, "demo_frames": 1, "exec_frames": 392, "first_t": 0, "last_t": 392, "last_phase": "exec", "visible": true, "moved_m": 0.6, "jumps": 0, "low_q": 0}
+    {"id": "target_0", "cls": "target", "color": null, "demo_frames": 1, "exec_frames": 392, "first_t": 0, "last_t": 392, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 3, exec.appear: 3, exec.grip_close: 1, exec.hand_pause: 1
+  events other than appear / hand_pause (first 50 of 1):
+    t=51 exec grip_close obj=None {'ee': [-0.258, -0.181, 0.153], 'width': 0.041}
+  mem.lifts(): none
+  mem.issues(): failed x45 (t=392..392); no_time x45 (t=392..392)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    1 exec  -0.060 -0.000  0.521    0.080  phase_start
+    9 exec  -0.066 -0.005  0.511    0.080  
+   17 exec  -0.087 -0.025  0.470    0.080  
+  
+  ...
+257 -0.181  0.154    0.000  
+  289 exec  -0.257 -0.181  0.154    0.000  
+  297 exec  -0.257 -0.181  0.154    0.000  
+  305 exec  -0.257 -0.181  0.154    0.000  
+  313 exec  -0.257 -0.181  0.154    0.000  
+  321 exec  -0.257 -0.181  0.154    0.000  
+  329 exec  -0.257 -0.181  0.154    0.000  
+  337 exec  -0.257 -0.181  0.154    0.000  
+  345 exec  -0.257 -0.181  0.154    0.000  
+  353 exec  -0.257 -0.181  0.154    0.000  
+  361 exec  -0.257 -0.181  0.154    0.000  
+  369 exec  -0.257 -0.181  0.154    0.000  
+  377 exec  -0.257 -0.181  0.154    0.000  
+  385 exec  -0.257 -0.181  0.154    0.000  
+  mem.commands():
+    #0 a (move to the top of the button to prepare) point=None obj=None -> executed, 56 frames
+    #1 b (remain static) point=None obj=None -> executed, 48 frames
+    #2 b (remain static) point=None obj=None -> executed, 96 frames
+    #3 b (remain static) point=None obj=None -> executed, 102 frames
+    #4 b (remain static) point=None obj=None -> executed, 90 frames
+    #5 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #6 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #7 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #8 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #9 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #10 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #11 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #12 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #13 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #14 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #15 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #16 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #17 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #18 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #19 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #20 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #21 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #22 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #23 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #24 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #25 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #26 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #27 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #28 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #29 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+  the controller's observation text at its second decision (start):
+    t=16 gripper raised out of the frame fingers 100% open button at [57, 85] cube at [78, 46] target at [103, 103] t=32 gripper raised out of the frame fingers 100% open button at [57, 85] cube at [85, 62] target at [103, 103] t=48 gripper at [21, 79] height 0.157 fingers 100% open button at [57, 85] cube at [94, 85] target at [103, 103] t=56 gripper at [22, 79] height 0.154 fingers 0% open button at [57, 85] cube at [99, 97] target at [104, 105]
+
+--- train ep1: success (environment_success), 14 decisions
+  goal: press the button to stop the cube just as it reaches the target for the third time
+  mem.exec_start() = 1; mem.now() = 123; frames: demo 1, exec 123
+  mem.inventory():
+    {"id": "button_0", "cls": "button", "color": null, "demo_frames": 1, "exec_frames": 123, "first_t": 0, "last_t": 123, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_0", "cls": "cube", "color": null, "demo_frames": 1, "exec_frames": 123, "first_t": 0, "last_t": 123, "last_phase": "exec", "visible": true, "moved_m": 0.6, "jumps": 0, "low_q": 0}
+    {"id": "target_0", "cls": "target", "color": null, "demo_frames": 1, "exec_frames": 123, "first_t": 0, "last_t": 123, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 3, exec.appear: 3, exec.grip_close: 1, exec.hand_pause: 1
+  events other than appear / hand_pause (first 50 of 1):
+    t=52 exec grip_close obj=None {'ee': [-0.174, -0.077, 0.152], 'width': 0.041}
+  mem.lifts(): none
+  mem.issues(): failed x10 (t=123..123); no_time x11 (t=123..123)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    1 exec  -0.060 -0.000  0.521    0.080  phase_start
+    9 exec  -0.064 -0.002  0.510    0.080  
+   17 exec  -0.078 -0.012  0.461    0.080  
+   25 exec  -0.108 -0.034  0.359    0.080  
+   33 exec  -0.144 -0.057  0.247    0.080  
+   41 exec  -0.168 -0.073  0.173    0.080  
+   49 exec  -0.175 -0.078  0.151    0.080  
+   57 exec  -0.174 -0.078  0.152    0.000  
+   65 exec  -0.174 -0.078  0.152    0.000  
+   73 exec  -0.174 -0.078  0.152    0.000  
+   81 exec  -0.174 -0.078  0.152    0.000  
+   89 exec  -0.174 -0.078  0.152    0.000  
+   97 exec  -0.174 -0.078  0.152    0.000  
+  105 exec  -0.174 -0.078  0.152    0.000  
+  113 exec  -0.174 -0.078  0.152    0.000  
+  121 exec  -0.174 -0.078  0.152    0.000  
+  mem.commands():
+    #0 a (move to the top of the button to prepare) point=None obj=None -> executed, 57 frames
+    #1 b (remain static) point=None obj=None -> executed, 42 frames
+    #2 b (remain static) point=None obj=None -> executed, 24 frames
+    #3 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #4 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #5 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #6 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #7 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #8 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #9 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #10 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #11 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #12 b (remain static) point=None obj=None -> no_op, 0 frames ['failed', 'no_time']
+    #13 c (press button to stop the cube) point=None obj=None -> executed, 0 frames
+  the controller's observation text at its second decision (start):
+    t=16 gripper raised out of the frame fingers 100% open button at [69, 108] cube at [131, 84] target at [122, 138] t=32 gripper raised out of the frame fingers 100% open button at [69, 108] cube at [119, 151] target at [124, 137] t=48 gripper at [36, 105] height 0.151 fingers 100% open button at [69, 108] cube at [110, 205] target at [122, 138] t=57 gripper at [36, 105] height 0.152 fingers 0% open button at [69, 108] cube at [107, 218] target at [122, 138]
+
+===== VideoRepick
+
+--- train ep0: success (environment_success), 5 decisions
+  goal: watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for two times, finally put it down and press the button to stop
+  mem.exec_start() = 322; mem.now() = 595; frames: demo 322, exec 274
+  mem.inventory():
+    {"id": "button_0", "cls": "button", "color": null, "demo_frames": 322, "exec_frames": 274, "first_t": 0, "last_t": 595, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_0", "cls": "cube", "color": null, "demo_frames": 322, "exec_frames": 274, "first_t": 0, "last_t": 595, "last_phase": "exec", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_1", "cls": "cube", "color": null, "demo_frames": 322, "exec_frames": 274, "first_t": 0, "last_t": 595, "last_phase": "exec", "visible": true, "moved_m": 0.253, "jumps": 0, "low_q": 0}
+    {"id": "cube_2", "cls": "cube", "color": null, "demo_frames": 322, "exec_frames": 274, "first_t": 0, "last_t": 595, "last_phase": "exec", "visible": true, "moved_m": 0.252, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 4, demo.grip_close: 1, demo.grip_open: 1, demo.hand_pause: 6, demo.hold_above: 1, demo.pick_up: 1, demo.release: 1, exec.appear: 4, exec.grip_close: 2, exec.grip_open: 2, exec.hand_pause: 8, exec.hold_above: 2, exec.pick_up: 2, exec.release: 2
+  events other than appear / hand_pause (first 50 of 15):
+    t=75 demo grip_close obj=None {'ee': [-0.003, 0.189, 0.02], 'width': 0.041}
+    t=77 demo pick_up obj=cube_1 {'ee': [-0.003, 0.189, 0.02], 'width': 0.036}
+    t=105 demo hold_above obj=None {'ee': [-0.001, 0.189, 0.147], 'side': 'left'}
+    t=133 demo grip_open obj=None {'ee': [-0.006, 0.188, 0.028], 'width': 0.076}
+    t=133 demo release obj=cube_1 {'ee': [-0.006, 0.188, 0.028], 'how': 'placed'}
+    t=397 exec grip_close obj=None {'ee': [-0.005, 0.187, 0.02], 'width': 0.041}
+    t=399 exec pick_up obj=cube_1 {'ee': [-0.005, 0.187, 0.02], 'width': 0.036}
+    t=427 exec hold_above obj=None {'ee': [-0.003, 0.187, 0.147], 'side': 'left'}
+    t=452 exec grip_open obj=None {'ee': [-0.004, 0.188, 0.018], 'width': 0.076}
+    t=452 exec release obj=cube_1 {'ee': [-0.004, 0.188, 0.018], 'how': 'placed'}
+    t=518 exec grip_close obj=None {'ee': [-0.004, 0.187, 0.021], 'width': 0.041}
+    t=520 exec pick_up obj=cube_1 {'ee': [-0.004, 0.187, 0.021], 'width': 0.036}
+    t=548 exec hold_above obj=None {'ee': [-0.002, 0.188, 0.148], 'side': 'left'}
+    t=572 exec grip_open obj=None {'ee': [-0.002, 0.188, 0.019], 'width': 0.076}
+    t=572 exec release obj=cube_1 {'ee': [-0.002, 0.188, 0.019], 'how': 'placed'}
+  mem.lifts(): cube_1 t=90..118 dz=0.128; cube_1 t=412..440 dz=0.128; cube_1 t=533..560 dz=0.128
+  mem.issues(): jump x1 (t=321..321); no_time x1 (t=595..595)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+    8 demo  -0.060  0.000  0.521    0.080  
+   16 demo  -0.056  0.016  0.489    0.080  
+   24 demo  -
+  ...
+ 0.002  0.199    0.080  
+  232 demo  -0.006  0.002  0.199    0.080  
+  240 demo  -0.006  0.002  0.199    0.080  
+  248 demo  -0.006  0.002  0.199    0.080  
+  256 demo  -0.006  0.002  0.199    0.080  
+  264 demo  -0.006  0.002  0.199    0.080  
+  272 demo  -0.006  0.002  0.199    0.080  
+  280 demo  -0.006  0.002  0.199    0.080  
+  288 demo  -0.006  0.002  0.199    0.080  
+  296 demo  -0.006  0.002  0.199    0.080  
+  304 demo  -0.006  0.002  0.199    0.080  
+  312 demo  -0.006  0.002  0.199    0.080  
+  320 demo  -0.006  0.002  0.199    0.080  
+  321 demo  -0.060 -0.000  0.521    0.080  jump
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+  322 exec  -0.060 -0.000  0.521    0.080  phase_start
+  330 exec  -0.060  0.000  0.521    0.080  
+  338 exec  -0.056  0.015  0.490    0.080  
+  
+  ...
+000  0.188  0.151    0.080  
+  498 exec   0.000  0.188  0.150    0.080  
+  506 exec   0.000  0.188  0.101    0.080  
+  514 exec  -0.004  0.187  0.028    0.080  
+  522 exec  -0.004  0.187  0.021    0.037  
+  530 exec  -0.005  0.187  0.034    0.037  
+  538 exec  -0.002  0.187  0.112    0.037  
+  546 exec  -0.002  0.188  0.149    0.037  
+  554 exec  -0.002  0.188  0.119    0.037  
+  562 exec  -0.006  0.187  0.034    0.037  
+  570 exec  -0.002  0.188  0.019    0.070  
+  578 exec  -0.003  0.188  0.023    0.080  
+  586 exec  -0.005  0.187  0.083    0.080  
+  594 exec  -0.006  0.188  0.146    0.080  
+  mem.commands():
+    #0 a (pick up the cube) point=[100.0, 177.0] obj=cube_1 -> executed, 104 frames
+    #1 b (put it down) point=None obj=None -> executed, 50 frames
+    #2 a (pick up the cube) point=[102.0, 178.0] obj=cube_1 -> executed, 70 frames
+    #3 b (put it down) point=None obj=None -> executed, 50 frames
+    #4 c (press the button to finish) point=None obj=None -> executed, 0 frames
+  the controller's observation text at its second decision (start):
+    t=336 gripper raised out of the frame fingers 100% open button at [67, 130] cube at [98, 121], [100, 177], [106, 83] t=352 gripper raised out of the frame fingers 100% open button at [67, 130] cube at [98, 121], [100, 177], [106, 83] t=368 gripper at [68, 193] height 0.150 fingers 100% open button at [67, 130] cube at [98, 121], [100, 177], [106, 83] t=384 gripper at [80, 189] height 0.113 fingers 100% open button at [67, 130] cube at [98, 121], [100, 177], [106, 83] t=400 gripper at [100, 178] height 0.020 fingers 46% open button at [67, 130] cube at [98, 121], [102, 178], [106, 83] t=416 gripper at [85, 187] height 0.095 fingers 46% open button at [67, 130] cube at [88, 187] is held in the ...
+
+--- train ep1: task_failure (fail), 1 decisions
+  goal: watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for three times, finally put it down and press the button to stop
+  mem.exec_start() = None; mem.now() = 343; frames: demo 344, exec 0
+  mem.inventory():
+    {"id": "button_0", "cls": "button", "color": null, "demo_frames": 344, "exec_frames": 0, "first_t": 0, "last_t": 343, "last_phase": "demo", "visible": true, "moved_m": 0.0, "jumps": 0, "low_q": 0}
+    {"id": "cube_0", "cls": "cube", "color": null, "demo_frames": 344, "exec_frames": 0, "first_t": 0, "last_t": 343, "last_phase": "demo", "visible": true, "moved_m": 0.369, "jumps": 0, "low_q": 0}
+    {"id": "cube_1", "cls": "cube", "color": null, "demo_frames": 344, "exec_frames": 0, "first_t": 0, "last_t": 343, "last_phase": "demo", "visible": true, "moved_m": 0.166, "jumps": 0, "low_q": 0}
+    {"id": "cube_2", "cls": "cube", "color": null, "demo_frames": 344, "exec_frames": 0, "first_t": 0, "last_t": 343, "last_phase": "demo", "visible": true, "moved_m": 0.208, "jumps": 0, "low_q": 0}
+  mem.events() counts: demo.appear: 4, demo.grip_close: 1, demo.grip_open: 1, demo.hand_pause: 6, demo.pick_up: 1, demo.release: 1
+  events other than appear / hand_pause (first 50 of 4):
+    t=90 demo grip_close obj=None {'ee': [-0.133, -0.099, 0.018], 'width': 0.041}
+    t=92 demo pick_up obj=cube_0 {'ee': [-0.133, -0.099, 0.018], 'width': 0.037}
+    t=150 demo grip_open obj=None {'ee': [-0.14, -0.097, 0.03], 'width': 0.076}
+    t=150 demo release obj=cube_0 {'ee': [-0.14, -0.097, 0.03], 'how': 'placed'}
+  mem.lifts(): cube_0 t=106..138 dz=0.129
+  mem.issues(): no_time x1 (t=343..343); jump x1 (t=343..343)
+raw trace of ee (world metres: +x forward, +y robot's left, +z up); every 8 frames, flagged frames always
+    t phase      x      y      z  fingers  flags
+    0 demo  -0.060 -0.000  0.521    0.080  
+    8 demo  -0.061 -0.000  0.521    0.080  
+   16 demo  -0.066 -0.003  0.502    0.080  
+   24 demo  -
+  ...
+ 0.004  0.200    0.080  
+  248 demo  -0.005  0.004  0.200    0.080  
+  256 demo  -0.005  0.004  0.200    0.080  
+  264 demo  -0.005  0.004  0.200    0.080  
+  272 demo  -0.005  0.004  0.200    0.080  
+  280 demo  -0.005  0.004  0.200    0.080  
+  288 demo  -0.005  0.004  0.200    0.080  
+  296 demo  -0.005  0.004  0.200    0.080  
+  304 demo  -0.005  0.004  0.200    0.080  
+  312 demo  -0.005  0.004  0.200    0.080  
+  320 demo  -0.005  0.004  0.200    0.080  
+  328 demo  -0.005  0.004  0.200    0.080  
+  336 demo  -0.005  0.004  0.200    0.080  
+  343 demo  -0.060 -0.000  0.521    0.080  jump
+  mem.commands():
+    #0 a (pick up the cube) point=[76.0, 104.0] obj=cube_2 -> executed, 0 frames
+  the controller's observation text at its first decision (start):
+    DEMONSTRATION STEPS t=0 gripper raised out of the frame fingers 100% open button at [71, 134] cube at [75, 103], [106, 134], [138, 164] t=16 gripper raised out of the frame fingers 100% open button at [71, 134] cube at [75, 103], [106, 134], [138, 164] t=32 gripper raised out of the frame fingers 100% open button at [71, 134] cube at [75, 103], [106, 134], [138, 164] t=48 gripper at [37, 98] height 0.167 fingers 100% open button at [71, 134] cube at [75, 103], [106, 134], [138, 164] t=64 gripper at [42, 97] height 0.149 fingers 100% open button at [71, 134] cube at [75, 103], [106, 134], [138, 164] t=80 gripper at [73, 104] height 0.032 fingers 100% open button at [71, 134] cube at [75, 103] ...

@@ -1,0 +1,8 @@
+SwingXtimes  snap       scored 19  d1 right 9  machine right 15
+SwingXtimes  _nosnap20  scored 19  d1 right 6  machine right 14
+SwingXtimes  _nosnap10  scored 19  d1 right 5  machine right 14
+SwingXtimes  _nosnap5   scored 19  d1 right 5  machine right 14
+VideoRepick  snap       scored 20  d1 right 9  machine right 16
+VideoRepick  _nosnap20  scored 20  d1 right 6  machine right 15
+VideoRepick  _nosnap10  scored 20  d1 right 4  machine right 13
+VideoRepick  _nosnap5   scored 20  d1 right 4  machine right 5

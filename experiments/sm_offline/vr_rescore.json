@@ -1,0 +1,274 @@
+{
+ "episodes": {
+  "60": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "61": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "62": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "63": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "64": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "65": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "66": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "67": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "68": {
+   "won": false,
+   "first_d1_error": 4,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "right"
+  },
+  "69": {
+   "won": false,
+   "first_d1_error": 4,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "right",
+   "hodor": "right"
+  },
+  "70": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "right",
+   "hodor": "right"
+  },
+  "71": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "72": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "73": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "74": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "right",
+   "hodor": "right"
+  },
+  "75": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "76": {
+   "won": false,
+   "first_d1_error": 0,
+   "orig": "wrong",
+   "vt": "wrong",
+   "last": "wrong",
+   "hodor": "wrong"
+  },
+  "77": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "78": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  },
+  "79": {
+   "won": true,
+   "first_d1_error": null,
+   "orig": "harmless",
+   "vt": "harmless",
+   "last": "harmless",
+   "hodor": "harmless"
+  }
+ },
+ "tally": {
+  "orig": {
+   "LOST wrong": [
+    60,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ],
+   "WON  harmless": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    77,
+    78,
+    79
+   ]
+  },
+  "vt": {
+   "LOST wrong": [
+    60,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ],
+   "WON  harmless": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    77,
+    78,
+    79
+   ]
+  },
+  "last": {
+   "LOST wrong": [
+    60,
+    67,
+    68,
+    71,
+    72,
+    73,
+    75,
+    76
+   ],
+   "WON  harmless": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    77,
+    78,
+    79
+   ],
+   "LOST right": [
+    69,
+    70,
+    74
+   ]
+  },
+  "hodor": {
+   "LOST wrong": [
+    60,
+    67,
+    71,
+    72,
+    73,
+    75,
+    76
+   ],
+   "WON  harmless": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    77,
+    78,
+    79
+   ],
+   "LOST right": [
+    68,
+    69,
+    70,
+    74
+   ]
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "schema_version": 4,
+ "name": "memmod-io-eval-v1",
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "research/memmod",
+ "preregistration": "experiments/memmod_design/PREREG.md",
+ "arms": [
+  "mem3xior0_m",
+  "mem3xiolr0_m"
+ ],
+ "stages": {
+  "confirmation": {
+   "split": "train",
+   "episodes": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_named"
+    }
+   ],
+   "note": "instruction-only control (PREREG.md): programs written in one shot from goals, menus and API docs by Opus 5.5 (io) and by GPT-6 Luna (iol); pairs with memmod_d1_eval_v1"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "instruction-only control (PREREG.md): programs written in one shot from goals, menus and API docs by Opus 5.5 (io) and by GPT-6 Luna (iol); pairs with memmod_d1_eval_v1",
+  "api_cost_stop_usd": 0.8
+ }
+}

@@ -1,0 +1,572 @@
+Write the step tables for five robot tasks: one table per task, as JSON data. A memory module
+records everything that happens in an episode. Before each decision a fixed interpreter reads that record and your
+table and gives the robot's next command. You write each table once; it is then used, unchanged, for every episode
+of its task (other colours, other repeat counts, other layouts). No model runs while the robot acts.
+
+HOW AN EPISODE RUNS
+A robot arm is controlled through a menu of high-level commands. A decision is {"choice": "<label>", "point": [y, x]
+or null}; a point is a pixel in a 256 x 256 front image (row y, column x), needed by commands that act on an object.
+A motion planner carries the command out. Some tasks start with a demonstration video, recorded before the first
+decision. An episode allows at most 50 decisions and ends with success as soon as the environment finds the task
+achieved (this can be before your last step).
+- The interpreter's next command is executed as it is. Nobody reviews or corrects it.
+- If the interpreter gives no next command at a decision, the episode ends there and counts as failed. That happens
+  when a role a step needs is not bound (also: the container hiding a colour is not found, or the goal names no
+  colour at a hider role's index), a blocking check fails, a label is not on the menu, the steps are used up, a
+  demo-path replay reads no move from the demonstration, the interpreter raises an error, or a step failed its `done`
+  check on 3 executed commands in a row. After a command of a `terminal` step has been executed there is never a next
+  command: if that command did not make the environment end the episode with success, the episode is failed.
+- The environment can also end an episode as failed at once.
+- Command results: "executed" (the simulator ran it; this says nothing about task progress) and "no_op" (a valid
+  command that changed nothing; no time passes) let the episode go on. A command the simulator rejects (not on the
+  menu, a missing or unusable point) or cannot plan ends the episode as failed.
+- Only executed commands move the step pointer, with two exceptions: a `wait` step is passed when its command is
+  refused (a no_op), and a "put" step is skipped when the object is already released after its work. If the same
+  label made no progress 3 times in a row (no time passed), it is not given again: the interpreter's alternative is
+  given if it has one, else there is no next command.
+
+WHAT THE RECORD IS MADE FROM
+A camera-based detector and tracker, not the simulator's state. An object's class is the detector's guess and can be
+wrong for a whole episode (for example a flat target reported as a cube or as a button); tracks can be lost, split or
+swapped; 3D positions are estimates. Only the hand's position and finger opening are exact.
+
+THE TASKS (example goals as the robot receives them, from train episodes, and the menus)
+RouteStick
+  example goals (train episodes): watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path
+  menu: a. move to the nearest left target by circling around the stick clockwise; b. move to the nearest right target by circling around the stick clockwise; c. move to the nearest left target by circling around the stick counterclockwise; d. move to the nearest right target by circling around the stick counterclockwise
+SwingXtimes
+  example goals (train episodes): pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+                                  pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion two times, finally press the button to stop
+                                  pick up the green cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop
+  menu: a. pick up the cube [needs a point]; b. move to the top of the target [needs a point]; c. put the cube on the table; d. press the button
+VideoUnmaskSwap
+  example goals (train episodes): watch the video carefully, then pick up the container hiding the blue cube
+                                  watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the green cube
+                                  watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the red cube
+  menu: a. pick up the container [needs a point]; b. put down the container
+StopCube
+  example goals (train episodes): press the button to stop the cube just as it reaches the target for the fifth time
+                                  press the button to stop the cube just as it reaches the target for the fourth time
+                                  press the button to stop the cube just as it reaches the target for the second time
+  menu: a. move to the top of the button to prepare; b. remain static; c. press button to stop the cube
+VideoRepick
+  example goals (train episodes): watch the video carefully, then pick up the same block that was previously picked up again, finally put it down and press the button to stop
+                                  watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for three times, finally put it down and press the button to stop
+                                  watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for two times, finally put it down and press the button to stop
+  menu: a. pick up the cube [needs a point]; b. put it down; c. press the button to finish
+
+HOW ROBOMME WRITES THE GOALS (its source code, src/robomme/robomme_env/utils/task_goal.py)
+```python
+    elif env == "RouteStick":
+        language_goals.append(f"watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path") 
+        language_goals.append(f"watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path shown in the video")
+
+    elif env == "SwingXtimes":
+        repeats = getattr(self.env.unwrapped, "num_repeats", 1)
+        target_color = getattr(self.env.unwrapped, "target_color_name", "unknown")
+        if repeats > 1:
+            word = num2words.get(repeats, str(repeats))
+            language_goals.append(f"pick up the {target_color} cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion {word} times, finally press the button to stop")
+            language_goals.append(f"pick up the {target_color} cube, move it to the right-side target and then to the left-side target, repeating this right-to-left swing motion {word} times, then put down the cube and press the button to stop")
+        else:
+            language_goals.append(f"pick up the {target_color} cube, move it to the top of the right-side target, then put it down on the left-side target, finally press the button to stop")
+            language_goals.append(f"pick up the {target_color} cube, move it to the right-side target and then put it down on the left-side target, then press the button to stop")
+
+    elif env == "VideoUnmaskSwap":
+        color_names = getattr(self.env.unwrapped, "color_names", ["unknown", "unknown", "unknown"])
+        cube_0_color = color_names[0]
+        cube_1_color = color_names[1]
+        if self.pick_times == 2:
+            language_goals.append(f"watch the video carefully, then pick up the container hiding the {cube_0_color} cube, finally pick up another container hiding the {cube_1_color} cube")
+        else:
+            language_goals.append(f"watch the video carefully, then pick up the container hiding the {cube_0_color} cube")
+
+    elif env == "StopCube":
+        repeats = getattr(self.env.unwrapped, "stop_time", 1)
+        word = num2words_2.get(repeats, str(repeats))
+        language_goals.append(f"press the button to stop the cube just as it reaches the target for the {word} time")
+        language_goals.append(f"press the button to stop the cube exactly at the target on its {word} visit")
+
+    elif env == "VideoRepick":
+        num_repeats = self.num_repeats
+        if num_repeats > 1:
+            word = num2words.get(num_repeats, str(num_repeats))
+            
+            language_goals.append(f'watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for {word} times, finally put it down and press the button to stop')
+            if word == "two":
+                language_goals.append(f"watch the video carefully, then pick up the same cube that was previously picked up twice, and finally press the button to stop")
+                language_goals.append(f"watch the video carefully, identify the cube that was picked up, then pick up and place down the same cube twice, finally press the button to stop")
+            else:
+                language_goals.append(f"watch the video carefully, then pick up the same cube that was previously picked up {word} times, and finally press the button to stop")
+                language_goals.append(f"watch the video carefully, identify the cube that was picked up, then pick up and place down the same cube {word} times, finally press the button to stop")
+            
+        else:
+            language_goals.append(f'watch the video carefully, then pick up the same block that was previously picked up again, finally put it down and press the button to stop')
+            language_goals.append(f"watch the video carefully, then pick up the same cube that was previously picked up again, finally press the button to stop")
+```
+
+THE OBJECTS AND CLASSES IN THE RECORD (generated from the source; no episode was read for it)
+# one frame of the record (arbiter_kb/types.py)
+```python
+class ObjObs:
+    """One object in one frame, as a Source reports it. `id` is the track id and may be WRONG
+under corruption; positions are always the truth of whatever the track is following."""
+    id: str  # e.g. "bin_0", "cube_green"
+    cls: str  # "container" | "cube" | "target" (a flat place a cube goes onto; it hides nothing)
+    visible: bool
+    xyz: np.ndarray | None  # world metres; None if not visible
+    uv: np.ndarray | None  # front-image pixel (u = column, v = row); None if not visible / no camera
+    track_q: float  # 0..1 tracker quality (oracle and synthetic: 1.0)
+
+class FrameObs:
+    t: int
+    objects: dict[str, ObjObs]
+    ee_xyz: np.ndarray  # [3] end-effector position
+    gripper_width: float  # metres, sum of finger widths
+    is_video: bool
+    rgb: np.ndarray | None = None  # front image, only when a later phase needs it
+```
+
+# how the interpreter reads the goal text, the menu and the objects (arbiter_kb/memmod/api.py)
+Memory.objects(self, cls: 'str | None' = None, color: 'str | None' = None) -> 'list[str]'
+    Object ids, optionally of one class ("cube", "container", "target", "button", ...) or colour.
+Memory.goal_colors(self) -> 'list[str]'
+    Colour words in the goal, in order of mention (repeats kept).
+Memory.goal_number(self, default: 'int' = 1) -> 'int'
+    The repeat count the goal states ("three times", "twice", "again"), else `default`.
+Memory.label(self, *words: 'str') -> 'str | None'
+    The label of the FIRST menu option whose action text contains every word (case-insensitive), or None. Several options can share words (e.g. "left" and "clockwise"): give enough words, or use labels().
+
+# the classes when the record comes from the simulator's state (stress/common_scene.py, _label; such runs use the bridge memi_named)
+(label, class) of one captured record, or None if the bridge drops it.
+
+core: cubes, containers and targets only (the frozen v1/v2/factorial behaviour).
+memi_named: every type MEMI's observation text names (buttons, waypoints, highlights, pegs, ...), with
+highlights named as MEMI names them (scene._covers). Cubes, containers and targets keep the classes the
+frozen KB rules use; any other type is its own class.
+```python
+CORE_CLASSES = {"container", "cube", "target"}  # classes the frozen KB rules reason about; others are kept as-is
+STATIC_CLASSES = {"target", "button"}  # never move in RoboMME (MEMI scene.py: "Targets do not move")
+STATIC_GATE_PX = 15.0  # growing tracks: a static track never takes a detection farther than this from where it was
+SLOT_CLASSES = {"cube", "container", "target"}  # with slot_ids, these classes are named by their perception slot
+```
+
+# the classes when the record comes from the camera-based detector (stress/perceived_capture.py, vocabulary v2; arbiter_kb/task_items.py)
+Vocabulary (no scene counts): stress/perceive.open_config (generic container / cube slots and the instruction's
+coloured phrases), plus one "button." slot when the instruction names a button (EXTRA_NOUNS). The instruction's other
+generic nouns get no slot: MEMI's text has no name for a stick, and RoboMME names RouteStick's sticks as cubes.
+```python
+EXTRA_NOUNS = ("button",)  # instruction-named generic nouns that get one slot each (added for this run)
+PHRASES = {"v1": {}, "v2": {"target.": "round target.", "button.": "button on a white base."}}
+NOUN_OF = {"round target.": "target", "button on a white base.": "button"}
+COLORS = ("red", "green", "blue", "yellow", "orange", "purple", "pink", "white", "black", "gray", "grey", "brown")
+NOUNS = {"cube": "cube", "cubes": "cube", "block": "cube", "blocks": "cube", "container": "container",
+         "containers": "container", "bin": "container", "bins": "container", "bowl": "container",
+         "cup": "container", "button": "button", "buttons": "button", "peg": "peg", "stick": "stick",
+         "hole": "hole", "target": "target", "targets": "target", "plate": "plate", "box": "box"}
+GENERIC_SLOTS = {"container": 5, "cube": 4}  # upper bounds per generic word; the scene's true counts are not used
+PLACE_PHRASE = {"container": "container.", "target": "target."}
+```
+parse_task_items(goal: 'str') -> 'list[dict]'
+    [{"phrase": "red cube", "noun": "cube", "color": "red"}] in order of mention, without duplicates.
+open_vocabulary(items: 'list[dict]', slots: 'dict' = {'container': 5, 'cube': 4}) -> 'list[str]'
+    GroundingDINO phrases, one per tracker slot, each ending in '.' (GroundingDINO splits at '.').
+
+THE STEP-TABLE INTERFACE (generated from the library's source: documentation, signatures, source lines)
+# arbiter_kb/memmod/primitives.py: the module's documentation (the names prim, prim1, prim1f, primc and ai/... in it are internal modes, directories and notes; you do not have those files and do not need them)
+Five task-agnostic memory primitives and one interpreter; a task is a recipe (data) that composes them.
+
+P1 bind     which object plays which role: by goal colour, by extreme position, by the demo's grasp, by what hides
+            a goal-coloured cube.
+P2 locate   where a bound object is now: its last pixel (static objects), its last execution pixel (movable
+            objects), or a position-only tracker through swaps.
+P3 progress which recipe step comes next: a step pointer walked over the executed commands, with visits verified by
+            the hand's final position and holds verified by the facts layer.
+P4 replay   a step list read from the demo path (moves between places, side and rotation).
+P5 timing   a wait step that ends when the environment refuses it.
+
+Recipe keys (all data): labels {name: [[word, ...], ...]} (the first alternative found on the menu);
+roles {name: {"bind": kind, ...}}; need [role, ...] (bound before any step, else "cannot tell");
+steps [step | {"repeat": "goal_number", "body": [step, ...]} | {"replay": "demo_path"}];
+hold {"verify": bool, "lift": "role" | "class"}. A step is {"do": label name, "role": role or absent,
+"visit": radius (a move that counts only if the hand ends near the role), "wait": True (P5), "terminal": True,
+"pre": [[check, {params}], ...], "done": [[check, {params}], ...]} (judged only with checks on; see CHECKS).
+A {"replay": "demo_path", "done": [...]} gives its `done` to every move read from the demo path (checks on only).
+
+Commit-once mode, run(mem, recipe, commit=True) (programs "prim1", module.MODES; ai/notes/prim_commit_once.md): roles
+are bound once and kept; a colour role only to an object of the goal's colour; an extremes role is a 3D place on the
+support plane (bound at the first decision after the robot's first grasp), a demo_grasp role is anchored at the
+hand's releases (anchors.RepickMachine); a visit is judged once, when its command is first walked with the role
+placed, and stored. The listed ambiguities (no or several candidates for a role, a new more extreme place, a pick
+with no sighting near the anchor) are logged as events in mem.cache["events"], never resolved by rebinding.
+
+Modes on top of commit (module.MODES; ai/plans/stage_monitor.md), set only through options(), never by a recipe:
+places="flat" (prim1f, primc) also takes any flat, still track as a target place (anchors.flat_places); checks=True
+(primc, recipes in programs/primc) judges each step's `pre` and `done` with the six CHECKS. Both are off by default,
+and off they change nothing.
+
+# how your tables are run: primitives.run(mem, RECIPE, commit=True) with places="flat" and checks=True
+
+# the functions behind the keys (signature and documentation)
+label(mem, alternatives) -> 'str | None'
+    (no documentation)
+bind_once(mem, recipe, flat: 'bool' = False) -> 'tuple[dict, dict, bool]'
+    P1 in commit mode: (bound, places, ready). A role, once bound, is never changed. `ready` is False while an extremes role still waits for its binding event (the robot's first grasp). `flat`: extremes places by the semantics rule too (anchors.flat_places).
+_bind_places(mem, spec, flat: 'bool' = False) -> 'bool'
+    Extremes on 3D places: bound at the first decision after the robot's first grasp, then kept. Later places are watched: one more extreme than a bound side is an event, not a rebinding.
+track_by_position(mem, cls: 'str', colour_cls: 'str' = 'cube')
+    Containers tracked by position only (ids may be wrong), best one-to-one assignment per frame; each track gets the colour of the cube it covered in the demo. Incremental: mem.cache keeps the state.
+locate_hider(mem, colour, cls: 'str', pick_label)
+    (point, confidence, alternatives) of the container hiding the `colour` cube: the position tracker, checked against the belief provider's Inside answer.
+demo_path_moves(mem, cls: 'str' = 'target', r_visit: 'float' = 0.03, to: 'bool' = False)
+    The demo hand path cut into moves between places (targets and the start): side of the next place and the rotation sense of the swept area. Falls back to cutting at stops. to=True (checks on): each move between places also gets "to", the index of its place in mem.cache["route_places"] (for K3).
+route_labels(mem) -> 'dict'
+    (no documentation)
+_visited(mem, c, role, places: 'dict', objs: 'dict', radius: 'float') -> 'bool'
+    P3: a move counts as a visit to `role` if the hand ended within `radius` of it and nearer to it than to any other place of the recipe; without frames, if the point selected it.
+eligible(xyz, ee, z_table) -> 'bool'
+    Candidate-object rule for a single detection (the VideoRepick follow): it is not the robot itself (inside the hand's column: within HAND_R of the fingertip point in xy and more than HAND_DZ above it) and, once the table height is known, it is on the support plane (z at most z_table + TABLE_DZ). Target places (table_clusters) keep the support test on each track's mean z and no hand test: see ai/notes/prim_commit_once.md sections 8 and 14.
+support_z(frames) -> 'float | None'
+    Card 9: table height from the robot's first grasp (ee z at the first closing on something, minus 0.02 m).
+table_clusters(frames, cls: 'str | None', z_max: 'float | None', min_n: 'int' = 3, merge_m: 'float' = 0.05, keep=None) -> 'list'
+    3D places of class `cls`: each track's sightings, dropped if seen fewer than `min_n` times or if its mean z is above `z_max`, merged with any earlier place within `merge_m` (track ids are not identity). [(mean xy, mean uv (col, row) or None)], in order of first creation. cls None: tracks of every semantics (a track is an id and a semantics); keep(xyz array of a track) -> bool: replaces the z test (flat_places).
+flat_places(frames, z_table: 'float', cls: 'str' = 'target') -> 'list'
+    K4 places: table_clusters of `cls` (rule a) plus, for cls "target", the table_clusters of the tracks of every semantics seen at least TABLE_MIN_N times with xy standard deviation at most FLAT_SD_M and mean z at most z_table + FLAT_DZ (rule b), each unless within MERGE_M of a rule-a place. Same format as table_clusters, rule b after rule a. Checks only that a place is flat and still; anything flat and still passes (a lying object, a button perceived low).
+extremes(clusters) -> 'dict | None'
+    {'right': (xy, pixel) of the place with the smallest y, 'left': the largest}, over table_clusters; None if fewer than 2 places.
+RepickMachine(self, n: 'int', follow: 'bool' = True, project: 'bool' = False, support: 'bool' = False, eligible: 'bool' = False)
+    pick -> put -> (pick | press) on exact gripper state; identity anchored at releases, followed by detections.
+
+# the constants (arbiter_kb/memmod/anchors.py; metres)
+```python
+GRIP_CLOSED = (0.01, 0.07)  # width band that means "closed on something"
+GRIP_OPEN = 0.07
+HOLD_FRAMES = 3
+MERGE_M = 0.05  # sightings within this distance are one place
+TABLE_DZ, TABLE_MIN_N = 0.05, 3  # a place on the table: mean z at most support + TABLE_DZ, seen at least TABLE_MIN_N
+FOLLOW_M, PICK_NEAR_M = 0.03, 0.05
+HAND_R, HAND_DZ = 0.10, 0.02  # the hand's column: half the Franka hand's ~0.20 m width; half a cube above the fingertips
+NEAR_M = 0.05  # "at the anchor": the same scale as MERGE_M (a cube's edge and about 1 cm)
+MOVE_M = 0.004  # a detection moved: above the 99th percentile of perceived jitter of truth-static cubes (VR dev, 3.9 mm)
+FLAT_SD_M = 0.01  # static: xy standard deviation (the larger axis) at most this; about 2.5 x the 99th percentile of
+#                   the perceived jitter of truth-static cubes (3.9 mm, VR dev) [judgement]
+FLAT_DZ = 0.016  # flat: mean z at most this above the support plane. No physical derivation: on the dev set static
+#                  targets sit 0.0085-0.0133 m above it, buttons 0.0194-0.0239 m, cubes 0.028-0.034 m
+```
+
+# the six checks (primitives.CHECKS)
+# ---- checks: a step's `pre` (judged on the latest frame before the step is given) and `done` (judged once on the
+# last frame of the command that walked the step, then stored in mem.cache["verdicts"] under (command index, step
+# index)). Design: ai/plans/stage_monitor.md sections 2-4. Whether a failed check blocks (NEXT empty) or lets the
+# step pass (given anyway; for `done`: the step is not passed, so it is given again) is fixed here, not in a recipe.
+# Every failure is an event "check_<K>_<block|pass>". A check returns True, False, or None (cannot be judged yet).
+
+"grasped"  (K1; allowed in `done` only; a failure passes: as `pre` the step is given anyway; as `done` the step is not passed and is given again; parameters: none)
+    K1 (pass). Checks: the gripper width in GRIP_CLOSED on the HOLD_FRAMES frames of the stream ending at the command's last frame (a command may record fewer frames than that), and an object lifted (facts layer, dz >= 0.03 m) at that frame or held now (when that frame is now). The second half adds almost nothing: mem.held() is "unknown" (not None) whenever the gripper closed on something it cannot identify, so at the latest frame K1 is about "HOLD_FRAMES frames with the width in the band". Cannot check which object is held, that the closed width is an object and not a near-closed empty gripper inside the band, nor a slip after that frame. The 3 frames have no physical basis; 0.03 m: source unchecked.
+
+"released"  (K2; allowed in `done` only; a failure passes: as `pre` the step is given anyway; as `done` the step is not passed and is given again; parameters: none)
+    K2 (pass). Checks: the gripper width above GRIP_OPEN at the command's last frame. Cannot check where the object landed, whether it fell off the table or over.
+
+"arrived"  (K3; allowed in `done` only; a failure passes: as `pre` the step is given anyway; as `done` the step is not passed and is given again; parameters: r)
+    K3 (pass). With a role: the hand's xy at the command's last frame within `r` of the role's place and nearer to it than to any other committed place (the prim1 visit). A demo-path move: the hand nearer to the move's place than to any other place of the demo path (no radius). Cannot check whether the place itself is the true one, nor the path the hand took (its rotation sense). SwingXtimes r = 0.1 m: under half the closest target spacing (0.299 m).
+
+"places"  (K4; allowed in `pre` only; a failure blocks: no next command; parameters: k, cls)
+    K4 (block). Checks: at least `k` roles of `cls` are bound to places (anchors.table_clusters, and with places="flat" anchors.flat_places). It counts bound roles, not the places seen: an extremes role binds at most its sides, so k is at most 2 (the design's "places >= k" for k <= 2: both sides are bound only if 2 places were seen). A bound place implies the table height is known (a grasp happened). Cannot check that a place is a target: anything flat and still passes the semantics rule; nor that the grasp that set the table was on a cube.
+
+"anchor_seen"  (K5; allowed in `pre` only; a failure passes: as `pre` the step is given anyway; as `done` the step is not passed and is given again; parameters: none)
+    K5 (pass). Checks: on the latest frame, a visible detection of the role's class (b["cls"]; "cube" if the profile has none) with a 3D position that passes anchors.eligible (not in the hand's column; on the support plane once its height is known) lies within PICK_NEAR_M of the anchored role's current estimate. Unlike the detections RepickMachine follows, it needs no pixel (uv). Not RepickMachine.last_det, which stays True once a sighting was near (prim1's pick_unsure). No estimate yet (or no frame): not judged, True, as K6. Cannot check that the object near the estimate is the anchored one (any one within PICK_NEAR_M counts), nor see an occluded cube (an occlusion fails it); one frame, so a single missed detection fails it.
+
+"follow_kept"  (K6; allowed in `pre` only; a failure passes: as `pre` the step is given anyway; as `done` the step is not passed and is given again; parameters: none)
+    K6 (pass, event only). Checks: no other detection moved at the anchor while the anchored cube was unseen (RepickMachine.lost). No estimate yet: not judged, True. Cannot tell whether the identity really changed; a settling cube's jitter may trigger it. Did not meet its pre-registered standard, so it never blocks.
+
+REDO_MAX = 3  # a step whose `done` failed on this many commands in a row (given once, again twice) gives no NEXT
+
+# the interpreter's source (primitives.py; the final authority on what every key does)
+```python
+def bind_once(mem, recipe, flat: bool = False) -> tuple[dict, dict, bool]:
+    """P1 in commit mode: (bound, places, ready). A role, once bound, is never changed. `ready` is False while an
+    extremes role still waits for its binding event (the robot's first grasp). `flat`: extremes places by the
+    semantics rule too (anchors.flat_places)."""
+    c = mem.cache
+    bound, places, ready = c.setdefault("bound", {}), c.setdefault("places", {}), True
+    for name, spec in recipe.get("roles", {}).items():
+        if spec["bind"] == "colour":
+            if bound.get(name) is None:  # the goal's colour only: no fallback to an object of another colour
+                colors = mem.goal_colors()
+                objs = mem.objects(cls=spec["cls"], color=colors[0]) if colors else mem.objects(cls=spec["cls"])
+                if len(objs) > 1:
+                    _event(mem, "bind_ambiguous", role=name, n=len(objs))
+                elif not objs and name not in c.setdefault("missing", set()):  # tried again at the next decision
+                    c["missing"].add(name)
+                    _event(mem, "bind_missing", role=name, n=0)
+                bound[name] = objs[0] if objs else None
+        elif spec["bind"] == "extremes":
+            ready = _bind_places(mem, spec, flat) and ready
+        elif spec["bind"] == "demo_grasp":
+            if "anchor" not in c:
+                c["anchor"] = anchors.RepickMachine(1, follow=True, project=True, eligible=True)
+            m = c["anchor"]
+            for f in _new_frames(mem, "anchor_i"):
+                m.step(f)
+            if m.est is None:
+                bound[name] = None
+                continue
+            bound[name] = {"cls": spec["cls"], "xy": m.est.copy(), "px": m.pick_point()[0],
+                           "unsure": m.last_det is None or not m.last_det[2],  # no sighting near the anchor yet
+                           "lost": m.lost, "last_seen": m.last_seen}
+            places[name] = m.est.copy()
+    return bound, places, ready
+
+def _expand(mem, steps, checks: bool = False) -> list:
+    flat = []
+    for s in steps:
+        if "repeat" in s:
+            n = max(1, int(mem.goal_number(1))) if s["repeat"] == "goal_number" else int(s["repeat"])
+            flat += _expand(mem, s["body"], checks) * n
+        elif s.get("replay") == "demo_path":
+            routes = route_labels(mem)
+            for m in demo_path_moves(mem, to=checks):
+                other = routes.get((m["side"], "cw" if m["rot"] == "ccw" else "ccw"))
+                flat.append({"route": routes.get((m["side"], m["rot"])), "alt": other, "small": m["area"] < 2e-4,
+                             **({"to": m["to"], "done": s["done"]} if "done" in s and "to" in m else {})})
+        else:
+            flat.append(s)
+    return flat
+
+def run(mem, recipe, commit: bool = False) -> TaskView:
+    """Switches (options()): places None (the target places of the role's semantics only) or "flat" (also any flat,
+    still track: anchors.flat_places; commit mode only); checks: judge the steps' `pre` and `done` (CHECKS); off, they
+    are ignored."""
+    opts = _OPTIONS.get()
+    flat, checks = opts.get("places") == "flat", bool(opts.get("checks"))
+    labs = {k: label(mem, v) for k, v in recipe["labels"].items()}
+    route_set = set(route_labels(mem).values())
+    bound, places, ready = {}, {}, True  # places: xy of the visit roles
+    if commit:
+        bound, places, ready = bind_once(mem, recipe, flat)
+    for name, spec in ({} if commit else recipe.get("roles", {})).items():  # P1 at every decision except lazy roles
+        if spec["bind"] == "colour":
+            bound[name] = bind_colour(mem, spec["cls"])
+        elif spec["bind"] == "extremes":
+            ext, pos = bind_extremes(mem, spec["cls"])
+            for side in spec["sides"]:
+                bound[side] = None if ext is None else ext[side]
+                if ext is not None:
+                    places[side] = pos[ext[side]]
+        elif spec["bind"] == "demo_grasp":
+            bound[name] = bind_demo_grasp(mem, spec["cls"])
+    if ready and any(bound.get(r) is None for r in recipe.get("need", [])):
+        return TaskView(state=["cannot bind the roles " + ", ".join(recipe["need"])], choice=None, confidence=0.0,
+                        why="roles not found")
+    steps = _expand(mem, recipe["steps"], checks)
+    if not steps:
+        return TaskView(state=["no steps could be read"], choice=None, confidence=0.0, why="no steps")
+    terminal = {labs[s["do"]] for s in steps if s.get("terminal")}
+    if checks:
+        _validate(steps)
+
+    # P3: walk the executed commands through the step list
+    i, hold_role, achieved, failed = 0, None, 0, 0  # failed: commands that walked step i and failed its `done`
+    ok = mem.commands(ok_only=True)
+    verdicts = mem.cache.setdefault("verdicts", {}) if commit or checks else None
+    for c in ok:
+        if c.label in terminal:
+            return TaskView(state=["the final step is done"], choice=None, confidence=0.2, why="all steps done")
+        if i >= len(steps):
+            continue
+        s = steps[i]
+        if "route" in s:
+            hit = c.label in route_set
+        elif s.get("wait"):
+            hit = False  # P5: a wait ends only when refused (below)
+        elif "visit" in s:
+            if commit:  # judged once, at the first walk with the role placed; never judged again
+                key = (c.index, s["role"])
+                if key not in verdicts and s["role"] in places:
+                    verdicts[key] = _visited(mem, c, s["role"], places, bound, s["visit"])
+                hit = c.label == labs[s["do"]] and verdicts.get(key, False)
+            else:
+                hit = c.label == labs[s["do"]] and _visited(mem, c, s["role"], places, bound, s["visit"])
+        else:
+            hit = c.label == labs[s["do"]]
+        if hit and checks and s.get("done"):
+            # a demo-path move is judged against its own move only and passes even if it fails (logged): giving it
+            # again cannot undo the hand's path, and the next route command would be judged against the same move
+            hit = _done(mem, c, i, s, places, bound, verdicts) or "route" in s
+            failed += verdicts.get((c.index, i)) is False and not hit
+        if hit:
+            failed = 0
+            if s.get("do") == "pick":
+                hold_role, achieved = s.get("role"), 0
+            elif s.get("do") == "put":
+                hold_role = None
+            else:
+                achieved += 1
+            i += 1
+    cmds = mem.commands()
+    while i < len(steps) and steps[i].get("wait") and cmds and cmds[-1].label == labs[steps[i]["do"]] \
+            and not cmds[-1].ok:  # P5: refused by the environment: the wait is over
+        i += 1
+    if i >= len(steps):
+        return TaskView(state=["all steps done"], choice=None, confidence=0.3, why="all steps done")
+    s = steps[i]
+    n_done = f"step {i + 1} of {len(steps)}"
+    if failed >= REDO_MAX:  # giving the step again did not help: say so and stop, do not repeat it to the budget
+        if ("redo", i) not in mem.cache.setdefault("pre_logged", set()):
+            mem.cache["pre_logged"].add(("redo", i))
+            _event(mem, "redo_limit", step=i, failed=failed)
+        return TaskView(state=[n_done, f"the step failed its check {failed} times"], choice=None, confidence=0.0,
+                        why="blocked by a check")
+
+    # holds: a step inside a hold needs the object still held
+    hold = recipe.get("hold", {})
+    if hold.get("verify") and hold_role is not None and s.get("do") in ("move", "put"):
+        if hold.get("lift") == "role":
+            lift_on = any(lf.ongoing and lf.obj == bound.get(hold_role) for lf in mem.lifts(phase="exec"))
+        else:
+            cls = _cls(mem, bound.get(hold_role)) if bound.get(hold_role) else None
+            lift_on = any(lf.ongoing for lf in mem.lifts(phase="exec") if mem.cls(lf.obj) == cls)
+        if mem.held("exec") is None and not lift_on:
+            if s["do"] == "put" and achieved > 0:  # released after doing its work: the put is done
+                i += 1
+                if i >= len(steps):
+                    return TaskView(state=["all steps done"], choice=None, confidence=0.3, why="all steps done")
+                s = steps[i]
+            else:  # the grasp failed or was lost: pick again; the step it was trying is the alternative
+                alt = (labs[s["do"]], _point(mem, s, bound), 0.3)
+                return TaskView(state=[n_done, "the object seems not held"], choice=labs["pick"],
+                                point=_point(mem, {"do": "pick", "role": hold_role}, bound), confidence=0.6,
+                                why="pick it up again", alternatives=[alt])
+    if checks and s.get("pre"):
+        blocked = _pre(mem, i, s, bound)
+        if blocked:
+            return TaskView(state=[n_done, f"check {blocked} failed"], choice=None, confidence=0.0,
+                            why="blocked by a check")
+    if "route" in s:
+        alts = [(s["alt"], None, 0.2)] if s["alt"] else []
+        return TaskView(state=[n_done], choice=s["route"], confidence=0.5 if s["small"] else 0.9,
+                        why=f"move {i + 1} of the demo path", alternatives=alts)
+    role = s.get("role")
+    if role is None:
+        return TaskView(state=[n_done], choice=labs[s["do"]], confidence=0.92, why=s["do"])
+    spec = recipe["roles"].get(role, {})
+    if spec.get("bind") == "hider":  # lazy: evaluated only when a step needs it (the tracker is incremental)
+        colours = list(dict.fromkeys(mem.goal_colors()))
+        k = spec["index"]
+        if k >= len(colours):
+            return TaskView(state=[n_done], choice=None, confidence=0.0, why="no such colour in the goal")
+        point, conf, alts = locate_hider(mem, colours[k], spec["cls"], labs[s["do"]])
+        if point is None:
+            return TaskView(state=[n_done], choice=None, confidence=0.0, why="hiding container unknown")
+        return TaskView(state=[n_done], choice=labs[s["do"]], point=point, confidence=conf, why=s["do"],
+                        alternatives=alts)
+    if bound.get(role) is None:
+        return TaskView(state=[n_done, f"role {role} not bound"], choice=None, confidence=0.0, why="role unknown")
+    if isinstance(bound[role], dict):  # commit mode: a 3D profile
+        mem.cache["est"] = (len(mem.commands()), role, bound[role]["xy"])  # (decision, role, xy): for scoring
+        if bound[role].get("unsure") and s.get("do") == "pick":
+            _event(mem, "pick_unsure", role=role)
+        if bound[role].get("lost") is not None and s.get("do") == "pick":  # logged only: nothing acts on it yet
+            _event(mem, "track_lost", role=role, since=bound[role]["lost"], last_seen=bound[role]["last_seen"])
+    return TaskView(state=[n_done], choice=labs[s["do"]], point=_point(mem, s, bound), confidence=0.9,
+                    why=f"{s['do']} {role}")
+
+def _validate(steps) -> None:
+    for s in steps:
+        for at in ("pre", "done"):
+            for name, params in s.get(at, []):
+                if name not in CHECKS or CHECKS[name][2] != at or not isinstance(params, dict):
+                    raise ValueError(f"check {name!r} cannot be a {at!r} check (primitives.CHECKS)")
+                if name == "places" and params.get("k", 2) > 2:  # K4 counts bound sides: at most 2 (_places_ok)
+                    raise ValueError(f"check 'places' with k={params['k']}: k is at most 2")
+
+def _done(mem, c, i, s, places, bound, verdicts) -> bool:
+    key = (c.index, i)
+    if key not in verdicts:
+        res = [(name, CHECKS[name][3](mem, c, s, places, bound, **params)) for name, params in s["done"]]
+        if any(v is None for _, v in res):
+            return False  # cannot be judged yet: not stored, judged again at the next decision
+        verdicts[key] = all(v for _, v in res)
+        for name, v in res:
+            if not v:
+                _event(mem, f"check_{CHECKS[name][0]}_pass", check=name, at="done", step=i, command=c.index)
+    return verdicts[key]
+
+def _pre(mem, i, s, bound) -> str | None:
+    """The name of the first failed blocking check of the step's `pre` (None: give the step). A failure is logged
+    once per decision."""
+    logged = mem.cache.setdefault("pre_logged", set())
+    for name, params in s["pre"]:
+        k, action, _, fn = CHECKS[name]
+        if fn(mem, s, bound, **params):
+            continue
+        key = (len(mem.commands()), i, name)
+        if key not in logged:
+            logged.add(key)
+            _event(mem, f"check_{k}_{action}", check=name, at="pre", step=i)
+        if action == "block":
+            return f"{k} {name}"
+    return None
+
+def _point(mem, s, bound):
+    role = s.get("role")
+    if role is None or bound.get(role) is None:
+        return None
+    if isinstance(bound[role], dict):  # commit mode: the profile's pixel
+        return bound[role]["px"]
+    static = s.get("do") == "move"  # a place to move to is static; an object to pick is where it was last seen
+    return where(mem, bound[role], static)
+```
+
+SAMPLE EPISODES (train episodes 0-1 of each task, recorded with the camera-based detector and tracker and run with no step table: a language-model controller chose the commands alone, with a task-agnostic record. For each: what the record holds, and the commands that were executed. The `mem.` names are the memory module's queries; the interpreter reads the same record.)
+[SAMPLE EPISODES MISSING: experiments/recipe_design/dossier_perceived.txt does not exist yet. It is built by `recipe_design.py dossier` from train episodes 0-1 recorded with HODOR perception; see ai/plans/opus_recipe.md section 6. This prompt is not sent in this state.]
+
+THE ANSWER FORMAT (a skeleton, not an example: every <...> is yours to fill; "labels" and "steps" are
+required, every other key is optional, and a step holds only the keys it needs)
+```json
+{"task": "<Task>",
+ "recipe": {
+  "labels": {"<label name>": [["<word>", ...], ...]},
+  "roles":  {"<role name>": {"bind": "<kind>", "cls": "<class>", ...}},
+  "need":   ["<role name>", ...],
+  "steps":  [
+    {"do": "<label name>", "role": "<role name>", "visit": <radius>, "wait": true, "terminal": true,
+     "pre":  [["<check name>", {<parameters>}], ...],
+     "done": [["<check name>", {<parameters>}], ...]},
+    {"repeat": "goal_number", "body": [<step>, ...]},
+    {"replay": "demo_path", "done": [["<check name>", {<parameters>}], ...]}
+  ],
+  "hold": {"verify": <true or false>, "lift": "<role or class>"}
+ },
+ "notes": "<optional: why you cut the task this way; logged, never used>"}
+```
+
+HOW TO CUT A TASK INTO STEPS
+R1 One step is one menu command. Put a step boundary where the world changes in a way the latest frame can confirm
+   (picked up, put down, arrived), and give that step the `done` check that confirms it.
+R2 A conclusion about identity whose change cannot be seen is not a step. It is a role's binding: made once, from
+   past facts, and never rewritten from the current view. The current view can only check that the object is still
+   near where it is expected (a `pre` check); a failure is reported, the identity is not decided again.
+R3 A static layout that can be seen is read from the view when it is first needed, and then kept.
+R4 `pre` holds only what this step really needs.
+
+REQUIREMENTS
+- Five ```json blocks, one per task: RouteStick, SwingXtimes, VideoUnmaskSwap, StopCube, VideoRepick. Each block is
+  one JSON object {"task": ..., "recipe": ..., "notes": ...}. Data only: no code, no comments inside the JSON.
+- Use only the keys, bind kinds and check names of the interface above. Whether a check blocks or passes is fixed by
+  the library; a table cannot change it.
+- A table is loaded only if it passes the loader's validation; a rejected table is not run and its task counts as
+  failed on every episode. The loader rejects:
+  - a block that is not one JSON object {"task", "recipe", "notes"}, a task name that is not one of the five, or a recipe longer than 8000 characters
+  - a recipe key other than "labels", "roles", "need", "steps", "hold"; "labels" or "steps" missing; no step
+  - a label that is not a list of word lists, or of which no alternative is found on the task's menu (every word in one option's action text)
+  - a bind kind other than "colour", "extremes", "demo_grasp", "hider", or a role with other keys than its kind takes: colour {cls}, extremes {cls, sides}, demo_grasp {cls}, hider {cls, index} with index a whole number 0-3; sides other than "right" and "left"; more than one extremes role or more than one demo_grasp role (the interpreter keeps one of each); a role named like a side
+  - a role name in a step that is neither a colour, demo_grasp or hider role nor a side of the extremes role; a name in `need` that is not a colour role, a demo_grasp role or a side of the extremes role (a hider role is found only when a step uses it, so it can never be in `need`)
+  - a step that is not one of: a command step (keys "do", "role", "visit", "wait", "terminal", "pre", "done"), {"repeat", "body"}, {"replay": "demo_path"} with an optional "done"
+  - "do" that is not a label name; "repeat" other than "goal_number" or a whole number 1-10; repeats nested deeper than 2; more than 40 steps written; "wait" or "terminal" other than true or false (false is the same as leaving it out), or both true in one step
+  - a command step whose menu option needs a point but that has no role (the simulator rejects a missing point and the episode ends)
+  - "visit", or the check "arrived" on a command step, with a role that has no place (only the sides of an extremes role and a demo_grasp role have one), or without a radius between 0 and 1 metre ("visit": r, "arrived": {"r": r}); "arrived" on a demo-path replay with any parameter
+  - a check name that is not one of the six, a check in the wrong list (`pre` or `done`), a parameter the check does not take, "places" with k other than 1 or 2
+  - "hold" with keys other than "verify" (true or false) and "lift" ("role" or "class"; left out, it is "class"); "hold" with verify true and no label named "pick" (the interpreter gives that label when the object is no longer held)
+
+Answer with the five blocks.

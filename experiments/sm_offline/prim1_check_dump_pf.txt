@@ -1,0 +1,7 @@
+RouteStick: decisions 3, prim differs from d1 0, d1 replay differs from the recorded command 0
+StopCube: decisions 4, prim differs from d1 0, d1 replay differs from the recorded command 0
+SwingXtimes: decisions 0, prim differs from d1 0, d1 replay differs from the recorded command 0
+VideoRepick: decisions 1, prim differs from d1 1, d1 replay differs from the recorded command 0
+VideoUnmaskSwap: decisions 1, prim differs from d1 0, d1 replay differs from the recorded command 0
+TOTAL decisions 9, differ 1
+dump_pf/VideoRepick_ep60.pkl decision 0: d1 ('a', [25, 121]) prim None

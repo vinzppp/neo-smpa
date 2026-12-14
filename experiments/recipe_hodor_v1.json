@@ -1,0 +1,82 @@
+{
+ "schema_version": 4,
+ "frozen": true,
+ "extends": "e2_base_v1.json",
+ "parent_manifest_sha": "5ef2d74e291103ae",
+ "research_branch": "claude/opus-recipe-43d771",
+ "preregistration": "ai/plans/opus_recipe.md",
+ "direct_fallback": "none",
+ "require_dump": true,
+ "arms": [
+  "mem3dxrcig_m"
+ ],
+ "name": "recipe-hodor-v1",
+ "perception": "hodor",
+ "perception_vocab": "v2",
+ "overrides": {
+  "watchdog": {
+   "episode_wall_s": 5400,
+   "reset_wall_s": 2400,
+   "executor_command_wall_s": 1200
+  }
+ },
+ "stages": {
+  "smoke": {
+   "split": "train",
+   "episodes": [],
+   "episodes_by_task": {
+    "RouteStick": [
+     60
+    ],
+    "VideoUnmaskSwap": [
+     60
+    ]
+   },
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_slots"
+    }
+   ],
+   "note": "free preflight, 2 episodes (the two tasks never run under vocabulary v2): only that it runs; the score is not read"
+  },
+  "confirmation": {
+   "split": "test",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "backend": "api",
+   "observations": [
+    {
+     "mode": "clean",
+     "seed": 73301,
+     "dropout": 0.0,
+     "jitter_px": 0.0,
+     "bridge": "memi_slots"
+    }
+   ],
+   "note": "test 2, small sample: HODOR perception (vocabulary v2, slot ids, bridge memi_slots), test 0-9 of the five tasks (50 episodes), the same five tables as test 1; the five step tables Opus wrote once from the task descriptions and the interface text only (programs/rci, arm mem3dxrci_m), run by the unchanged step-table interpreter, executed directly with no model call"
+  }
+ },
+ "validation_analysis_plan": {
+  "purpose": "test 2 (small sample) of ai/plans/opus_recipe.md: the five step tables Opus wrote once from the task descriptions and the interface text only (programs/rci, arm mem3dxrci_m), run by the unchanged step-table interpreter, executed directly with no model call, HODOR perception, test 0-9",
+  "primary": "success out of 50 and per task out of 10; per episode beside test 1 (same task and episode)",
+  "decision_rule": "ai/plans/opus_recipe.md section 4",
+  "api_cost_stop_usd": 0.2
+ },
+ "perception_note": "as memmod_closed_loop_heldout_v1 (vocabulary from the instruction only, v2 phrases, HODOR slot ids); watchdog walls raised for the perception time",
+ "run_note": "backend api only because the direct arm runs in the api harness: with direct_fallback none no model is called, but the harness still requires OPENAI_API_KEY (use a dummy value) and OPENAI_API_URL; set MEMMOD_DUMP=<dir outside the repository> (dumps go to <dir>/<arm>/); MEMMOD_PERCEPTION_DIR, SG_PILOT_DIR, SG_PERCEP_PYTHON, SG_MODELS_DIR as /root/mm/run_conf.sh; the test split needs a FREEZE line for this manifest's sha in results/test_reads.log before the run"
+}

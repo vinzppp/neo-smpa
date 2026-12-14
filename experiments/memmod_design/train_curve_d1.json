@@ -1,0 +1,114 @@
+{
+ "mem3xd1r0_m": {
+  "RouteStick": [
+   10,
+   10
+  ],
+  "SwingXtimes": [
+   8,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   9,
+   10
+  ],
+  "StopCube": [
+   8,
+   10
+  ],
+  "VideoRepick": [
+   7,
+   10
+  ],
+  "total": [
+   42,
+   50
+  ]
+ },
+ "mem3xd1r1_m": {
+  "RouteStick": [
+   10,
+   10
+  ],
+  "SwingXtimes": [
+   10,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   10,
+   10
+  ],
+  "VideoRepick": [
+   8,
+   10
+  ],
+  "total": [
+   48,
+   50
+  ]
+ },
+ "mem3xd1r2_m": {
+  "RouteStick": [
+   10,
+   10
+  ],
+  "SwingXtimes": [
+   10,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   10,
+   10
+  ],
+  "VideoRepick": [
+   10,
+   10
+  ],
+  "total": [
+   50,
+   50
+  ]
+ },
+ "mem3xd1r3_m": {
+  "RouteStick": [
+   10,
+   10
+  ],
+  "SwingXtimes": [
+   10,
+   10
+  ],
+  "VideoUnmaskSwap": [
+   10,
+   10
+  ],
+  "StopCube": [
+   10,
+   10
+  ],
+  "VideoRepick": [
+   9,
+   10
+  ],
+  "total": [
+   49,
+   50
+  ]
+ },
+ "selected_round": 2,
+ "best_round_per_task (not used)": {
+  "RouteStick": 0,
+  "SwingXtimes": 1,
+  "VideoUnmaskSwap": 1,
+  "StopCube": 1,
+  "VideoRepick": 2
+ }
+}

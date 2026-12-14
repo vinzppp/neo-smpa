@@ -1,0 +1,130 @@
+{
+ "RouteStick": {
+  "goals": [
+   "watch the video carefully, then use the stick attached to the robot to navigate around the sticks on the table, following the same path"
+  ],
+  "menu": [
+   {
+    "label": "a",
+    "action": "move to the nearest left target by circling around the stick clockwise",
+    "need_parameter": false
+   },
+   {
+    "label": "b",
+    "action": "move to the nearest right target by circling around the stick clockwise",
+    "need_parameter": false
+   },
+   {
+    "label": "c",
+    "action": "move to the nearest left target by circling around the stick counterclockwise",
+    "need_parameter": false
+   },
+   {
+    "label": "d",
+    "action": "move to the nearest right target by circling around the stick counterclockwise",
+    "need_parameter": false
+   }
+  ],
+  "source": "train episodes 0-9 (goal texts and menu only)"
+ },
+ "SwingXtimes": {
+  "goals": [
+   "pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop",
+   "pick up the blue cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion two times, finally press the button to stop",
+   "pick up the green cube, move it to the top of the right-side target, then move it to the top of the left-side target, repeating this back-and-forth motion three times, finally press the button to stop"
+  ],
+  "menu": [
+   {
+    "label": "a",
+    "action": "pick up the cube",
+    "need_parameter": true
+   },
+   {
+    "label": "b",
+    "action": "move to the top of the target",
+    "need_parameter": true
+   },
+   {
+    "label": "c",
+    "action": "put the cube on the table",
+    "need_parameter": false
+   },
+   {
+    "label": "d",
+    "action": "press the button",
+    "need_parameter": false
+   }
+  ],
+  "source": "train episodes 0-9 (goal texts and menu only)"
+ },
+ "VideoUnmaskSwap": {
+  "goals": [
+   "watch the video carefully, then pick up the container hiding the blue cube",
+   "watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the green cube",
+   "watch the video carefully, then pick up the container hiding the blue cube, finally pick up another container hiding the red cube"
+  ],
+  "menu": [
+   {
+    "label": "a",
+    "action": "pick up the container",
+    "need_parameter": true
+   },
+   {
+    "label": "b",
+    "action": "put down the container",
+    "need_parameter": false
+   }
+  ],
+  "source": "train episodes 0-9 (goal texts and menu only)"
+ },
+ "StopCube": {
+  "goals": [
+   "press the button to stop the cube just as it reaches the target for the fifth time",
+   "press the button to stop the cube just as it reaches the target for the fourth time",
+   "press the button to stop the cube just as it reaches the target for the second time"
+  ],
+  "menu": [
+   {
+    "label": "a",
+    "action": "move to the top of the button to prepare",
+    "need_parameter": false
+   },
+   {
+    "label": "b",
+    "action": "remain static",
+    "need_parameter": false
+   },
+   {
+    "label": "c",
+    "action": "press button to stop the cube",
+    "need_parameter": false
+   }
+  ],
+  "source": "train episodes 0-9 (goal texts and menu only)"
+ },
+ "VideoRepick": {
+  "goals": [
+   "watch the video carefully, then pick up the same block that was previously picked up again, finally put it down and press the button to stop",
+   "watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for three times, finally put it down and press the button to stop",
+   "watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for two times, finally put it down and press the button to stop"
+  ],
+  "menu": [
+   {
+    "label": "a",
+    "action": "pick up the cube",
+    "need_parameter": true
+   },
+   {
+    "label": "b",
+    "action": "put it down",
+    "need_parameter": false
+   },
+   {
+    "label": "c",
+    "action": "press the button to finish",
+    "need_parameter": false
+   }
+  ],
+  "source": "train episodes 0-9 (goal texts and menu only)"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "table": {
+  "bound": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.5,
+   "aurc": 0.166,
+   "auroc_stress": 0.5,
+   "aurc_stress": 0.1848,
+   "auroc_clean_vs_swapped": 0.5,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_3d/0.02": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.659,
+   "aurc": 0.1214,
+   "auroc_stress": 0.66,
+   "aurc_stress": 0.1334,
+   "auroc_clean_vs_swapped": 0.735,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_3d/0.05": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.651,
+   "aurc": 0.1229,
+   "auroc_stress": 0.656,
+   "aurc_stress": 0.1346,
+   "auroc_clean_vs_swapped": 0.73,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_3d/0.1": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.64,
+   "aurc": 0.1252,
+   "auroc_stress": 0.649,
+   "aurc_stress": 0.1361,
+   "auroc_clean_vs_swapped": 0.72,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_3d/0.2": {
+   "n": 241,
+   "acc": 0.809,
+   "auroc": 0.682,
+   "aurc": 0.1294,
+   "auroc_stress": 0.679,
+   "aurc_stress": 0.1395,
+   "auroc_clean_vs_swapped": 0.695,
+   "auroc_setting_bit": 0.537,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_q/0.05": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.667,
+   "aurc": 0.1169,
+   "auroc_stress": 0.664,
+   "aurc_stress": 0.1322,
+   "auroc_clean_vs_swapped": 0.75,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_q/0.1": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.666,
+   "aurc": 0.1188,
+   "auroc_stress": 0.671,
+   "aurc_stress": 0.1301,
+   "auroc_clean_vs_swapped": 0.764,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_q/0.2": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.658,
+   "aurc": 0.1203,
+   "auroc_stress": 0.664,
+   "aurc_stress": 0.1316,
+   "auroc_clean_vs_swapped": 0.758,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "soft/min_q/0.5": {
+   "n": 241,
+   "acc": 0.834,
+   "auroc": 0.652,
+   "aurc": 0.1216,
+   "auroc_stress": 0.659,
+   "aurc_stress": 0.1328,
+   "auroc_clean_vs_swapped": 0.75,
+   "auroc_setting_bit": 0.56,
+   "auroc_no_near_pass": 0.5
+  },
+  "kb/min_3d/0.02": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.694,
+   "aurc": 0.0993,
+   "auroc_stress": 0.698,
+   "aurc_stress": 0.1079,
+   "auroc_clean_vs_swapped": 0.72,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  },
+  "kb/min_3d/0.05": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.693,
+   "aurc": 0.0996,
+   "auroc_stress": 0.7,
+   "aurc_stress": 0.1077,
+   "auroc_clean_vs_swapped": 0.719,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  },
+  "kb/min_3d/0.1": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.689,
+   "aurc": 0.1006,
+   "auroc_stress": 0.7,
+   "aurc_stress": 0.1079,
+   "auroc_clean_vs_swapped": 0.711,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  },
+  "kb/min_3d/0.2": {
+   "n": 241,
+   "acc": 0.822,
+   "auroc": 0.719,
+   "aurc": 0.1064,
+   "auroc_stress": 0.719,
+   "aurc_stress": 0.1128,
+   "auroc_clean_vs_swapped": 0.687,
+   "auroc_setting_bit": 0.533,
+   "auroc_no_near_pass": 0.567
+  },
+  "kb/min_q/0.05": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.714,
+   "aurc": 0.095,
+   "auroc_stress": 0.722,
+   "aurc_stress": 0.1027,
+   "auroc_clean_vs_swapped": 0.744,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  },
+  "kb/min_q/0.1": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.713,
+   "aurc": 0.0952,
+   "auroc_stress": 0.72,
+   "aurc_stress": 0.1029,
+   "auroc_clean_vs_swapped": 0.743,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  },
+  "kb/min_q/0.2": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.709,
+   "aurc": 0.0959,
+   "auroc_stress": 0.717,
+   "aurc_stress": 0.1036,
+   "auroc_clean_vs_swapped": 0.738,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  },
+  "kb/min_q/0.5": {
+   "n": 241,
+   "acc": 0.846,
+   "auroc": 0.705,
+   "aurc": 0.0968,
+   "auroc_stress": 0.715,
+   "aurc_stress": 0.1042,
+   "auroc_clean_vs_swapped": 0.734,
+   "auroc_setting_bit": 0.558,
+   "auroc_no_near_pass": 0.534
+  }
+ },
+ "choice": {
+  "soft/min_3d": "soft/min_3d/0.02",
+  "soft/min_q": "soft/min_q/0.05",
+  "kb/min_3d": "kb/min_3d/0.02",
+  "kb/min_q": "kb/min_q/0.05"
+ },
+ "commit": "baf442f",
+ "dirty": false
+}
